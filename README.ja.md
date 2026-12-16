@@ -1,8 +1,41 @@
 <div align="center">
 
+# Seedance 2.6 ガイド
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) · [EvoLink で Seedance 2.6 を見る](https://evolink.ai/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.6-guides&utm_content=model)
+
+[English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md)
+
+</div>
+
+## 🎬 Seedance 2.6 の発表に合わせて公開された短編映画 2 本
+
+<a id="finding-jet-li"></a>
+### ジェット・リーを探して · 寻找李连杰
+
+火山引擎との共同制作で、ジェット・リーがもう一人の自分と対決します。カットが素早く切り替わる場面で、二人の位置と動く方向を追ってみてください。
+
+▶ [Weibo で見る · 01:11](https://weibo.com/2/detail/5376737896564800)
+
+<a id="ci-ke"></a>
+### この瞬間 · 此刻
+
+デレク・ホイ監督と熱血動物が神話を現代に描き出します。場面が変わるたびに、光や画面に占める人物の大きさが雰囲気をどう変えるかに注目してください。
+
+▶ [Weibo で見る · 03:17](https://weibo.com/2/detail/5376731441792844)
+
+## 📚 過去のガイド
+
+[Seedance 2.5](use-cases/ja/official-seedance-2-5-guide.md) · [Seedance 2.0](seedance-2-guide/README.ja.md)
+
+<details>
+<summary>Seedance 2.5 のガイドと 36 件のメディアを開く</summary>
+
+<div align="center">
+
 <a href="https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-guides&utm_content=readme_banner"><img src="assets/banner.png" alt="Seedance 2.5 Early Access guide" width="100%"></a>
 
-# Seedance 2.5 公式ガイド
+## Seedance 2.5 公式ガイド
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![Get Seedance 2.5 Early Access](https://img.shields.io/badge/Get_Seedance_2.5-Early_Access-black)](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-guides&utm_content=model_try)
@@ -977,3 +1010,5 @@ AI 特殊効果は、風に吹かれた衣服、軽い霧、接触点の少量�
 - Official early access: [Get Seedance 2.5 Early Access](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=footer&utm_campaign=awesome-seedance-2.5-guides&utm_content=footer_model)
 - Current API key path: [EvoLink signup (モデルページから)](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=footer&utm_campaign=awesome-seedance-2.5-guides&utm_content=footer_api_key)
 - Current API examples: [Seedance 2.5 Gateway Service](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+
+</details>

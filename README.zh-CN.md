@@ -1,8 +1,41 @@
 <div align="center">
 
+# Seedance 2.6 使用指南
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) · [在 EvoLink 查看 Seedance 2.6](https://evolink.ai/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.6-guides&utm_content=model)
+
+[English](README.md) · [Español](README.es.md) · [Português](README.pt.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Türkçe](README.tr.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md)
+
+</div>
+
+## 🎬 Seedance 2.6 发布短片
+
+<a id="finding-jet-li"></a>
+### 寻找李连杰
+
+在这部与火山引擎合作的短片里，李连杰的对手是另一个自己。镜头快速切换时，留意两人的位置和移动方向。
+
+▶ [在微博观看 · 01:11](https://weibo.com/2/detail/5376737896564800)
+
+<a id="ci-ke"></a>
+### 此刻
+
+许宏宇导演与热血动物团队把神话带入当下。留意场景切换时，光线和人物在画面中的大小如何改变气氛。
+
+▶ [在微博观看 · 03:17](https://weibo.com/2/detail/5376731441792844)
+
+## 📚 往期指南
+
+[Seedance 2.5](use-cases/zh-CN/official-seedance-2-5-guide.md) · [Seedance 2.0](seedance-2-guide/README.zh-CN.md)
+
+<details>
+<summary>展开 Seedance 2.5 指南及 36 份媒体素材</summary>
+
+<div align="center">
+
 <a href="https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-guides&utm_content=readme_banner"><img src="assets/banner.png" alt="Seedance 2.5 Early Access guide" width="100%"></a>
 
-# Seedance 2.5 官方 Guide
+## Seedance 2.5 官方 Guide
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![Get Seedance 2.5 Early Access](https://img.shields.io/badge/Get_Seedance_2.5-Early_Access-black)](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-guides&utm_content=model_try)
@@ -977,3 +1010,5 @@ AI 特效仅做环境和质感强化：风吹衣摆、轻雾、接触点少量�
 - Official early access: [Get Seedance 2.5 Early Access](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=footer&utm_campaign=awesome-seedance-2.5-guides&utm_content=footer_model)
 - Current API key path: [EvoLink signup (从模型详情页进入)](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=footer&utm_campaign=awesome-seedance-2.5-guides&utm_content=footer_api_key)
 - Current API examples: [Seedance 2.5 Gateway Service](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+
+</details>

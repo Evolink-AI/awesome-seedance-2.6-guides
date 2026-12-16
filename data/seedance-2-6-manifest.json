@@ -1,0 +1,23 @@
+{
+  "count": 2,
+  "items": [
+    {
+      "index": 1,
+      "sourceType": "public-post",
+      "id": "finding-jet-li",
+      "title": "寻找李连杰",
+      "model": "Seedance 2.6",
+      "source": "https://weibo.com/2/detail/5376737896564800",
+      "postDuration": "01:11"
+    },
+    {
+      "index": 2,
+      "sourceType": "public-post",
+      "id": "ci-ke",
+      "title": "此刻",
+      "model": "Seedance 2.6",
+      "source": "https://weibo.com/2/detail/5376731441792844",
+      "postDuration": "03:17"
+    }
+  ]
+}

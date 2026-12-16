@@ -1,8 +1,41 @@
 <div align="center">
 
+# Guia do Seedance 2.6
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) · [Conheça o Seedance 2.6 no EvoLink](https://evolink.ai/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.6-guides&utm_content=model)
+
+[English](README.md) · [Español](README.es.md) · **Português** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md)
+
+</div>
+
+## 🎬 Dois curtas do lançamento do Seedance 2.6
+
+<a id="finding-jet-li"></a>
+### À procura de Jet Li · 寻找李连杰
+
+Nesta colaboração com a Volcano Engine, Jet Li enfrenta seu próprio duplo. Acompanhe a posição e a direção dos movimentos de cada um durante os cortes rápidos.
+
+▶ [Assistir no Weibo · 01:11](https://weibo.com/2/detail/5376737896564800)
+
+<a id="ci-ke"></a>
+### Este instante · 此刻
+
+O diretor Derek Hui e a equipe 热血动物 trazem a mitologia para o presente. Observe como a luz e o tamanho dos personagens no quadro mudam o clima de cada cena.
+
+▶ [Assistir no Weibo · 03:17](https://weibo.com/2/detail/5376731441792844)
+
+## 📚 Guias anteriores
+
+[Seedance 2.5](use-cases/pt/official-seedance-2-5-guide.md) · [Seedance 2.0](seedance-2-guide/README.pt.md)
+
+<details>
+<summary>Abrir o guia do Seedance 2.5 e seus 36 arquivos de mídia</summary>
+
+<div align="center">
+
 <a href="https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2.5-guides&utm_content=readme_banner"><img src="assets/banner.png" alt="Seedance 2.5 Early Access guide" width="100%"></a>
 
-# Guia oficial do Seedance 2.5
+## Guia oficial do Seedance 2.5
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![Get Seedance 2.5 Early Access](https://img.shields.io/badge/Get_Seedance_2.5-Early_Access-black)](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedance-2.5-guides&utm_content=model_try)
@@ -971,3 +1004,5 @@ Este repositório é mantido pela EvoLink como guia público para o early access
 - Official early access: [Get Seedance 2.5 Early Access](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=footer&utm_campaign=awesome-seedance-2.5-guides&utm_content=footer_model)
 - Current API key path: [EvoLink signup (pela página do modelo)](https://evolink.ai/seedance-2-5?utm_source=github&utm_medium=footer&utm_campaign=awesome-seedance-2.5-guides&utm_content=footer_api_key)
 - Current API examples: [Seedance 2.5 Gateway Service](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+
+</details>
