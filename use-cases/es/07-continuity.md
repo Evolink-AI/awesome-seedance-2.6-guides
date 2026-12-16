@@ -10,6 +10,8 @@
 
 ---
 
+<a id="case-2-3-7-1"></a>
+
 ## Caso 2-3-7-1 · Carrera de Seguimiento de Calle a Azotea
 
 **Entrada:** 5 imágenes de escena
@@ -22,7 +24,7 @@
 
 | ref1 | ref2 | ref3 | ref4 | ref5 | ▶ Resultado Generado |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-7/1/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-7/1/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-7/1/ref3.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-7/1/ref4.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-7/1/ref5.png" width="120"> | [![▶ Haz Clic para Reproducir](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-7/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-7/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/5395d02eccd44e3caf0846dcce84e537~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f8e0ee2cb8ff4e9c8652f7dd5c47eb59~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/48603891c34442f9be91e44b03cbc6ec~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e689784d45fb494f8fe7d6d0fadcca16~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/516e03763f504f1a852940ecc0142142~tplv-e844mpvzdi-image.image" width="120"> | [![▶ Haz Clic para Reproducir](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c3c14357a56145d4a769c0a33d499067~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/440fe65f08a545929818b296012f34f4~tplv-e844mpvzdi-image.image) |
 
 ---
 

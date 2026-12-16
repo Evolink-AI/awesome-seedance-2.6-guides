@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "layout": "video-gallery",
+  "shape": "usecase",
+  "categories": [
+    "games",
+    "advertising",
+    "film-tv"
+  ],
+  "cases": [
+    {
+      "number": 1,
+      "category": "games",
+      "slug": "bu-wen-fan-chen",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/bu-wen-fan-chen.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/bu-wen-fan-chen/gif-preview-534b4456aad5bf5a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/bu-wen-fan-chen/image-7b05b53506167fbe.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/bu-wen-fan-chen/video-3dbf9d2fd53c1972.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2,
+      "category": "games",
+      "slug": "tianxia",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/tianxia.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/tianxia/gif-preview-0178bf61026b4147.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/tianxia/image-2a17bd2cf6166c5b.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/tianxia/video-b3414a5eca176abb.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 3,
+      "category": "advertising",
+      "slug": "cadillac",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/cadillac.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/cadillac/gif-preview-31a05213e74ade0a.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/cadillac/image-76a2183bf2981e27.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/cadillac/video-17c9ea503c40b1d1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 4,
+      "category": "advertising",
+      "slug": "haier",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/haier.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/haier/gif-preview-d4dd9bde95977aa0.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/haier/image-e5fd080f46038d47.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/haier/video-bda83979d5861500.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 5,
+      "category": "advertising",
+      "slug": "great-wall-motor",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/great-wall-motor.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/great-wall-motor/gif-preview-8df50214d2b07426.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/great-wall-motor/image-19bc07b32b79f521.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/great-wall-motor/video-a9b2329f02f1be7d.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 6,
+      "category": "advertising",
+      "slug": "snuggle-bear",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/snuggle-bear.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/snuggle-bear/gif-preview-916c88f4f913def2.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/snuggle-bear/image-23a4acbd255a824b.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/snuggle-bear/video-0373e83be06fa414.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 7,
+      "category": "advertising",
+      "slug": "pairdeer",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/pairdeer.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/pairdeer/gif-preview-70610f8fca85a4a0.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/pairdeer/image-7584d0b96cf828ad.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/pairdeer/video-82530fb5d4615de7.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 8,
+      "category": "advertising",
+      "slug": "midea",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/midea.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/midea/gif-preview-7425b749fbae93e3.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/midea/image-b9eeb2f7ec293ae8.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/midea/video-6316500987d0a612.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 9,
+      "category": "advertising",
+      "slug": "gac-trumpchi",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/gac-trumpchi.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/gac-trumpchi/gif-preview-b02f71b5d1324dcc.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/gac-trumpchi/image-cdd67062493873fa.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/gac-trumpchi/video-7631c8ae44c27c87.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 10,
+      "category": "film-tv",
+      "slug": "zao-chun-qing-lang",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/zao-chun-qing-lang.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/zao-chun-qing-lang/gif-preview-c127134936cda1ad.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/zao-chun-qing-lang/image-813bfe6b78c1547d.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/zao-chun-qing-lang/video-30d1ce2632bea303.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 11,
+      "category": "film-tv",
+      "slug": "xiao-cheng-liang-fang",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/xiao-cheng-liang-fang.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/xiao-cheng-liang-fang/gif-preview-43765be42eed7967.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/xiao-cheng-liang-fang/image-9d61456dbb1ba5e0.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/xiao-cheng-liang-fang/video-105a038599bf7d6c.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 12,
+      "category": "film-tv",
+      "slug": "young-washington",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/young-washington.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/young-washington/gif-preview-5e125f0792b01adf.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/young-washington/image-94426b6de1488408.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/young-washington/video-15c71c5f624f46cc.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 13,
+      "category": "film-tv",
+      "slug": "volcano-high",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/volcano-high.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/volcano-high/gif-preview-0afac5d1f512632b.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/volcano-high/image-87bbd472b1066b2e.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/volcano-high/video-b249f3a089dbb5ec.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 14,
+      "category": "film-tv",
+      "slug": "hou-xi-you-ji",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/hou-xi-you-ji.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/hou-xi-you-ji/gif-preview-a66833a5295e9d57.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/hou-xi-you-ji/image-1a3c0849be7774be.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/hou-xi-you-ji/video-bd5b88ed70e5086c.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 15,
+      "category": "film-tv",
+      "slug": "neill-blomkamp",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/neill-blomkamp.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/neill-blomkamp/gif-preview-61ffa87dd6369246.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/neill-blomkamp/image-e7b129693eba1f83.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/neill-blomkamp/video-bfbc63843b3a052b.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 16,
+      "category": "film-tv",
+      "slug": "hua-long-ji",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/hua-long-ji.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/hua-long-ji/gif-preview-dc7282c6249d0a6c.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/hua-long-ji/image-006e768735163b46.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/hua-long-ji/video-bc3d27fdebcff8d1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    },
+    {
+      "number": 17,
+      "category": "film-tv",
+      "slug": "yang-jian",
+      "source": "https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/f17d8309988a582b0121fa2d383a0755b299dc82/assets/seedance-2-6/yang-jian.mp4",
+      "author": "https://github.com/Evolink-AI",
+      "handle": "Evolink-AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/yang-jian/gif-preview-1f09242ce3c1ccad.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/yang-jian/image-16f80d18a68f65dd.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/yang-jian/video-fe078f96480c3d9e.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-16",
+      "prompt_sha256": null
+    }
+  ]
+}

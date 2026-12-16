@@ -4,22 +4,7 @@
 
 # 🎬 Seedance 2.0 · Tam Kullanım Kılavuzu
 
-<p align="center">
-  <a href="https://evolink.ai/seedance-2-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2-guide">
-    <img src="./assets/banner.jpg" alt="Seedance 2.0 Human Face Now Available Try Now" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Seedance 2.0<br>Human Face Now Available<br>Try Now</strong>
-</p>
-
-> **Resmi Kullanım Örnekleri ve İstemler Koleksiyonu** | Çok Modlu AI Video Oluşturma Pratik Kılavuzu
->
-> 🚀 **[evolink.ai](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide)** istikrarlı Seedance 1, Seedance 1.5 ve yakında çıkacak Seedance 2.0 hizmetleri sağlar
-
----
-
+[← Seedance 2.6](../README_tr.md) · [Çince 55 örnek](../use-cases/zh-CN/README.md) · [Kılavuzun tamamı · 2.0](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/seedance-2-guide/README.tr.md)
 
 ## ✨ Neden Seedance 2.0?
 
@@ -39,7 +24,7 @@ Bir kız çamaşırları zarif bir şekilde asıyor, sonra kovadan başka bir pa
 
 | Giriş Referans Görüntüsü | Oluşturulan Sonuç (Oynatmak için Tıklayın) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/bf952dc4980f4b1bb2ea4566ca67241e~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ca8f0734539f41689b23881749d5105c~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/12c0b5e896cd4e5c805f2cef64f31bbf~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -53,7 +38,7 @@ Resim içindeki karakter suçlu bir ifadeyle, gözlerini sola sağa çevirerek r
 
 | Giriş Referans Görüntüsü | Oluşturulan Sonuç (Oynatmak için Tıklayın) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49dd0a9e42cf4f2180fae80fe7a2a040~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5d3c5ae8b1148849ee646bd7e7e27c1~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e9d48ee6083d4942b7b2c2e3c39ac3b1~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -67,7 +52,7 @@ Kamera hafifçe geri çekiliyor (sokağın tam görünümünü ortaya çıkarıy
 
 | Giriş Referans Görüntüsü | Oluşturulan Sonuç (Oynatmak için Tıklayın) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8b2d7ff033ab4568ba2e96bd0ff2c8d1~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4955738fddd94bcc9e6b3c276ee1b288~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/78226d1a908448de8a3c3b5499e09a3d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -81,7 +66,7 @@ Kamera siyah giyimli adamı hızla kaçarken takip ediyor, arkasından bir grup 
 
 | Giriş Referans Görüntüsü | Oluşturulan Sonuç (Oynatmak için Tıklayın) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/61c58be74d424d558103fb1701ede56a~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e978cd356308465aad4e706d3f52734a~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8584580cfa024fc6bb3e26d79fcef86d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -211,15 +196,15 @@ Tüm boyunca kesme yapma, tek çekiş.
 | # | Yetenek | Örnekler | Giriş |
 |---|------|:-----:|------|
 | 01 | Tutarlılık Tam Iyileştirme | 6 | [Görüntüle →](../use-cases/tr/01-consistency.md) |
-| 02 | Kamera Hareketi ve Hareket Kesin Çoğaltma | 7 | [Görüntüle →](../use-cases/tr/02-camera-movement.md) |
+| 02 | Kamera Hareketi ve Hareket Kesin Çoğaltma | 6 | [Görüntüle →](../use-cases/tr/02-camera-movement.md) |
 | 03 | Yaratıcı Şablon/Karmaşık Efekt Çoğaltma | 8 | [Görüntüle →](../use-cases/tr/03-creative-effects.md) |
 | 04 | Hikaye Tamamlama Yeteneği | 3 | [Görüntüle →](../use-cases/tr/04-story-completion.md) |
-| 05 | Video Uzatma | 4 | [Görüntüle →](../use-cases/tr/05-video-extension.md) |
-| 06 | Daha Doğru Ses Tonu, Daha Gerçek Ses | 10 | [Görüntüle →](../use-cases/tr/06-audio-voice.md) |
-| 07 | Tek Çekiş | 5 | [Görüntüle →](../use-cases/tr/07-continuity.md) |
-| 08 | Video Düzenleme | 5 | [Görüntüle →](../use-cases/tr/08-video-editing.md) |
-| 09 | Müzik Senkronizasyonu | 4 | [Görüntüle →](../use-cases/tr/09-music-sync.md) |
-| 10 | Duygu Yorumu | 3 | [Görüntüle →](../use-cases/tr/10-emotion.md) |
+| 05 | Video Uzatma | 2 | [Görüntüle →](../use-cases/tr/05-video-extension.md) |
+| 06 | Daha Doğru Ses Tonu, Daha Gerçek Ses | 1 | [Görüntüle →](../use-cases/tr/06-audio-voice.md) |
+| 07 | Tek Çekiş | 1 | [Görüntüle →](../use-cases/tr/07-continuity.md) |
+| 08 | Video Düzenleme | 1 | [Görüntüle →](../use-cases/tr/08-video-editing.md) |
+| 09 | Müzik Senkronizasyonu | 1 | [Görüntüle →](../use-cases/tr/09-music-sync.md) |
+| 10 | Duygu Yorumu | 1 | [Görüntüle →](../use-cases/tr/10-emotion.md) |
 
 ---
 
@@ -246,15 +231,3 @@ Tüm boyunca kesme yapma, tek çekiş.
 ## 🤝 Katkı
 
 Yeni örnekler ve istem şablonları göndermekten çekinmeyin, doğrudan PR gönderin!
-
----
-
-## 🚀 Seedance 2.0 Gateway Service Erken Erişim
-
-EvoLink üzerinden Seedance 2.0 Gateway Service'e erken erişim sağlayın — çok modlu AI video uygulamaları oluşturmaya bugün başlayın.
-
-<p align="center">
-  <a href="https://Seedance2api.app"><strong>👉 Erken Erişim İçin Başvurun →</strong></a>
-</p>
-
-`jimeng` `seedance` `ai-video` `multimodal` `prompts` `video-generation` `bytedance`

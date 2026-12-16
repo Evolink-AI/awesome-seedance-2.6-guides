@@ -12,6 +12,8 @@
 
 ---
 
+<a id="case-2-3-5-1"></a>
+
 ## Durum 2-3-5-1 · Eşek Motosiklet Reklamı (15s Uzat)
 
 **Giriş:** 2 karakter referans görüntüsü + 1 orijinal video
@@ -27,9 +29,11 @@ Sahne 3: Arka plan karlı dağ çekimi. Eşek motosiklete binerek dağ yamaçın
 
 | ref1 | ref2 | ▶ Orijinal Video | ▶ Oluşturulan Sonuç |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref2.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.mp4) | [![▶ Oynatmak İçin Tıklayın](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/526949bd8d6041c89f281d694a667280~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f46fae9797654683b9b5dd189d968ae0~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/6ff87c7906744a5a9ad0740a3c54be6a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/1f6cf5efa5b84b13b87b5e1064bc74b3~tplv-e844mpvzdi-image.image) | [![▶ Oynatmak İçin Tıklayın](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/175d55328f174916bd8497cee51a6f67~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a0267e9b373144d399673c912420a079~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-5-2"></a>
 
 ## Durum 2-3-5-2 · Fitness Reklamı (6s Uzat)
 
@@ -44,7 +48,7 @@ Videoyu 6 saniye uzatın. Enerjik elektrik gitar müziği görünüyor. "JUST DO
 
 | ref1 (Fitness Giysileri) | ref2 (Logo) | ▶ Orijinal Video | ▶ Oluşturulan Sonuç |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref2.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.mp4) | [![▶ Oynatmak İçin Tıklayın](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/baafbbb9279342b896cb95f97163f603~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49b4ae52d8704b21b072617285688648~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a9529689309446958f59f2321b74b1ee~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/b0ec4c068bb447be8b0c61163faa7e43~tplv-e844mpvzdi-image.image) | [![▶ Oynatmak İçin Tıklayın](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e13d61286dd24e588c1075029de8142a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/91713bfcd377453eb9d2bc9e3dd49345~tplv-e844mpvzdi-image.image) |
 
 ---
 

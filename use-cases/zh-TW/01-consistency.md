@@ -10,6 +10,8 @@
 
 ---
 
+<a id="case-2-3-1-1"></a>
+
 ## 案例 2-3-1-1 · 角色場景一致性
 
 **輸入：** 1 張參考圖像 | **時長：** 15 秒
@@ -22,9 +24,11 @@ Man@image1 下班後疲憊地走過走廊，步伐逐漸放慢，最後停在公
 
 | 參考圖像 | ▶ 生成結果 |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/1/ref1.png" width="120"> | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/85e504c1ed7e4224bb659c3a8482ec0f~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f926cc76b0264159b68d6ca46618d8f8~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/74afe9b4872c4c85abbcf7a3fc5ab0af~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-2"></a>
 
 ## 案例 2-3-1-2 · 角色替換 + 風格一致性
 
@@ -38,9 +42,11 @@ Man@image1 下班後疲憊地走過走廊，步伐逐漸放慢，最後停在公
 
 | ▶ 參考影片 | ▶ 生成結果 |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/result.mp4) |
+| [▶ 參考影片](https://image.agent-skills.cc/uploads/manual/v2_006.mp4) | [▶ 生成結果](https://image.agent-skills.cc/uploads/manual/v2_007.mp4) |
 
 ---
+
+<a id="case-2-3-1-3"></a>
 
 ## 案例 2-3-1-3 · 複雜轉場一致性
 
@@ -54,9 +60,11 @@ Man@image1 下班後疲憊地走過走廊，步伐逐漸放慢，最後停在公
 
 | ▶ 參考影片 | ▶ 生成結果 |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d51e269aa4314443b33c8d392a3b7ec5~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/227fde6d9b804f4f97d5a000ebbcc693~tplv-e844mpvzdi-image.image) | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/84cf17eca6fb4387b1e0369c76e6a437~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/07660c811760485c9f1ce1fb6d377777~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-4"></a>
 
 ## 案例 2-3-1-4 · 產品細節 + 文字一致性（磁性蝴蝶結廣告）
 
@@ -67,15 +75,17 @@ Man@image1 下班後疲憊地走過走廊，步伐逐漸放慢，最後停在公
 ```
 0-2 秒：紅色、粉紅色、紫色、豹紋四種蝴蝶結的快速四幀閃切，展示 "chéri" 品牌字樣。旁白："用 chéri 磁性蝴蝶結創造無限美麗！"
 3-6 秒：銀色磁性扣"咔嚓"合在一起的特寫，然後輕輕拉開，展示絲滑質感和便利性。旁白："只需 1 秒即可鎖定，完成最佳風格！"
-7-12 秒：快速切換穿著場景：酒紅色蝴蝶結在大衣領口；粉紅色蝴蝶結綁在馬尾；紫色蝴�結綁在包帶；豹紋蝴蝶結掛在西裝翻領。旁白："從大衣、包包到髮飾，完成多才多藝、個性十足的風格！"
+7-12 秒：快速切換穿著場景：酒紅色蝴蝶結在大衣領口；粉紅色蝴蝶結綁在馬尾；紫色蝴蝶結綁在包帶；豹紋蝴蝶結掛在西裝翻領。旁白："從大衣、包包到髮飾，完成多才多藝、個性十足的風格！"
 13-15 秒：四個蝴蝶結並排展示，品牌名稱 "chéri，為您帶來即時美麗！"
 ```
 
 | 參考圖像 | ▶ 生成結果 |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/4/ref1.png" width="120"> | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/4/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/816453eba32845e39ce74f114f0d7ed8~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ad8a80002aa641c28b255782dba60ca0~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/739bdef077154fd5bf54268a6c417a4c~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-5"></a>
 
 ## 案例 2-3-1-5 · 多角度產品展示（手提包）
 
@@ -89,9 +99,11 @@ Man@image1 下班後疲憊地走過走廊，步伐逐漸放慢，最後停在公
 
 | 參考圖像 1（側面） | 參考圖像 2（主要） | 參考圖像 3（材質） | ▶ 生成結果 |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/ref3.png" width="120"> | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4bc5c458d3b948c282ce4c7c75bd3670~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3dfe2e5a0313417295adfac066defd78~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/baae45b4193f481ba6ecac60f15e8d91~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c7880a45b32048bca7da51e134e4c62a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/931d889661e6477f9ea8ccb88e376b07~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-6"></a>
 
 ## 案例 2-3-1-6 · 多場景空間拼接
 
@@ -105,7 +117,7 @@ Man@image1 下班後疲憊地走過走廊，步伐逐漸放慢，最後停在公
 
 | 第一幀（圖像 1） | 頂部（圖像 2） | 左側（圖像 3） | 右側（圖像 4） | ▶ 參考攝影機運動 | ▶ 生成結果 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref3.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref4.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5c8dcdc20eb4070aed099f5d31fdc0a~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3a332f1798d543dfab5fbcc4057a4083~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f7feaccbeaa04dd9b8be66b39da532ed~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4467168264114834bf67fe057f40b605~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/059cecdd1cea47ba9b83001d608a8a99~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2d94fbe8489c476797e20fcd56ece5a2~tplv-e844mpvzdi-image.image) | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d0284c453cf1460684d12dd7a073e6bd~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/98e235c56bc34a85821d0b4df8433d80~tplv-e844mpvzdi-image.image) |
 
 ---
 

@@ -11,6 +11,8 @@
 
 ---
 
+<a id="case-2-3-8-1"></a>
+
 ## Case 2-3-8-1 · 顛覆劇情（古裝橋上推落）
 
 **輸入：** 1個原視頻
@@ -27,9 +29,11 @@
 
 | ▶ 原視頻 | ▶ 生成結果 |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/5b443e026db24ed5aecbd1d1aa250f6e~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/9174aeccced04d3188dc17636e354b44~tplv-e844mpvzdi-image.image) | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ff83d54fa55946f9a8713bf74b4b637b~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4e11b20589684979bc05c282a56c560e~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-8-2"></a>
 
 ## Case 2-3-8-2 · 顛覆劇情（酒吧零食廣告）
 
@@ -48,9 +52,11 @@
 
 | ▶ 原視頻 | ▶ 生成結果 |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/2/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/2/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/2/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ad82dbdbeb5c40e6b060c419c3d2be7a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/9c19974481534b9fbab047379f277370~tplv-e844mpvzdi-image.image) | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/b8b8e1999a3e425bba357bbc401f3ba3~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c95356174b894b4290aea644aedda8f0~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-8-3"></a>
 
 ## Case 2-3-8-3 · 主唱替換（樂隊演出）
 
@@ -64,9 +70,11 @@
 
 | 參考圖（新主唱） | ▶ 原視頻 | ▶ 生成結果 |
 |:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/3/ref1.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/3/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/3/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/3/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2d7e185b69844002a9cdeca45c7d6838~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2899aa7e0ad3424cb4b6f9582d885869~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7df43d6e58e14a0588d4e1c014d9eac6~tplv-e844mpvzdi-image.image) | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7cc70a45e28d438f9ef7656d555ce4c0~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c5b53cdbe33843ce9d84786b8978fadc~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-8-4"></a>
 
 ## Case 2-3-8-4 · 背景添加大白鯊 + 發色修改
 
@@ -80,9 +88,11 @@
 
 | 參考圖（大白鯊） | ▶ 原視頻 | ▶ 生成結果 |
 |:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/4/ref1.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/4/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/4/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/4/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/1474182ec09544439d32dcced69c30aa~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ca1f4950466d4d4ab37e43e36bb2d250~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/6542a5d56f944e6a8d5d821f6d8a77dd~tplv-e844mpvzdi-image.image) | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4698d2510fe443efac382ce85be19198~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/661d8e06e2c540bba79c459821cd2569~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-8-5"></a>
 
 ## Case 2-3-8-5 · 炸雞店產品植入
 
@@ -98,7 +108,7 @@
 
 | 參考圖（紙袋） | ▶ 原視頻 | ▶ 生成結果 |
 |:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/5/ref1.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/5/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/5/ref1.mp4) | [![▶ 點擊播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/5/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/5/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/470270c82c6845bfbea5247eebd5c068~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/6800a60404cc41a583db3adbb06d4dcd~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/42f8ee52770b436bb0bc75235ee7d436~tplv-e844mpvzdi-image.image) | [![▶ 點擊播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3c257746528044b49542dcd9da7d7b6a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/53af11ebc00d453c825ce3b52cfed723~tplv-e844mpvzdi-image.image) |
 
 ---
 

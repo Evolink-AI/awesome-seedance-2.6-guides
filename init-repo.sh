@@ -1,14 +1,19 @@
 #!/bin/bash
 
 # GitHub 仓库初始化脚本
-# 用于快速设置 jimeng-seedance-2.0-guide 仓库
+# 用于快速设置 awesome-seedance-2.6-guides 仓库
 
-echo "🚀 初始化即梦 Seedance 2.0 使用手册 GitHub 仓库"
+echo "🚀 初始化Seedance 2.6 指南 GitHub 仓库"
 echo "================================================"
 
 # 检查 git 是否安装
 if ! command -v git &> /dev/null; then
     echo "❌ 错误：git 未安装，请先安装 git"
+    exit 1
+fi
+
+if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+    echo "当前目录已有 Git 仓库。请参阅 GITHUB_SETUP.md。"
     exit 1
 fi
 
@@ -21,7 +26,7 @@ if [ -z "$GITHUB_USERNAME" ]; then
     exit 1
 fi
 
-REPO_NAME="jimeng-seedance-2.0-guide"
+REPO_NAME="awesome-seedance-2.6-guides"
 REPO_URL="https://github.com/$GITHUB_USERNAME/$REPO_NAME.git"
 
 echo ""
@@ -49,7 +54,7 @@ git add .
 
 # 提交初始版本
 echo "💾 提交初始版本..."
-git commit -m "🎉 Initial commit: Jimeng Seedance 2.0 Guide
+git commit -m "🎉 Initial commit: Seedance 2.6 Guides
 
 - 完整的中文使用手册
 - 参数预览和使用说明
@@ -62,7 +67,7 @@ git branch -M main
 
 # 添加远程仓库
 echo "🔗 添加远程仓库..."
-git remote add origin $REPO_URL
+git remote add origin "$REPO_URL"
 
 echo ""
 echo "✅ 本地仓库初始化完成！"
@@ -79,4 +84,4 @@ echo ""
 echo "3. 访问您的仓库: $REPO_URL"
 echo ""
 echo "🎉 完成后记得在 GitHub 上设置 Topics 标签："
-echo "   jimeng, seedance, ai-video, video-generation, multimodal"
+echo "   seedance-2-6, seedance, ai-video, video-generation, multimodal"

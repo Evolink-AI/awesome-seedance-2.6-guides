@@ -9,6 +9,8 @@
 
 ---
 
+<a id="case-2-3-4-1"></a>
+
 ## Case 2-3-4-1 · 漫画分格动态演绎
 
 **输入：** 1张漫画图 + 1个参考视频
@@ -22,9 +24,11 @@
 
 | 参考漫画 | ▶ 参考演绎风格 | ▶ 生成结果 |
 |:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/1/ref1.jpg" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/1/ref1.mp4) | [![▶ 点击播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e321ec2dfee54790ad8f4842db68035e~tplv-e844mpvzdi-compress:q75.webp" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e321ec2dfee54790ad8f4842db68035e~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/fc72e1ac6e054d1ea9f9e9bee41f28a6~tplv-e844mpvzdi-image.image) | [![▶ 点击播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/babc0911879549069f0e094cc8c2fcea~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/efc80e89587f4f5baba7acd1cebdb0f5~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-4-2"></a>
 
 ## Case 2-3-4-2 · 分镜脚本转视频
 
@@ -39,9 +43,11 @@
 
 | 分镜脚本 | ▶ 生成结果 |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/2/ref1.png" width="120"> | [![▶ 点击播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/0946e7bbb8024af9a637f83530d401fc~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 点击播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/5890a38f77534aeda2b8b14e9bde4774~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/80c808df59d74c70971b568e5b806f65~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-4-3"></a>
 
 ## Case 2-3-4-3 · 图片情绪发散成视频
 
@@ -56,7 +62,7 @@
 
 | ref1 | ref2 | ref3 | ref4 | ref5 | ▶ 生成结果 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/3/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/3/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/3/ref3.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/3/ref4.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/3/ref5.png" width="120"> | [![▶ 点击播放](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/3/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-4/3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d7d4cc73433745949ae97522d0fe3649~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2168d49e60b94765859c3c0ece7c1eca~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/5b3d7b33de42442c8a6da1fbd807c57a~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/97fe26774f644552897fb2ad85fbefc2~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f52c583124fb488a9fadc99c9d48200d~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 点击播放](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/88c86b0383ee490d949c9f2d6aede27c~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/6cc53c5e4501447b909aed85a6c61c1e~tplv-e844mpvzdi-image.image) |
 
 ---
 

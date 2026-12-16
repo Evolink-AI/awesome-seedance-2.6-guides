@@ -4,22 +4,7 @@
 
 # 🎬 Seedance 2.0 · 完全使用手冊
 
-<p align="center">
-  <a href="https://evolink.ai/seedance-2-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2-guide">
-    <img src="./assets/banner.jpg" alt="Seedance 2.0 Human Face Now Available Try Now" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Seedance 2.0<br>Human Face Now Available<br>Try Now</strong>
-</p>
-
-> **官方 Use Cases & Prompts 整理** | 多模態 AI 視頻生成實戰指南
->
-> 🚀 **[evolink.ai](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide)** 提供穩定的 Seedance 1、Seedance 1.5 及即將到來的 Seedance 2.0 服務
-
----
-
+[← Seedance 2.6](../README_zh-TW.md) · [55 個簡體中文案例](../use-cases/zh-CN/README.md) · [完整指南 · 2.0](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/seedance-2-guide/README.zh-TW.md)
 
 ## ✨ 為什麼是 Seedance 2.0？
 
@@ -39,7 +24,7 @@
 
 | 輸入參考圖 | 生成結果（點擊播放） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/bf952dc4980f4b1bb2ea4566ca67241e~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ca8f0734539f41689b23881749d5105c~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/12c0b5e896cd4e5c805f2cef64f31bbf~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -56,7 +41,7 @@
 
 | 輸入參考圖 | 生成結果（點擊播放） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49dd0a9e42cf4f2180fae80fe7a2a040~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5d3c5ae8b1148849ee646bd7e7e27c1~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e9d48ee6083d4942b7b2c2e3c39ac3b1~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -72,7 +57,7 @@
 
 | 輸入參考圖 | 生成結果（點擊播放） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8b2d7ff033ab4568ba2e96bd0ff2c8d1~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4955738fddd94bcc9e6b3c276ee1b288~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/78226d1a908448de8a3c3b5499e09a3d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -87,7 +72,7 @@
 
 | 輸入參考圖 | 生成結果（點擊播放） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/61c58be74d424d558103fb1701ede56a~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e978cd356308465aad4e706d3f52734a~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8584580cfa024fc6bb3e26d79fcef86d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -217,11 +202,11 @@
 | # | 能力 | Cases | 入口 |
 |---|------|:-----:|------|
 | 01 | 一致性全面提升 | 6 | [查看 →](../use-cases/zh-TW/01-consistency.md) |
-| 02 | 運鏡和動作精準複刻 | 7 | [查看 →](../use-cases/zh-TW/02-camera-movement.md) |
+| 02 | 運鏡和動作精準複刻 | 6 | [查看 →](../use-cases/zh-TW/02-camera-movement.md) |
 | 03 | 創意模版/複雜特效複刻 | 8 | [查看 →](../use-cases/zh-TW/03-creative-effects.md) |
 | 04 | 劇情補全能力 | 3 | [查看 →](../use-cases/zh-TW/04-story-completion.md) |
 | 05 | 視頻延長 | 4 | [查看 →](../use-cases/zh-TW/05-video-extension.md) |
-| 06 | 音色更準，聲音更真 | 10 | [查看 →](../use-cases/zh-TW/06-audio-voice.md) |
+| 06 | 音色更準，聲音更真 | 6 | [查看 →](../use-cases/zh-TW/06-audio-voice.md) |
 | 07 | 一鏡到底 | 5 | [查看 →](../use-cases/zh-TW/07-continuity.md) |
 | 08 | 視頻編輯 | 5 | [查看 →](../use-cases/zh-TW/08-video-editing.md) |
 | 09 | 音樂卡點 | 4 | [查看 →](../use-cases/zh-TW/09-music-sync.md) |
@@ -252,15 +237,3 @@
 ## 🤝 貢獻
 
 歡迎提交新的案例和 Prompt 模板，直接提 PR 即可！
-
----
-
-## 🚀 Seedance 2.0 Gateway Service 搶先體驗
-
-透過 EvoLink 搶先體驗 Seedance 2.0 Gateway Service — 立即開始建構多模態 AI 影片應用。
-
-<p align="center">
-  <a href="https://Seedance2api.app"><strong>👉 申請搶先體驗 →</strong></a>
-</p>
-
-`jimeng` `seedance` `ai-video` `multimodal` `prompts` `video-generation` `bytedance`

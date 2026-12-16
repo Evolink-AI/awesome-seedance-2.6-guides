@@ -4,22 +4,7 @@
 
 # 🎬 Seedance 2.0 · 完全使用ガイド
 
-<p align="center">
-  <a href="https://evolink.ai/seedance-2-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2-guide">
-    <img src="./assets/banner.jpg" alt="Seedance 2.0 Human Face Now Available Try Now" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Seedance 2.0<br>Human Face Now Available<br>Try Now</strong>
-</p>
-
-> **公式ユースケース＆プロンプト集** | マルチモーダルAIビデオ生成実践ガイド
->
-> 🚀 **[evolink.ai](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide)** は安定した Seedance 1、Seedance 1.5、および近日公開予定の Seedance 2.0 サービスを提供しています
-
----
-
+[← Seedance 2.6](../README_ja.md) · [中国語版の全55例](../use-cases/zh-CN/README.md) · [ガイド全文 · 2.0](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/seedance-2-guide/README.ja.md)
 
 ## ✨ なぜ Seedance 2.0 なのか？
 
@@ -39,7 +24,7 @@
 
 | 入力参考画像 | 生成結果（クリックして再生） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/bf952dc4980f4b1bb2ea4566ca67241e~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ca8f0734539f41689b23881749d5105c~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/12c0b5e896cd4e5c805f2cef64f31bbf~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -53,7 +38,7 @@
 
 | 入力参考画像 | 生成結果（クリックして再生） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49dd0a9e42cf4f2180fae80fe7a2a040~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5d3c5ae8b1148849ee646bd7e7e27c1~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e9d48ee6083d4942b7b2c2e3c39ac3b1~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -67,7 +52,7 @@
 
 | 入力参考画像 | 生成結果（クリックして再生） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8b2d7ff033ab4568ba2e96bd0ff2c8d1~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4955738fddd94bcc9e6b3c276ee1b288~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/78226d1a908448de8a3c3b5499e09a3d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -81,7 +66,7 @@
 
 | 入力参考画像 | 生成結果（クリックして再生） |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/61c58be74d424d558103fb1701ede56a~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e978cd356308465aad4e706d3f52734a~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8584580cfa024fc6bb3e26d79fcef86d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -211,15 +196,15 @@
 | # | 能力 | ケース | エントリー |
 |---|------|:-----:|------|
 | 01 | 一貫性の全面的な向上 | 6 | [表示 →](../use-cases/ja/01-consistency.md) |
-| 02 | カメラ移動とアクションの正確な複製 | 7 | [表示 →](../use-cases/ja/02-camera-movement.md) |
+| 02 | カメラ移動とアクションの正確な複製 | 6 | [表示 →](../use-cases/ja/02-camera-movement.md) |
 | 03 | クリエイティブテンプレート/複雑な特効複製 | 8 | [表示 →](../use-cases/ja/03-creative-effects.md) |
 | 04 | ストーリー補完能力 | 3 | [表示 →](../use-cases/ja/04-story-completion.md) |
-| 05 | ビデオ延長 | 4 | [表示 →](../use-cases/ja/05-video-extension.md) |
-| 06 | より正確な音色、より真実の音 | 10 | [表示 →](../use-cases/ja/06-audio-voice.md) |
-| 07 | ワンショット | 5 | [表示 →](../use-cases/ja/07-continuity.md) |
-| 08 | ビデオ編集 | 5 | [表示 →](../use-cases/ja/08-video-editing.md) |
-| 09 | 音楽同期 | 4 | [表示 →](../use-cases/ja/09-music-sync.md) |
-| 10 | 感情表現 | 3 | [表示 →](../use-cases/ja/10-emotion.md) |
+| 05 | ビデオ延長 | 2 | [表示 →](../use-cases/ja/05-video-extension.md) |
+| 06 | より正確な音色、より真実の音 | 1 | [表示 →](../use-cases/ja/06-audio-voice.md) |
+| 07 | ワンショット | 1 | [表示 →](../use-cases/ja/07-continuity.md) |
+| 08 | ビデオ編集 | 1 | [表示 →](../use-cases/ja/08-video-editing.md) |
+| 09 | 音楽同期 | 1 | [表示 →](../use-cases/ja/09-music-sync.md) |
+| 10 | 感情表現 | 1 | [表示 →](../use-cases/ja/10-emotion.md) |
 
 ---
 
@@ -246,15 +231,3 @@
 ## 🤝 貢献
 
 新しいケースとプロンプトテンプレートの提出を歓迎します。直接PRを提出してください！
-
----
-
-## 🚀 Seedance 2.0 Gateway Service 早期アクセス
-
-EvoLink を通じて Seedance 2.0 Gateway Service に早期アクセス — マルチモーダル AI 動画アプリケーションの構築を今すぐ始めましょう。
-
-<p align="center">
-  <a href="https://Seedance2api.app"><strong>👉 早期アクセスに申し込む →</strong></a>
-</p>
-
-`jimeng` `seedance` `ai-video` `multimodal` `prompts` `video-generation` `bytedance`

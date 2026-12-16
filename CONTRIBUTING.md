@@ -1,105 +1,21 @@
-# 贡献指南
+# Contributing to the Seedance guides
 
-感谢您对 即梦 Seedance 2.0 使用手册 项目的关注！我们欢迎各种形式的贡献。
+## Credits, corrections and media
 
-## 如何贡献
+For a missing credit, rights concern or broken clip, [open an issue](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/issues). Include the page link, case number, language and a public source for the correction. Keep personal details and private files out of public issues.
 
-### 1. 报告问题
+For a new example, describe the camera work and provide the original link and publication credit. Include only media that can be shared publicly. Keep feedback specific and respectful.
 
-如果您发现文档中的错误或需要补充的内容：
+[Read the update checklist](docs/maintenance.md) before opening a pull request. Include the languages and screen sizes you verified.
 
-1. 点击 GitHub 仓库的 **Issues** 标签
-2. 点击 **New Issue**
-3. 选择适当的模板（Bug 报告或功能建议）
-4. 详细描述问题或建议
+## Working on a change
 
-### 2. 提交改进
+Use Git and Python 3.9 or later for the local checks. Create a branch in your fork, keep each change focused and open a pull request against `main`. A maintainer can then compare the media, translations and source before merging. Please follow the [community guidelines](CODE_OF_CONDUCT.md).
 
-#### 小型修改（错别字、格式调整）
+For a security concern, follow the [EvoLink security policy](https://github.com/Evolink-AI/.github/blob/main/SECURITY.md) and send the details privately.
 
-1. 在 GitHub 上直接编辑文件
-2. 提交 Pull Request
+## 署名、版权或失效素材
 
-#### 大型修改（新增章节、案例）
+请在 [GitHub Issues](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/issues) 提供页面地址、案例编号、语言和可公开核对的来源。涉及署名或版权时，请写明需要更正或移除的内容。请勿公开个人信息和私密文件。
 
-1. Fork 本仓库
-2. 创建您的特性分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交您的更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 打开一个 Pull Request
-
-### 3. 分享案例
-
-如果您有优秀的使用案例想要分享：
-
-1. 按照 `examples/case-xx-name.md` 的格式创建文件
-2. 包含以下内容：
-   - 场景描述
-   - 使用的素材（图片描述即可）
-   - Prompt 文本
-   - 效果说明
-3. 提交 Pull Request
-
----
-
-## 内容规范
-
-### 文档格式
-
-- 使用 Markdown 格式
-- 文件编码：UTF-8
-- 使用中文标点符号
-
-### 图片规范
-
-- 优先使用文字描述，避免上传图片
-- 如需引用官方图片，请注明来源
-- 不要上传包含写实人脸的图片
-
-### Prompt 规范
-
-```markdown
-### 案例名称
-
-**场景描述：**
-简要描述这个案例的使用场景
-
-**输入素材：**
-- 图片1：描述
-- 视频1：描述
-- 音频1：描述
-
-**Prompt：**
-```
-@图片1 作为首帧，参考@视频1的运镜...
-```
-
-**效果说明：**
-描述预期效果和注意事项
-```
-
----
-
-## 审核流程
-
-1. 提交 Pull Request
-2. 维护者进行审核
-3. 如有问题，会提出修改建议
-4. 审核通过后合并到主分支
-
----
-
-## 行为准则
-
-- 保持友善和尊重
-- 接受建设性批评
-- 关注对社区最有利的事情
-- 尊重不同的观点和经验
-
----
-
-## 联系方式
-
-如有疑问，请通过 GitHub Issues 联系我们。
-
-再次感谢您的贡献！
+提交案例时，请附上原始链接、发布方和可公开使用的素材，说明值得观察的镜头。提交前请按[维护清单](docs/maintenance.md)检查语言版本、预览图和完整视频。讨论时请尊重作者与其他贡献者。

@@ -1,15 +1,8 @@
 # Guía oficial de Seedance 2.5
 
-[Volver al README del repositorio](../../README.es.md) · [Volver al índice original de Seedance 2](../README.md)
+[Volver al README del repositorio](../../README_es.md) · [Volver al índice original de Seedance 2](../README.md) · [Guía completa · 2.5](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/README.es.md)
 
-> [!NOTE]
-> Los snippets ejecutables actuales siguen usando la ruta estable de la API Seedance 2 mientras Seedance 2.5 early access se despliega. No reemplaces los model IDs verificados `seedance-2.0-*` por IDs 2.5 no verificados.
-
-Seedance 2.5 early access ya está abierto mediante EvoLink. Este repositorio convierte los materiales oficiales de lanzamiento en una guía nativa de GitHub para creadores, desarrolladores y equipos de video con IA.
-
-La guía cubre 36 recursos oficiales: demos de lanzamiento, showcases, control narrativo, expresión multilingüe y edición controlable. Todos son casos oficiales, por eso no añadimos autor ni línea de fuente por caso.
-
-[Get Seedance 2.5 Early Access](https://evolink.ai/seedream-5-0?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.5-guide) · [Ejemplos actuales de API Seedance](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+36 vídeos con clips de referencia y secuencias finales.
 
 ## Vídeo en la mitad superior de la página
 
@@ -21,7 +14,7 @@ La guía cubre 36 recursos oficiales: demos de lanzamiento, showcases, control n
 
 **Prompt:**
 
-```text
+```
 Una secuencia cinematográfica de gráficos en movimiento 3D de 30 segundos de alta gama, que utiliza exquisitos estilos de paisajes en miniatura steampunk y retro, con movimientos de cámara envolventes y penetrantes continuos y suaves.
 [0-10 segundos]: Primer plano macro de la esfera de un reloj de latón antiguo, que se despliega milagrosamente en anillos de engranajes giratorios entrelazados y niebla volumétrica. La cámara penetra hacia abajo a través de los engranajes y un ornitóptero mecánico se eleva hacia el cielo desde un cañón en miniatura hecho de pilas de libros antiguos.
 [10-20 segundos]: La cámara sigue la trayectoria del ornitóptero mientras se desliza hacia adelante, penetrando sin problemas en una caja fantasma de latón ornamentada y giratoria de alta velocidad (Zoetrope), que proyecta la luz y la sombra dinámicas de un caballo mecánico al galope. La luz y la sombra saltaron de la caja, y la escena se transformó instantáneamente en un teleférico suspendido con textura de latón, que viajaba a través del bosque de engranajes mecánicos a lo largo de relucientes rieles de cobre, bañado en una luz dorada de nivel cinematográfico.
@@ -39,7 +32,7 @@ Especificaciones técnicas: texturas mecánicas hiperrealistas, ricos tonos dora
 
 **Prompt:**
 
-```text
+```
 Un cortometraje de ritmo rápido, cinematográfico y con una transición fluida (match-cut) con ritmos electrónicos dinámicos. En el centro del cuadro siempre hay una bola de cristal impecable, con el logotipo luminoso "seedance" grabado en su interior. La bola de cristal mantiene un enfoque extremo y, con el potente ritmo del tambor musical, el fondo cambia sin problemas a alta velocidad:
 Escena 1: Primer plano macro, agua similar a una película salpicando alrededor de la bola de cristal, refractando luces y sombras complejas.
 Escena 2: Un café retro por la mañana. La bola de cristal se coloca sobre la mesa de madera. El fondo es el vapor del café y el flujo borroso de viajeros fuera de la ventana.
@@ -65,7 +58,7 @@ Siga de cerca la edición dinámica del ritmo BGM (transición atascada) y la gr
 
 **Prompt:**
 
-```text
+```
 Cortometraje cinematográfico sobre concepto de marca.<<<image_1_1>>>es el primer fotograma, la pantalla tiembla ligeramente, la cámara se acerca gradualmente y llega a la sombra del árbol que retrocede rápidamente fuera de la ventana. La sombra del árbol retrocede cada vez más rápido y de repente corta a<<<image_2_2>>>, la velocidad disminuye repentinamente, la cámara se mueve lentamente a lo largo del arroyo, los pájaros cantan y las flores son fragantes.
 La cámara descendió hacia el agua. El efecto de sonido incluía el sonido de burbujas en el agua. Un grupo de medusas de color naranja nadaba con gracia frente a la cámara.<<<image_3_3>>>. La cámara retrocedió lentamente. Un grupo de peces pequeños pasó junto a la cámara, atravesó el agua y entró por la ventana.<<<image_4_4>>>. La niña miró a izquierda y derecha, observando al pequeño pez.
 La cámara se retira lentamente y la imagen queda desenfocada, luego vuelve a enfocar y la imagen se vuelve clara, cambiando al ritmo de la música: círculos de luz de la ventana del jardín chino<<<image_5_5>>>, vidrieras de iglesias, ojos de buey de aviones, claraboyas de cúpula, ventanales, persianas, buhardillas europeas, ojos de gato en las puertas, visores de cámaras, ojos de pájaros y primeros planos de ojos humanos.
@@ -87,7 +80,7 @@ La pantalla permanece en un primer plano de ojos humanos, luego los ojos se cier
 
 **Prompt:**
 
-```text
+```
 Un vídeo de animación de texto creativo en bucle continuo de 15 segundos, 4K, 30 fps. Cada idioma tarda aproximadamente 1,2 segundos y la transición se logra mediante la disolución, deformación o dispersión de partículas del texto, sin cortes bruscos. La música de fondo tiene un ritmo evidente y un fuerte desfase.
 0-1.2s "Creación" china·Op ilusión óptica fondo negro puro, círculos concéntricos blancos y negros extendidos desde el centro para formar un túnel visual. El carácter chino tridimensional blanco "Creación" sobresale lentamente desde el centro del círculo hacia la cámara. Es atrevido y sans serif con sombras sutiles en los bordes. Los círculos concéntricos crean ondas y distorsiones a medida que avanza el texto, como ondas en el agua. El texto se detuvo después de que sobresalió por completo, luego se disolvió en partículas de crayón azul y se alejó flotando.
 1.2-2.4s Inglés "CREAR" · Fondo de textura de papel kraft amarillo cálido con crayón pintado a mano, trazos ásperos de crayón azul escriben el "CREAR" en inglés en mayúsculas uno por uno. Las pinceladas tienen un granulado pastel evidente y marcas superpuestas, y la última línea horizontal de la E está ligeramente elevada. Después de escribir, la superficie de las letras tiene un ligero brillo ceroso y aparecen líneas auxiliares de lápiz tenues en el fondo. Luego, el texto es absorbido por las líneas de escaneo del CRT y desaparece.
@@ -112,7 +105,7 @@ Un vídeo de animación de texto creativo en bucle continuo de 15 segundos, 4K, 
 
 **Prompt:**
 
-```text
+```
 【Configuración de estilo general】
 Un éxito de taquilla visual de alta gama de 30 segundos con una fuerte sensación cinematográfica y una textura de alta gama. La imagen enfatiza puntos de luz de ensueño (Bokeh), transiciones sedosas de desenfoque de movimiento (Desenfoque de movimiento), iluminación volumétrica y expresión de detalles de materiales ultrarrealistas.
 [Descripción del guión gráfico]
@@ -133,7 +126,7 @@ El ritmo de la cámara se ralentiza y entra en la más hermosa cámara lenta (c�
 
 **Prompt:**
 
-```text
+```
 Una escena de arrecifes de coral de aguas profundas, un mundo submarino tropical dominado por el azul, con una gran área de corales vivos coloridos, saludables y prósperos, incluidos corales ramificados, corales cerebro, corales disco y corales abanicos de mar blandos, con una gran cantidad de peces tropicales que se desplazan naturalmente entre ellos. La vista de cerca es clara y vívida, mientras que la vista de lejos se vuelve gradualmente más azul y gris y el contraste se debilita. La luz natural de arriba es filtrada por el agua de mar para formar una suave luz volumétrica. Hay pequeñas partículas suspendidas y una ligera sensación de flujo en el agua de mar. 8-12 de varios tamaños. El cuerpo en forma de paraguas tiene un suave efecto de bioluminiscencia, los tentáculos revolotean suavemente con las olas y hay tenues puntos de luz púrpura en los extremos de los tentáculos. El tamaño de las medusas es proporcional al de los corales y los peces, y el efecto luminoso es suave y no deslumbrante, formando puntos de luz de ensueño sobre el fondo oscuro del agua del mar. El movimiento del enjambre de medusas es natural, en una espiral que se eleva lentamente, y algunas medusas nadan más allá del frente de la lente, creando un ligero efecto de destello en la lente. Manteniendo la iluminación en tonos azules bajo el agua, el brillo de las medusas coexiste armoniosamente con los débiles reflejos de los corales circundantes. Durante el proceso de natación del grupo de medusas, se generaron burbujas que flotaron, formando la palabra "Seedance" en el mar.
 ```
 
@@ -147,7 +140,7 @@ Una escena de arrecifes de coral de aguas profundas, un mundo submarino tropical
 
 **Prompt:**
 
-```text
+```
 Textura cinematográfica, sensación de alta gama, desierto dorado por la mañana, un museo de arte blanco minimalista flotando sobre las dunas de arena, con finas texturas de piedra y suaves reflejos en la superficie del edificio. La luz del sol atraviesa la arena y el polvo para formar una luz volumétrica, y las dunas a lo lejos están claramente estratificadas. La cámara parte de un panorama del desierto de gran angular, avanza lentamente, atraviesa la arena voladora y entra al interior del edificio flotante. El interior presenta esculturas suspendidas, instalaciones de seda translúcida y un personaje con una túnica blanca, cuya tela se balancea naturalmente con el viento. La cámara se mueve suavemente alrededor de los personajes y, finalmente, las paredes del edificio se abren lentamente para revelar una vasta extensión de cielo y desierto. Estilo publicitario artístico de alta gama, iluminación real, materiales exquisitos, composición a nivel de película, movimiento elegante, surrealista pero auténtico.
 ```
 
@@ -161,7 +154,7 @@ Textura cinematográfica, sensación de alta gama, desierto dorado por la mañan
 
 **Prompt:**
 
-```text
+```
 Un cortometraje de 30 segundos de alto nivel de concepto de marca y gran tensión visual. La apertura adopta una perspectiva invertida surrealista. La cámara gira con la gravedad, mostrando los pies de la modelo con botas de gamuza retro pisando ligeramente las onduladas dunas de arena roja. La lente macro cierra la textura aterciopelada esmerilada de la superficie de las botas y las ásperas partículas de arena roja manchadas en ella. Luego pasa a una serie de montajes llenos de ingravidez y colores de ensueño: jóvenes modelos masculinos y femeninos caen ligeramente hacia atrás en medio del viento ambarino, la arena y la fría luz del borde; la cámara rápidamente muestra un primer plano muy nítido de la cara: el viento y la arena soplan a través de las pestañas manchadas con una pequeña arena dorada, y la modelo usa gafas de sol con montura de metal retro, el sol abrasador y la tormenta de la naturaleza se reflejan claramente en las lentes curvas. Luego, los dedos que llevaban viejos y gruesos anillos de plata rozaron suavemente las ásperas paredes de roca y las cañas bailando con el viento.
 Las imágenes hacen un uso extensivo de un lenguaje óptico altamente expresivo: a través de una lente macro de ángulo muy bajo, a través de los cristales minerales naturales borrosos y claros, el profundo y vasto cielo estrellado y los exploradores que viajan sin sentido son capturados desde arriba. La gran escena está densamente intercalada con primeros planos de alta calidad: la textura de la camisa de lino flameado susurrando con el viento, la mandíbula fría y apretada de la modelo y el brillo del sudor en la piel del cuello brillando bajo la luz de fondo. Combinando lentes de ojo de pez, rápidos movimientos de cámara giratorios y sedosas transiciones de dislocación visual, crea una dinámica misteriosa, vanguardista y llena de tensión salvaje.
 En el clímax del cortometraje, la cámara se aleja dramáticamente, rompiendo la "cuarta pared", revelando que en realidad se trata de un estudio virtual avanzado con un dosel circular con un rastro de estrellas LED gigante y un conjunto de arena roja real, que choca perfectamente con la inmensidad de la naturaleza y la sensación de un estudio industrial pionero. Al final, el ritmo se ralentiza y vuelve a un primer plano de texturas delicadas: una mujer con el pelo despeinado apoyada en un todoterreno retro. La cámara recorre lentamente la pesada pintura metálica moteada y descascarada del vehículo. La mujer casualmente deja que la fina arena de su palma se resbale de sus dedos. La luz lateral fresca y brillante de la luna delinea con precisión los poros de la tela áspera de la chaqueta de cuero desgastada, la luz fría reflejada por la pesada cremallera de metal y el frío contorno facial tridimensional de la mujer. El diseño general presenta una estética de color retro a nivel de película, con un azul nocturno profundo entrelazado con un naranja mineral ardiente. La imagen es atmosférica, libre y llena de tensión de marca de alta calidad. Finalmente, el texto "seedance" aparece elegantemente en el centro de la imagen.
@@ -177,7 +170,7 @@ En el clímax del cortometraje, la cámara se aleja dramáticamente, rompiendo l
 
 **Prompt:**
 
-```text
+```
 Cortometraje sobre patrimonio cultural inmaterial de la Ópera de Pekín, con aire cinematográfico, estética oriental, calidez y sobriedad. Entre bastidores de las compañías de teatro tradicionales y talleres de artesanía, los maestros artesanos confeccionan silenciosamente tocados para la ópera de Pekín, arreglan el vestuario y delinean el maquillaje facial. Los detalles de sus manos son delicados y los hilos de seda, cuentas, pinturas y patrones de bordado son todos de alta calidad. Un joven aprendiz observó atentamente, luego tomó con cuidado las herramientas y completó los pequeños pasos bajo la guía del maestro. El viejo maestro enderezó la cabeza y se arregló la ropa, como si entregara suavemente un oficio y una emoción en sus manos. Finalmente, el joven se vistió pulcramente y se paró junto al escenario donde estaba a punto de subir al escenario. La tenue luz iluminaba su traje y su perfil, y el viejo maestro observaba en silencio detrás de él. El ambiente general es tranquilo, afectuoso y con un sentido de herencia, con pocos subtítulos y líneas apropiadas intercaladas.
 ```
 
@@ -191,7 +184,7 @@ Cortometraje sobre patrimonio cultural inmaterial de la Ópera de Pekín, con ai
 
 **Prompt:**
 
-```text
+```
 "Civilización Oceánica"
 (Ciencia ficción épica / Duna × Interestelar / Ninguna persona real / Escultura de forma de vida)
 [0–5 segundos | Apertura cósmica·El océano como memoria planetaria]
@@ -247,7 +240,7 @@ Estética épica de ciencia ficción / Estructura de civilización de mar de are
 
 **Prompt:**
 
-```text
+```
 El tema es "Floración mecánica". La imagen debe resaltar las ventajas del modelo de vídeo generado en términos de luces y sombras, detalles artísticos, realismo, movimiento de la cámara y sensación cinematográfica de los personajes. El estilo general es un anuncio de marca de tecnología de punta con un fuerte impacto visual. El vídeo utiliza una toma macro de una sola toma, que comienza con los capullos de flores de metal en la oscuridad, ingresa gradualmente a la estructura mecánica precisa dentro de los pétalos y finalmente termina con la flor mecánica floreciendo completamente y la luz extendiéndose hacia afuera como clímax. Requiere iluminación física real, materiales exquisitos de metal y vidrio, movimiento mecánico delicado, composición estable, gradación de color a nivel de película y sin subtítulos.
 ```
 
@@ -261,7 +254,7 @@ El tema es "Floración mecánica". La imagen debe resaltar las ventajas del mode
 
 **Prompt:**
 
-```text
+```
 Requisitos generales de estilo: animación plana en color roca, estética decorativa oriental y de la Ruta de la Seda, textura de pigmento mineral, rojo cinabrio, ocre, verde piedra, ultramar, adornos dorados, texturas de papel y murales, capas planas, sin fotografía real, sin realismo 3D. El ritmo de la imagen cambia de la quietud al movimiento, y luego del movimiento nuevamente a la quietud, resaltando la sensación de viaje y la riqueza de "de la tierra a la copa". La música es alegre y de estilo occidental.
 Plano 1: Las ramas empiezan a aparecer y comienza la riqueza (0-4 segundos)
 Bloques de ocre y bermellón florecen en el papel de la pintura de la Ruta de la Seda, y una rama de granada se extiende desde el lado derecho de la pintura. Las hojas son gruesas y tienen capas evidentes de pigmentos minerales. Una granada regordeta apareció lentamente en la rama. Su caparazón era rojo con oro y su contorno era redondo y tranquilo. La luz del sol cae sobre la cáscara con manchas redondas doradas y puntos de lámina dorada. La superficie de la granada tiene un brillo cálido, como una fruta madura con el tiempo. El temperamento inicial es rico pero comedido.
@@ -295,7 +288,7 @@ Los antiguos patrones de carreteras al fondo se fusionan gradualmente con el esp
 
 **Prompt:**
 
-```text
+```
 De izquierda a derecha, la cámara sigue constantemente a un hombre con un abrigo negro (consulte<<<image_1_1>>>) a través de seis habitaciones conectadas de diferentes colores y atmósferas. La estructura de cada habitación es la misma: paredes blancas, pisos de madera clara en forma de espiga, ventanas francesas dobles del piso al techo y cortinas de gasa blancas, se refieren a<<<image_2_2>>>, pero el paisaje fuera de la ventana y la atmósfera interior son completamente diferentes. El protagonista se mueve a una velocidad constante durante todo el juego, atravesando cada puerta abierta en la pared.
 0-5 segundos, la primera sala, el tema es la lucha cómica estadounidense, el protagonista entra a la sala y pelea con el personaje (<<<image_3_3>>>), el personaje pierde;
 5-10 segundos, la segunda habitación, el tema es cálido, estilo fieltro, la escena fuera de la ventana es un campo de girasoles (<<<image_4_4>>>), la luz interior es de color naranja cálido y suave, y un pintor está pintando girasoles (<<<image_5_5>>>). El protagonista también cambia a un estilo sentido después de entrar;
@@ -321,7 +314,7 @@ La calidad general de la película es un estilo publicitario de moda de alta gam
 
 **Prompt:**
 
-```text
+```
 Produzca un vídeo breve de divulgación científica de 30 segundos sobre los tres mil años de evolución del fútbol. Toda la película utiliza la misma pelota como línea visual principal. La bola rueda, viaja y se deforma desde la antigüedad, conectando diferentes civilizaciones y épocas. El ritmo general es compacto, los gráficos son de alta gama, el cortometraje de ciencia histórica se combina con transiciones artísticas para resaltar la sensación de una bola que abarca tres mil años y la transmisión oral es simple y poderosa.
 Al principio, una bola antigua apareció lentamente desde un fondo negro con una textura del tiempo en la superficie, y luego rodó hacia una escena Cuju del Período de los Reinos Combatientes en China. La imagen se convirtió en un estilo de tinta, haciendo referencia al estilo de<<<image_1_1>>>. Los antiguos vestidos con trajes antiguos jugaban al Cuju en el patio con movimientos elegantes y la pelota rebotaba bajo sus pies. Transmisión oral: Historia de fútbol, ​​empezando por Cuju.
 Luego, la pelota continúa rodando hacia adelante y la imagen pasa naturalmente a una escena de un juego de pelota griego antiguo. La imagen tiene el estilo de una pintura al óleo clásica y el estilo se refiere a<<<image_2_2>>>. El fondo de los pilares cuadrados y de piedra es obvio, y las personas vestidas con túnicas griegas antiguas juegan al fútbol. El panorama es denso e histórico. Boca a boca: a los griegos también les encantan los juegos de pelota.
@@ -346,7 +339,7 @@ Al final, el balón está en el centro de un estadio moderno, y multitudes y ví
 
 **Prompt:**
 
-```text
+```
 Un vídeo tutorial de 30 segundos sobre cómo instalar y utilizar una máquina de café de cápsulas.
 0-2 segundos, el texto del título al principio es: tutorial de instalación y uso de la máquina de café en cápsulas seedance
 2-5 segundos, paso 1: instale el tanque de agua, consulte<<<image_1_1>>>Lente: Plano medio, vista ligeramente superior Posición: Acción en la parte posterior del fuselaje: Alinee el tanque de agua con la ranura en la parte posterior del fuselaje, empújelo verticalmente hacia abajo y escuche un sonido de "clic" para fijarlo en su lugar. Requisitos: muestre claramente la relación de alineación entre la hebilla en el fondo del tanque de agua y la ranura en el fuselaje, y la línea del nivel del agua se puede ver en la parte transparente del tanque de agua.
@@ -379,7 +372,7 @@ Narrador: "El último paso es enjuagar por primera vez. No es necesario introduc
 
 **Prompt:**
 
-```text
+```
 Instrucciones principales: un cortometraje narrativo de una sola toma de 26 segundos, con seguimiento y entrelazado estables, consulte<<<video_1_1>>>, y movimiento envolvente suave, consulte<<<video_2_2>>>. Sensación de viaje suave. La alternancia del día y la noche y el flujo de las cuatro estaciones se realizan dentro de la lente. La protagonista es una mujer europea<<<image_1_3>>>, situada en un mar de gente llena de fuegos artificiales, resaltando la máxima sensación de soledad y la calidad de la cinematografía.
 Movimiento de cámara segmentado y descripción de la escena:
 0-3 segundos (parte posterior suave): la vieja puerta de madera<<<image_2_4>>>se abre con un crujido y la cámara sigue la figura de una mujer europea vestida con<<<image_3_5>>>saliendo. Se detuvo levemente en el umbral. Las calles que había delante estaban moteadas de luces y sombras, y se acercaban sonidos de vendedores ambulantes y multitudes. Parecía distante y lentamente caminó hacia la calle.
@@ -408,7 +401,7 @@ Movimiento de cámara segmentado y descripción de la escena:
 
 **Prompt:**
 
-```text
+```
 Instrucciones principales: un cortometraje narrativo de una sola toma de 26 segundos, con seguimiento y entrelazado estables, consulte<<<video_1_1>>>, y movimiento envolvente suave, consulte<<<video_2_2>>>. Sensación de viaje suave. La alternancia del día y la noche y el flujo de las cuatro estaciones se realizan dentro de la lente. La protagonista es una mujer europea<<<image_1_3>>>, situada en un mar de gente llena de fuegos artificiales, resaltando la máxima sensación de soledad y la calidad de la cinematografía.
 Movimiento de cámara segmentado y descripción de la escena:
 0-3 segundos (parte posterior suave): la vieja puerta de madera<<<image_2_4>>>se abre con un crujido y la cámara sigue la figura de una mujer europea vestida con<<<image_3_5>>>saliendo. Se detuvo levemente en el umbral. Las calles que había delante estaban moteadas de luces y sombras, y se acercaban sonidos de vendedores ambulantes y multitudes. Parecía distante y lentamente caminó hacia la calle.
@@ -437,7 +430,7 @@ Movimiento de cámara segmentado y descripción de la escena:
 
 **Prompt:**
 
-```text
+```
 Instrucciones principales: un cortometraje narrativo de una sola toma de 26 segundos, con seguimiento y entrelazado estables, consulte<<<video_1_1>>>, y movimiento envolvente suave, consulte<<<video_2_2>>>. Sensación de viaje suave. La alternancia del día y la noche y el flujo de las cuatro estaciones se realizan dentro de la lente. La protagonista es una mujer europea<<<image_1_3>>>, situada en un mar de gente llena de fuegos artificiales, resaltando la máxima sensación de soledad y la calidad de la cinematografía.
 Movimiento de cámara segmentado y descripción de la escena:
 0-3 segundos (parte posterior suave): la vieja puerta de madera<<<image_2_4>>>se abre con un crujido y la cámara sigue la figura de una mujer europea vestida con<<<image_3_5>>>saliendo. Se detuvo levemente en el umbral. Las calles que había delante estaban moteadas de luces y sombras, y se acercaban sonidos de vendedores ambulantes y multitudes. Parecía distante y lentamente caminó hacia la calle.
@@ -466,7 +459,7 @@ Movimiento de cámara segmentado y descripción de la escena:
 
 **Prompt:**
 
-```text
+```
 Instrucciones principales: un cortometraje narrativo de una sola toma de 26 segundos, con seguimiento y entrelazado estables, consulte<<<video_1_1>>>, y movimiento envolvente suave, consulte<<<video_2_2>>>. Sensación de viaje suave. La alternancia del día y la noche y el flujo de las cuatro estaciones se realizan dentro de la lente. La protagonista es una mujer europea<<<image_1_3>>>, situada en un mar de gente llena de fuegos artificiales, resaltando la máxima sensación de soledad y la calidad de la cinematografía.
 Movimiento de cámara segmentado y descripción de la escena:
 0-3 segundos (parte posterior suave): la vieja puerta de madera<<<image_2_4>>>se abre con un crujido y la cámara sigue la figura de una mujer europea vestida con<<<image_3_5>>>saliendo. Se detuvo levemente en el umbral. Las calles que había delante estaban moteadas de luces y sombras, y se acercaban sonidos de vendedores ambulantes y multitudes. Parecía distante y lentamente caminó hacia la calle.
@@ -495,7 +488,7 @@ Movimiento de cámara segmentado y descripción de la escena:
 
 **Prompt:**
 
-```text
+```
 El estilo del comercial es brillante y colorido, con galletas frutales como protagonistas, incluidos cuatro sabores: fresa, manzana, uva y naranja. El sabor a fresa hace referencia a<<<image_1_1>>>. Las galletas y las frutas correspondientes están dispuestas en una disposición geométrica con un fuerte sentido de orden. El panorama general es limpio, avanzado y rítmico. La fruta inicial establece rápidamente un enfoque visual, haciendo referencia a la composición de<<<video_1_2>>>, y se vuelve a tocar la música. Luego, las galletas de diferentes sabores se organizan cuidadosamente y se cortan en primeros planos, haciendo referencia a la dinámica y los movimientos de cámara de<<<video_2_3>>>. Durante el clímax, una galleta se rompe y instantáneamente entra en cámara lenta. El sándwich de frutas explota, las migas vuelan y el jugo y el impacto de las partículas se magnifican y muestran. Consulte el impacto de<<<video_3_4>>>. La matriz horizontal forma una parábola rítmica, que hace referencia al movimiento de<<<video_4_5>>>, resaltando la belleza del orden y la riqueza del producto. Luego regrese rápidamente a la edición acelerada. El texto final en inglés Un bocado de frescura, un corazón lleno de deleite cambia rápidamente a la imagen, combinado con el fuerte movimiento rítmico del texto y el cuadro congelado del producto, consulte<<<video_5_6>>>, y finalmente el sentido de la marca se envuelve y las galletas y frutas se extienden en todas direcciones, consulte<<<video_6_7>>>. La imagen está llena de gente joven, enérgica, deliciosa y con ganas de compartir un ambiente publicitario.
 ```
 
@@ -514,7 +507,7 @@ El estilo del comercial es brillante y colorido, con galletas frutales como prot
 
 **Prompt:**
 
-```text
+```
 El estilo del comercial es brillante y colorido, con galletas frutales como protagonistas, incluidos cuatro sabores: fresa, manzana, uva y naranja. El sabor a fresa hace referencia a<<<image_1_1>>>. Las galletas y las frutas correspondientes están dispuestas en una disposición geométrica con un fuerte sentido de orden. El panorama general es limpio, avanzado y rítmico. La fruta inicial establece rápidamente un enfoque visual, haciendo referencia a la composición de<<<video_1_2>>>, y se vuelve a tocar la música. Luego, las galletas de diferentes sabores se organizan cuidadosamente y se cortan en primeros planos, haciendo referencia a la dinámica y los movimientos de cámara de<<<video_2_3>>>. Durante el clímax, una galleta se rompe y instantáneamente entra en cámara lenta. El sándwich de frutas explota, las migas vuelan y el jugo y el impacto de las partículas se magnifican y muestran. Consulte el impacto de<<<video_3_4>>>. La matriz horizontal forma una parábola rítmica, que hace referencia al movimiento de<<<video_4_5>>>, resaltando la belleza del orden y la riqueza del producto. Luego regrese rápidamente a la edición acelerada. El texto final en inglés Un bocado de frescura, un corazón lleno de deleite cambia rápidamente a la imagen, combinado con el fuerte movimiento rítmico del texto y el cuadro congelado del producto, consulte<<<video_5_6>>>, y finalmente el sentido de la marca se envuelve y las galletas y frutas se extienden en todas direcciones, consulte<<<video_6_7>>>. La imagen está llena de gente joven, enérgica, deliciosa y con ganas de compartir un ambiente publicitario.
 ```
 
@@ -533,7 +526,7 @@ El estilo del comercial es brillante y colorido, con galletas frutales como prot
 
 **Prompt:**
 
-```text
+```
 El estilo del comercial es brillante y colorido, con galletas frutales como protagonistas, incluidos cuatro sabores: fresa, manzana, uva y naranja. El sabor a fresa hace referencia a<<<image_1_1>>>. Las galletas y las frutas correspondientes están dispuestas en una disposición geométrica con un fuerte sentido de orden. El panorama general es limpio, avanzado y rítmico. La fruta inicial establece rápidamente un enfoque visual, haciendo referencia a la composición de<<<video_1_2>>>, y se vuelve a tocar la música. Luego, las galletas de diferentes sabores se organizan cuidadosamente y se cortan en primeros planos, haciendo referencia a la dinámica y los movimientos de cámara de<<<video_2_3>>>. Durante el clímax, una galleta se rompe y instantáneamente entra en cámara lenta. El sándwich de frutas explota, las migas vuelan y el jugo y el impacto de las partículas se magnifican y muestran. Consulte el impacto de<<<video_3_4>>>. La matriz horizontal forma una parábola rítmica, que hace referencia al movimiento de<<<video_4_5>>>, resaltando la belleza del orden y la riqueza del producto. Luego regrese rápidamente a la edición acelerada. El texto final en inglés Un bocado de frescura, un corazón lleno de deleite cambia rápidamente a la imagen, combinado con el fuerte movimiento rítmico del texto y el cuadro congelado del producto, consulte<<<video_5_6>>>, y finalmente el sentido de la marca se envuelve y las galletas y frutas se extienden en todas direcciones, consulte<<<video_6_7>>>. La imagen está llena de gente joven, enérgica, deliciosa y con ganas de compartir un ambiente publicitario.
 ```
 
@@ -552,7 +545,7 @@ El estilo del comercial es brillante y colorido, con galletas frutales como prot
 
 **Prompt:**
 
-```text
+```
 El estilo del comercial es brillante y colorido, con galletas frutales como protagonistas, incluidos cuatro sabores: fresa, manzana, uva y naranja. El sabor a fresa hace referencia a<<<image_1_1>>>. Las galletas y las frutas correspondientes están dispuestas en una disposición geométrica con un fuerte sentido de orden. El panorama general es limpio, avanzado y rítmico. La fruta inicial establece rápidamente un enfoque visual, haciendo referencia a la composición de<<<video_1_2>>>, y se vuelve a tocar la música. Luego, las galletas de diferentes sabores se organizan cuidadosamente y se cortan en primeros planos, haciendo referencia a la dinámica y los movimientos de cámara de<<<video_2_3>>>. Durante el clímax, una galleta se rompe y instantáneamente entra en cámara lenta. El sándwich de frutas explota, las migas vuelan y el jugo y el impacto de las partículas se magnifican y muestran. Consulte el impacto de<<<video_3_4>>>. La matriz horizontal forma una parábola rítmica, que hace referencia al movimiento de<<<video_4_5>>>, resaltando la belleza del orden y la riqueza del producto. Luego regrese rápidamente a la edición acelerada. El texto final en inglés Un bocado de frescura, un corazón lleno de deleite cambia rápidamente a la imagen, combinado con el fuerte movimiento rítmico del texto y el cuadro congelado del producto, consulte<<<video_5_6>>>, y finalmente el sentido de la marca se envuelve y las galletas y frutas se extienden en todas direcciones, consulte<<<video_6_7>>>. La imagen está llena de gente joven, enérgica, deliciosa y con ganas de compartir un ambiente publicitario.
 ```
 
@@ -571,7 +564,7 @@ El estilo del comercial es brillante y colorido, con galletas frutales como prot
 
 **Prompt:**
 
-```text
+```
 El estilo del comercial es brillante y colorido, con galletas frutales como protagonistas, incluidos cuatro sabores: fresa, manzana, uva y naranja. El sabor a fresa hace referencia a<<<image_1_1>>>. Las galletas y las frutas correspondientes están dispuestas en una disposición geométrica con un fuerte sentido de orden. El panorama general es limpio, avanzado y rítmico. La fruta inicial establece rápidamente un enfoque visual, haciendo referencia a la composición de<<<video_1_2>>>, y se vuelve a tocar la música. Luego, las galletas de diferentes sabores se organizan cuidadosamente y se cortan en primeros planos, haciendo referencia a la dinámica y los movimientos de cámara de<<<video_2_3>>>. Durante el clímax, una galleta se rompe y instantáneamente entra en cámara lenta. El sándwich de frutas explota, las migas vuelan y el jugo y el impacto de las partículas se magnifican y muestran. Consulte el impacto de<<<video_3_4>>>. La matriz horizontal forma una parábola rítmica, que hace referencia al movimiento de<<<video_4_5>>>, resaltando la belleza del orden y la riqueza del producto. Luego regrese rápidamente a la edición acelerada. El texto final en inglés Un bocado de frescura, un corazón lleno de deleite cambia rápidamente a la imagen, combinado con el fuerte movimiento rítmico del texto y el cuadro congelado del producto, consulte<<<video_5_6>>>, y finalmente el sentido de la marca se envuelve y las galletas y frutas se extienden en todas direcciones, consulte<<<video_6_7>>>. La imagen está llena de gente joven, enérgica, deliciosa y con ganas de compartir un ambiente publicitario.
 ```
 
@@ -590,7 +583,7 @@ El estilo del comercial es brillante y colorido, con galletas frutales como prot
 
 **Prompt:**
 
-```text
+```
 El estilo del comercial es brillante y colorido, con galletas frutales como protagonistas, incluidos cuatro sabores: fresa, manzana, uva y naranja. El sabor a fresa hace referencia a<<<image_1_1>>>. Las galletas y las frutas correspondientes están dispuestas en una disposición geométrica con un fuerte sentido de orden. El panorama general es limpio, avanzado y rítmico. La fruta inicial establece rápidamente un enfoque visual, haciendo referencia a la composición de<<<video_1_2>>>, y se vuelve a tocar la música. Luego, las galletas de diferentes sabores se organizan cuidadosamente y se cortan en primeros planos, haciendo referencia a la dinámica y los movimientos de cámara de<<<video_2_3>>>. Durante el clímax, una galleta se rompe y instantáneamente entra en cámara lenta. El sándwich de frutas explota, las migas vuelan y el jugo y el impacto de las partículas se magnifican y muestran. Consulte el impacto de<<<video_3_4>>>. La matriz horizontal forma una parábola rítmica, que hace referencia al movimiento de<<<video_4_5>>>, resaltando la belleza del orden y la riqueza del producto. Luego regrese rápidamente a la edición acelerada. El texto final en inglés Un bocado de frescura, un corazón lleno de deleite cambia rápidamente a la imagen, combinado con el fuerte movimiento rítmico del texto y el cuadro congelado del producto, consulte<<<video_5_6>>>, y finalmente el sentido de la marca se envuelve y las galletas y frutas se extienden en todas direcciones, consulte<<<video_6_7>>>. La imagen está llena de gente joven, enérgica, deliciosa y con ganas de compartir un ambiente publicitario.
 ```
 
@@ -609,7 +602,7 @@ El estilo del comercial es brillante y colorido, con galletas frutales como prot
 
 **Prompt:**
 
-```text
+```
 El estilo del comercial es brillante y colorido, con galletas frutales como protagonistas, incluidos cuatro sabores: fresa, manzana, uva y naranja. El sabor a fresa hace referencia a<<<image_1_1>>>. Las galletas y las frutas correspondientes están dispuestas en una disposición geométrica con un fuerte sentido de orden. El panorama general es limpio, avanzado y rítmico. La fruta inicial establece rápidamente un enfoque visual, haciendo referencia a la composición de<<<video_1_2>>>, y se vuelve a tocar la música. Luego, las galletas de diferentes sabores se organizan cuidadosamente y se cortan en primeros planos, haciendo referencia a la dinámica y los movimientos de cámara de<<<video_2_3>>>. Durante el clímax, una galleta se rompe y instantáneamente entra en cámara lenta. El sándwich de frutas explota, las migas vuelan y el jugo y el impacto de las partículas se magnifican y muestran. Consulte el impacto de<<<video_3_4>>>. La matriz horizontal forma una parábola rítmica, que hace referencia al movimiento de<<<video_4_5>>>, resaltando la belleza del orden y la riqueza del producto. Luego regrese rápidamente a la edición acelerada. El texto final en inglés Un bocado de frescura, un corazón lleno de deleite cambia rápidamente a la imagen, combinado con el fuerte movimiento rítmico del texto y el cuadro congelado del producto, consulte<<<video_5_6>>>, y finalmente el sentido de la marca se envuelve y las galletas y frutas se extienden en todas direcciones, consulte<<<video_6_7>>>. La imagen está llena de gente joven, enérgica, deliciosa y con ganas de compartir un ambiente publicitario.
 ```
 
@@ -628,7 +621,7 @@ El estilo del comercial es brillante y colorido, con galletas frutales como prot
 
 **Prompt:**
 
-```text
+```
 El estilo publicitario de animación 3D, los colores brillantes y transparentes, y la pulpa y el jugo deben tener una fuerte sensación de frescura e impacto. El temperamento general es como el de un cortometraje de animación comercial de alta calidad con un poco de humor exagerado. El personaje del lagarto cornudo del desierto es lindo, inteligente y expresivo. Consulte<<<image_1_1>>>. La textura de la imagen se refiere a la suave luz natural, la fina textura de la piel y la pelusa, la macro profundidad de campo de ensueño y una sensación realmente infantil en la imagen.
 0-3 segundos: la imagen muestra un desierto expuesto al sol abrasador. El aire estaba distorsionado por el calor, la arena estaba caliente y parecía que el humo se elevaba a lo lejos. Un lagarto cornudo del desierto yacía sobre la arena caliente, con la lengua ligeramente colgando y los ojos desenfocados, casi secándose al sol. Dio dos pasos y se balanceó, y todo el lagarto cornudo del desierto estuvo a punto de "evaporarse".
 Los efectos de sonido incluyen el zumbido de las olas de calor y un crujido seco ligeramente exagerado.
@@ -666,7 +659,7 @@ Los subtítulos sólo pueden conservar el nombre de la marca, sin añadir demasi
 
 **Prompt:**
 
-```text
+```
 Cortometraje cinematográfico de carreras juveniles de 30 segundos, estilo animación 2d. El protagonista es un joven conductor que conduce una motocicleta para participar en competiciones de alto nivel. El estilo general es apasionado, juvenil, emocionalmente intenso y cinematográfico, con un comienzo, una transición y un arco emocional claros y completos. En toda la película sólo se utilizan dos tipos de movimientos de cámara: seguimiento de alta velocidad y sonido envolvente en cámara lenta. Hay muy pocas líneas y aparecen naturalmente como fragmentos de memoria. El tono es sincero, gentil y comedido, sin gritar consignas ni sensacionalismo excesivo. No sientas un desastre, no te expreses negativamente y no exageres la ciencia ficción. Se centra en el amor, el apoyo, el contraataque y el crecimiento en la carrera de la juventud.
 0 segundos a 5 segundos
 La pista comienza al anochecer con carreras intensas y de alta velocidad. La cámara sigue la motocicleta del joven a gran velocidad hasta el suelo. Los neumáticos rozan el borde de la pista. La moto ruge, el viento sopla con fuerza y ​​el ambiente es tenso y fogoso. El joven estaba concentrado y el sol poniente dibujaba reflejos nítidos en la carrocería metálica del coche.
@@ -701,7 +694,7 @@ La cámara rodea la locomotora en el aire para obtener un primer plano panorámi
 
 **Prompt:**
 
-```text
+```
 Vídeo en primera persona de un dron FPV de una sola toma, 33 segundos de toma larga continua, sin edición, sin saltos ni transiciones. La cámara comienza desde el interior de las nubes a gran altitud y forma una línea de vuelo descendente continua a lo largo de las nubes, la niebla, la luz y la sombra, los valles, las cascadas, los lagos, los campos de flores, los edificios urbanos y las plazas cercanas al suelo. 11 bloques de visualización de idiomas claros e independientes aparecen en secuencia durante todo el proceso. Cada bloque sólo muestra el texto correspondiente a un único idioma. No se pueden mezclar, superponer ni agregar otros idiomas.
 0 a 3 segundos, las nubes<<<image_1_1>>>forman naturalmente "Hola" en chino;
 3–6 segundos,<<<image_2_2>>>Niebla y luz volumétrica en inglés “Hello”;
@@ -732,7 +725,7 @@ La atmósfera general es la de un amanecer temprano en la mañana, con luz de fo
 
 **Prompt:**
 
-```text
+```
 Estilo de acción en vivo, edición rápida, sensación cinematográfica, 4K, 24 fps, luz natural cálida, interpretaciones de personajes reales, sincronización de labios natural, sin subtítulos. Tomando la entrega de una flor como pista visual central de todo el vídeo, la flor se propaga rápidamente de un país a otro, conectando diferentes regiones y personas de todo el mundo. En cada escena, un personaje toma las flores, sonríe sinceramente y dice "gracias" en el idioma local. El ritmo general es enérgico y suave, y las tomas son dinámicas, enfatizando la atmósfera real de la vida callejera, las cálidas conexiones interculturales y la transmisión de buena voluntad entre las personas.
 Método de transición: en la toma anterior, un personaje entregó la flor fuera de la pantalla y en la siguiente toma, otro personaje atrapó la flor en la nueva escena.
 O utilice panorámicas rápidas, desenfoque de movimiento u oclusión de primer plano para completar transiciones fluidas
@@ -766,7 +759,7 @@ Escena 9<<<image_9_9>>>Calles coreanas, ambiente urbano moderno. La joven tomó 
 
 **Prompt:**
 
-```text
+```
 Mantén los personajes, el entorno de la jungla, el movimiento de la cámara, la composición, el ritmo de acción y la duración de<<<video_1_1>>>sin cambios.
 Un arco de energía azul-blanco y una flecha luminosa<<<image_1_2>>>aparecen lentamente en la mano del personaje. El cuerpo del arco se forma gradualmente mediante la polimerización de arcos y partículas débiles, con una delicada textura de corriente que fluye, una ligera luz volumétrica y un contorno de energía estable. Durante el proceso de tensar el arco, la flecha se condensa en una flecha de energía de alto brillo en el centro de la cuerda del arco. En el momento en que el personaje se suelta, la flecha se dispara a gran velocidad, dejando una trayectoria de energía brillante, esbelta, continua y nítida.
 ```
@@ -786,7 +779,7 @@ Un arco de energía azul-blanco y una flecha luminosa<<<image_1_2>>>aparecen len
 
 **Prompt:**
 
-```text
+```
 Mantén los personajes, el entorno de la jungla, el movimiento de la cámara, la composición, el ritmo de acción y la duración de<<<video_1_1>>>sin cambios.
 Un arco de energía azul-blanco y una flecha luminosa<<<image_1_2>>>aparecen lentamente en la mano del personaje. El cuerpo del arco se forma gradualmente mediante la polimerización de arcos y partículas débiles, con una delicada textura de corriente que fluye, una ligera luz volumétrica y un contorno de energía estable. Durante el proceso de tensar el arco, la flecha se condensa en una flecha de energía de alto brillo en el centro de la cuerda del arco. En el momento en que el personaje se suelta, la flecha se dispara a gran velocidad, dejando una trayectoria de energía brillante, esbelta, continua y nítida.
 ```
@@ -806,7 +799,7 @@ Un arco de energía azul-blanco y una flecha luminosa<<<image_1_2>>>aparecen len
 
 **Prompt:**
 
-```text
+```
 Elimine el dron en la pantalla<<<video_1_1>>>y el borde de la pista/carrocería en primer plano en la esquina inferior izquierda y, naturalmente, complete el área eliminada.
 Mantenga el grupo de jirafas, las ramas de los árboles, los pastizales distantes, la luz de fondo dorada del atardecer, la perspectiva aérea y la composición de la toma completamente sin cambios. El fondo completo debe ser coherente con el entorno circundante, generando cielo natural, huecos entre ramas de árboles y detalles de césped sin manchas, parpadeos, deformaciones, imágenes fantasma o golpes. Asegúrese de que la sincronización de los fotogramas frontal y posterior del video sea consistente, que el movimiento sea continuo, que las transiciones de los bordes sean naturales y que la imagen general sea como la imagen real original.
 ```
@@ -826,7 +819,7 @@ Mantenga el grupo de jirafas, las ramas de los árboles, los pastizales distante
 
 **Prompt:**
 
-```text
+```
 Elimine el dron en la pantalla<<<video_1_1>>>y el borde de la pista/carrocería en primer plano en la esquina inferior izquierda y, naturalmente, complete el área eliminada.
 Mantenga el grupo de jirafas, las ramas de los árboles, los pastizales distantes, la luz de fondo dorada del atardecer, la perspectiva aérea y la composición de la toma completamente sin cambios. El fondo completo debe ser coherente con el entorno circundante, generando cielo natural, huecos entre ramas de árboles y detalles de césped sin manchas, parpadeos, deformaciones, imágenes fantasma o golpes. Asegúrese de que la sincronización de los fotogramas frontal y posterior del video sea consistente, que el movimiento sea continuo, que las transiciones de los bordes sean naturales y que la imagen general sea como la imagen real original.
 ```
@@ -846,7 +839,7 @@ Mantenga el grupo de jirafas, las ramas de los árboles, los pastizales distante
 
 **Prompt:**
 
-```text
+```
 Se reemplazó la versión original del video de artes marciales para dos personas<<<video_1_1>>>con una prueba de viento con las manos vacías antes de un duelo con armas frías.
 La escena se reemplaza con una plataforma de castillo de piedra medieval, un antiguo patio, una plataforma exterior de fortaleza de montaña o un simple campo de duelo de ladrillos de piedra. El fondo es la antigua muralla del castillo, el viento, la niebla, la línea montañosa distante y el suelo es plano y de piedra<<<image_1_2>>>.
 La ropa del hombre con ropa oscura en el video se reemplaza por<<<image_2_3>>>, y la ropa del hombre con ropa clara en el video se reemplaza por<<<image_3_4>>>. La acción sigue siendo la misma, sin cambiar el ritmo original.
@@ -868,7 +861,7 @@ Los efectos especiales de la IA solo mejoran el entorno y la textura: ropa arras
 
 **Prompt:**
 
-```text
+```
 Se reemplazó la versión original del video de artes marciales para dos personas<<<video_1_1>>>con una prueba de viento con las manos vacías antes de un duelo con armas frías.
 La escena se reemplaza con una plataforma de castillo de piedra medieval, un antiguo patio, una plataforma exterior de fortaleza de montaña o un simple campo de duelo de ladrillos de piedra. El fondo es la antigua muralla del castillo, el viento, la niebla, la línea montañosa distante y el suelo es plano y de piedra<<<image_1_2>>>.
 La ropa del hombre con ropa oscura en el video se reemplaza por<<<image_2_3>>>, y la ropa del hombre con ropa clara en el video se reemplaza por<<<image_3_4>>>. La acción sigue siendo la misma, sin cambiar el ritmo original.

@@ -10,6 +10,8 @@
 
 ---
 
+<a id="case-2-3-6-0"></a>
+
 ## Fall 2-3-6-0 · Fisheye-Pferdefkopf + Multi-Video-Soundeffekt-Referenz
 
 **Eingabe:** 3 Referenzvideos
@@ -22,7 +24,7 @@ Feste Kamera. Zentrales Fisheye-Objektiv, das durch ein kreisförmiges Loch nach
 
 | ▶ Fisheye-Referenz | ▶ Pferd-Referenz | ▶ Generiertes Ergebnis |
 |:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-6/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-6/1/ref1.mp4) | [![▶ ref2](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-6/1/ref2.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-6/1/ref2.mp4) | [![▶ Zum Abspielen klicken](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-6/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-6/1/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f333c741cb6a4f8abee37cecc236eb93~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7ad0c45bc07f49c1bd170dde4d44f7dd~tplv-e844mpvzdi-image.image) | [![▶ ref2](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/cb833823936b4bffaefcee7b2d5a7d41~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2dd68502ec64427283a0582a236e0a80~tplv-e844mpvzdi-image.image) | [![▶ Zum Abspielen klicken](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/fa3301bdc5e7405d96fd7c80a1ccedf0~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/03b056e6e1434456b30ae1a3c037ddb6~tplv-e844mpvzdi-image.image) |
 
 ---
 

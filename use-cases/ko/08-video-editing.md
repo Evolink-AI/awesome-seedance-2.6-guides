@@ -10,6 +10,8 @@
 
 ---
 
+<a id="case-2-3-8-1"></a>
+
 ## 사례 2-3-8-1 · 플롯 반전 (고대 의상 다리 푸시)
 
 **입력:** 1개의 원본 비디오
@@ -22,7 +24,7 @@
 
 | ▶ 원본 비디오 | ▶ 생성 결과 |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/ref1.mp4) | [![▶ 재생하려면 클릭](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-8/1/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/5b443e026db24ed5aecbd1d1aa250f6e~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/9174aeccced04d3188dc17636e354b44~tplv-e844mpvzdi-image.image) | [![▶ 재생하려면 클릭](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ff83d54fa55946f9a8713bf74b4b637b~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4e11b20589684979bc05c282a56c560e~tplv-e844mpvzdi-image.image) |
 
 ---
 

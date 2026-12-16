@@ -12,6 +12,8 @@
 
 ---
 
+<a id="case-2-3-5-1"></a>
+
 ## Case 2-3-5-1 · Donkey Riding Motorcycle Brain-Hole Ad (Extend 15s)
 
 **Input:** 2 character reference images + 1 original video
@@ -27,9 +29,11 @@ Scene 3: Background is snowy mountain shot. Donkey rides motorcycle flying over 
 
 | ref1 | ref2 | ▶ Original Video | ▶ Generated Result |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref2.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.mp4) | [![▶ Click to Play](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/526949bd8d6041c89f281d694a667280~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f46fae9797654683b9b5dd189d968ae0~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/6ff87c7906744a5a9ad0740a3c54be6a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/1f6cf5efa5b84b13b87b5e1064bc74b3~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/175d55328f174916bd8497cee51a6f67~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a0267e9b373144d399673c912420a079~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-5-2"></a>
 
 ## Case 2-3-5-2 · Fitness Ad (Extend 6s)
 
@@ -44,9 +48,11 @@ Extend the video by 6 seconds. Electric guitar energetic music appears. "JUST DO
 
 | ref1 (Fitness Clothing) | ref2 (Logo) | ▶ Original Video | ▶ Generated Result |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref2.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.mp4) | [![▶ Click to Play](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/baafbbb9279342b896cb95f97163f603~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49b4ae52d8704b21b072617285688648~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a9529689309446958f59f2321b74b1ee~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/b0ec4c068bb447be8b0c61163faa7e43~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e13d61286dd24e588c1075029de8142a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/91713bfcd377453eb9d2bc9e3dd49345~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-5-3"></a>
 
 ## Case 2-3-5-3 · Coffee Brand Ending (Extend 15s)
 
@@ -61,9 +67,11 @@ Extend @video1 by 15 seconds. 1-5 seconds: Light and shadow pass slowly through 
 
 | ▶ Original Video | ▶ Generated Result |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/ref1.mp4) | [![▶ Click to Play](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ef68cc988e6b47ffa1041b8929764b2c~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/45491c93c03b4ff0a56e8a86e3e05a6a~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7e6f07bd9db642df923ae692e56426eb~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e24d176f7cfb4ddd971a5546a157ccce~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-5-4"></a>
 
 ## Case 2-3-5-4 · Street Sunflowers (Extend Forward 10s)
 
@@ -78,7 +86,7 @@ Extend forward by 10 seconds. In warm afternoon light, the camera starts from th
 
 | ▶ Original Video | ▶ Generated Result |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/ref1.mp4) | [![▶ Click to Play](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7b2d7d6719064cb7b0c13270ace075aa~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/861ab54a460c48b4bb65ee894e4058fe~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/92e9cec0571349c886caf8d41527d830~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/0d65a10a16b1471e8f0691149162a0ae~tplv-e844mpvzdi-image.image) |
 
 ---
 

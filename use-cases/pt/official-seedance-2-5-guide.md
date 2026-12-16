@@ -1,15 +1,8 @@
 # Guia oficial do Seedance 2.5
 
-[Voltar ao README do repositório](../../README.pt.md) · [Voltar ao índice original do Seedance 2](../README.md)
+[Voltar ao README do repositório](../../README_pt.md) · [Voltar ao índice original do Seedance 2](../README.md) · [Guia completo · 2.5](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/README.pt.md)
 
-> [!NOTE]
-> Os exemplos executáveis atuais ainda usam o caminho estável da API Seedance 2 enquanto o early access do Seedance 2.5 está sendo lançado. Não substitua model IDs verificados `seedance-2.0-*` por IDs 2.5 não verificados.
-
-O early access do Seedance 2.5 já está aberto pela EvoLink. Este repositório transforma os materiais oficiais de lançamento em um guia nativo do GitHub para criadores, desenvolvedores e equipes de vídeo com IA.
-
-A guia cobre 36 mídias oficiais em demos, showcases, controle narrativo, expressão multilíngue e edição controlável. Como são casos oficiais, não incluímos autor ou fonte por caso.
-
-[Get Seedance 2.5 Early Access](https://evolink.ai/seedream-5-0?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.5-guide) · [Exemplos atuais da API Seedance](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+36 vídeos, incluindo trechos de referência e cenas finalizadas.
 
 ## Vídeo acima da dobra
 
@@ -21,7 +14,7 @@ A guia cobre 36 mídias oficiais em demos, showcases, controle narrativo, expres
 
 **Prompt:**
 
-```text
+```
 Uma sequência cinematográfica de gráficos em movimento 3D de alta qualidade de 30 segundos, usando requintados estilos de paisagem steampunk e retrô em miniatura, com movimentos de câmera envolventes e penetrantes contínuos e suaves.
 [0-10 segundos]: Macro close-up de um mostrador de relógio de latão antigo, desdobrando-se milagrosamente em anéis de engrenagem giratórios entrelaçados e neblina volumétrica. A câmera penetra para baixo através das engrenagens, e um ornitóptero mecânico paira no céu a partir de um desfiladeiro em miniatura feito de pilhas de livros antigos.
 [10-20 segundos]: A câmera segue a trajetória do ornitóptero enquanto ele desliza para frente, penetrando perfeitamente em uma caixa fantasma de latão ornamentada e rotativa de alta velocidade (Zoetrope), que projeta luz e sombra dinâmicas de um cavalo mecânico galopando. A luz e a sombra saltaram da caixa, e a cena instantaneamente se transformou em um teleférico suspenso com textura de latão, que viajava pela floresta de engrenagens mecânicas ao longo dos trilhos de cobre cintilantes, banhado pela luz dourada da hora do filme.
@@ -39,7 +32,7 @@ Especificações técnicas: Texturas mecânicas hiper-realistas, ricos tons de l
 
 **Prompt:**
 
-```text
+```
 Um curta-metragem de transição cinematográfica contínua e em ritmo acelerado (corte combinado) com batidas eletrônicas dinâmicas. Uma bola de cristal impecável está sempre fixada no centro da pintura, com o logotipo luminoso ‘seedance’ gravado em seu interior. A bola de cristal mantém o foco extremo e, com a poderosa batida da música, o fundo muda perfeitamente em alta velocidade:
 Cena 1: close-up macro, água semelhante a um filme espirrando ao redor da bola de cristal, refratando luz e sombra complexas.
 Cena 2: Um café retrô pela manhã. A bola de cristal é colocada sobre a mesa de madeira. O fundo é o vapor crescente do café e o fluxo borrado de passageiros do lado de fora da janela.
@@ -65,7 +58,7 @@ Acompanhe de perto a edição dinâmica do ritmo BGM (transição travada), a gr
 
 **Prompt:**
 
-```text
+```
 Curta-metragem de conceito de marca cinematográfica.<<<image_1_1>>>é o primeiro quadro, a tela treme levemente, a câmera aumenta gradualmente o zoom e chega à sombra da árvore que se afasta rapidamente do lado de fora da janela. A sombra da árvore recua cada vez mais rápido e de repente corta para<<<image_2_2>>>, a velocidade diminui repentinamente, a câmera se move lentamente ao longo do riacho, os pássaros cantam e as flores ficam perfumadas.
 A câmera desceu até a água. O efeito sonoro incluía o som de bolhas na água. Um grupo de águas-vivas laranja nadou graciosamente na frente da câmera.<<<image_3_3>>>. A câmera recuou lentamente. Um grupo de pequenos peixes passou pela câmera e passou pela água até a janela.<<<image_4_4>>>. A garota olhou para a esquerda e para a direita, observando os peixinhos.
 A câmera recua lentamente e a imagem fica fora de foco, depois focaliza novamente e a imagem fica nítida, mudando ao ritmo da música: janela de jardim chinês<<<image_5_5>>>círculos de luz, vitrais de igreja, vigias de aeronaves, clarabóias de cúpula, janelas salientes, persianas, águas-furtadas europeias, olhos de gato nas portas, visores de câmera, olhos de pássaros e close-ups de olhos humanos.
@@ -87,7 +80,7 @@ A tela fica em um close dos olhos humanos, depois os olhos são fechados e a tel
 
 **Prompt:**
 
-```text
+```
 Um vídeo de animação de texto criativo em loop contínuo de 15 segundos, 4K, 30fps. Cada idioma leva cerca de 1,2 segundos e a transição é obtida por meio de dissolução, deformação ou dispersão de partículas do texto, sem cortes bruscos. A música de fundo tem um ritmo óbvio e um forte atraso
 0-1.2s "Criação" chinesa · Op ilusão de ótica fundo preto puro, círculos concêntricos preto e branco espalhados a partir do centro para formar um túnel visual. O caractere chinês tridimensional branco "Criação" se projeta lentamente do centro do círculo em direção à câmera. É ousado e sem serifa com sombras sutis nas bordas. Os círculos concêntricos criam ondulações e distorções à medida que o texto avança, como ondulações na água. O texto fez uma pausa depois de ficar completamente saliente, depois se dissolveu em partículas de giz de cera azul e flutuou para longe.
 1.2-2.4s Inglês "CRIAR" · Giz de cera pintado à mão fundo de textura de papel kraft amarelo quente, traços de giz de cera azul áspero escrevem o inglês maiúsculo "CRIAR" um por um. As pinceladas apresentam granulação pastel óbvia e marcas sobrepostas, e a última linha horizontal do E é ligeiramente elevada. Após a escrita, a superfície das letras apresenta um leve brilho ceroso e linhas auxiliares de lápis aparecem no fundo. O texto é então sugado para as linhas de varredura do CRT e desaparece.
@@ -112,7 +105,7 @@ Um vídeo de animação de texto criativo em loop contínuo de 15 segundos, 4K, 
 
 **Prompt:**
 
-```text
+```
 【Configuração geral de estilo】
 Um blockbuster visual de alta qualidade de 30 segundos com uma forte sensação cinematográfica e textura de alta qualidade. A imagem enfatiza pontos de luz oníricos (Bokeh), transições sedosas de desfoque de movimento (Motion Blur), iluminação volumétrica e expressão de detalhes de materiais ultra-realistas.
 [Descrição do roteiro]
@@ -133,7 +126,7 @@ O ritmo da câmera desacelera e entra na bela câmera lenta (câmera lenta). Uma
 
 **Prompt:**
 
-```text
+```
 Um cenário de recifes de corais de águas profundas, um mundo subaquático tropical dominado pelo azul, com uma grande área de corais vivos coloridos saudáveis ​​e prósperos, incluindo corais ramificados, corais cerebrais, corais de disco e corais leques do mar macios, com um grande número de peixes tropicais transportados naturalmente entre eles. A visão de perto é clara e vívida, enquanto a visão distante torna-se gradualmente mais azul e mais cinza, e o contraste enfraquece. A luz natural acima é filtrada pela água do mar para formar uma luz volumétrica suave. Existem pequenas partículas suspensas e uma ligeira sensação de fluxo na água do mar. 8-12 de vários tamanhos. O corpo em forma de guarda-chuva tem um efeito de bioluminescência suave, os tentáculos vibram suavemente com as ondas e há pontos fracos de luz roxa nas extremidades dos tentáculos. O tamanho da água-viva é proporcional aos corais e peixes, e o efeito luminoso é suave e não ofuscante, formando pontos de luz oníricos no fundo escuro da água do mar. O movimento do enxame de águas-vivas é natural, em uma espiral que sobe lentamente, e algumas águas-vivas passam nadando pela frente da lente, criando um leve efeito de reflexo de lente. Mantendo a iluminação em tons azuis debaixo d'água, o brilho das águas-vivas coexiste harmoniosamente com os tênues reflexos dos corais circundantes. Durante o processo de natação do grupo das águas-vivas, bolhas foram geradas, e as bolhas flutuaram, formando a palavra “Seedance” no mar.
 ```
 
@@ -147,7 +140,7 @@ Um cenário de recifes de corais de águas profundas, um mundo subaquático trop
 
 **Prompt:**
 
-```text
+```
 Textura cinematográfica, sentido sofisticado, deserto dourado pela manhã, um edifício minimalista de museu de arte branca flutuando acima das dunas de areia, com finas texturas de pedra e reflexos suaves na superfície do edifício. A luz solar passa através da areia e da poeira para formar luz volumétrica, e as dunas ao longe estão claramente em camadas. A câmera parte de um panorama ultra grande angular do deserto, avança lentamente, passa pela areia voadora e entra no interior do edifício flutuante. O interior apresenta esculturas suspensas, instalações de seda translúcida e um personagem com manto branco, com o tecido balançando naturalmente ao vento. A câmera se move suavemente ao redor dos personagens e, finalmente, as paredes do prédio se abrem lentamente para revelar uma vasta extensão de céu e deserto. Estilo de publicidade artística de alta qualidade, iluminação real, materiais requintados, composição de nível de filme, movimento elegante, surreal, mas autêntico.
 ```
 
@@ -161,7 +154,7 @@ Textura cinematográfica, sentido sofisticado, deserto dourado pela manhã, um e
 
 **Prompt:**
 
-```text
+```
 Um curta-metragem de 30 segundos com conceito de marca de alto nível e grande tensão visual. A abertura adota uma perspectiva surreal invertida. A câmera gira com a gravidade, mostrando os pés da modelo com botas retrô de camurça pisando levemente nas onduladas dunas de areia vermelha. A lente macro fecha a textura aveludada fosca da superfície das botas e as partículas ásperas de areia vermelha manchadas nela. Em seguida, corta para uma série de montagens cheias de leveza e cores sonhadoras: jovens modelos masculinos e femininos caem levemente para trás em meio ao vento âmbar e à areia e à luz fria; a câmera corta rapidamente para um close-up muito nítido do rosto - o vento e a areia sopram através dos cílios manchados com minúscula areia dourada, e a modelo usa óculos de sol retrô com armação de metal, o sol escaldante e a tempestade da natureza são claramente refletidos nas lentes curvas. Então, os dedos usando anéis de prata velhos e grossos roçaram suavemente as paredes rochosas ásperas e os juncos dançando ao vento.
 As imagens fazem uso extensivo de uma linguagem de lente altamente expressiva: através de uma lente macro de ângulo muito baixo, através dos cristais minerais naturais turvos e claros, o profundo e vasto céu estrelado e os exploradores viajando desenfreadamente são capturados de cima. A grande cena é densamente intercalada com close-ups de alta qualidade: a textura da camisa de linho farfalhando ao vento, o queixo tenso e frio da modelo e o brilho de suor na pele do pescoço brilhando sob a luz de fundo. Combinando lentes olho de peixe, movimentos rápidos de câmera e transições de deslocamento visual sedosas, cria uma dinâmica misteriosa que é vanguardista e cheia de tensão selvagem.
 No clímax do curta-metragem, a câmera diminui o zoom dramaticamente, quebrando a 'quarta parede', revelando que este é na verdade um estúdio virtual avançado com uma cobertura circular gigante de LED e um verdadeiro conjunto de areia vermelha, colidindo perfeitamente com a vastidão da natureza e a sensação de um estúdio industrial pioneiro. No final, o ritmo desacelera e retorna a um close de texturas delicadas: uma mulher de cabelos desgrenhados encostada em um veículo off-road retrô. A câmera varre lentamente a pintura metálica manchada e descascada do veículo. A mulher deixa casualmente a areia fina da palma da mão escorregar de seus dedos. A luz lateral fria e brilhante do luar delineia com precisão os poros do tecido áspero da jaqueta de couro desgastada, a luz fria refletida pelo zíper de metal pesado e o contorno facial tridimensional frio da mulher. O design geral apresenta uma estética de cores retrô em nível de filme, com azul noturno profundo entrelaçado com laranja mineral ardente. A imagem é atmosférica, gratuita e cheia de tensão de marca de alta qualidade. Por fim, o texto “seedance” aparece graciosamente no centro da imagem.
@@ -177,7 +170,7 @@ No clímax do curta-metragem, a câmera diminui o zoom dramaticamente, quebrando
 
 **Prompt:**
 
-```text
+```
 Curta-metragem de patrimônio cultural imaterial da Ópera de Pequim, com toque cinematográfico, estética oriental, calor e contenção. Nos bastidores das tradicionais trupes de teatro e oficinas de artesanato, mestres artesãos fazem discretamente cocares da Ópera de Pequim, arrumam fantasias e delineiam a maquiagem facial. Os detalhes de suas mãos são delicados e os fios de seda, miçangas, tintas e bordados são todos de alta qualidade. Um jovem aprendiz observou atentamente, depois pegou cuidadosamente as ferramentas e completou os pequenos passos sob a orientação do mestre. O velho mestre endireitou a cabeça e ajeitou as roupas, como se gentilmente entregasse um ofício e uma emoção em suas mãos. Por fim, o jovem estava bem vestido e ficou ao lado do palco onde estava prestes a subir. A luz fraca iluminou seu traje e perfil, e o velho mestre observou silenciosamente atrás dele. A atmosfera geral é tranquila, afetuosa e tem um senso de herança, com poucas legendas e falas apropriadas intercaladas.
 ```
 
@@ -191,7 +184,7 @@ Curta-metragem de patrimônio cultural imaterial da Ópera de Pequim, com toque 
 
 **Prompt:**
 
-```text
+```
 "Civilização Oceânica"
 (Ficção científica épica / Duna × Interestelar / Nenhuma pessoa real / Forma de vida escultural)
 [0–5 segundos | Abertura cósmica·Oceano como memória planetária]
@@ -247,7 +240,7 @@ Estética épica de ficção científica / Estrutura de civilização de dunas, 
 
 **Prompt:**
 
-```text
+```
 O tema é “Desabrochar Mecânico da Flor”. A imagem precisa destacar as vantagens do modelo de vídeo gerado em termos de luz e sombra, detalhes artísticos, realismo, movimento de câmera e sensação cinematográfica do personagem. O estilo geral é uma propaganda de marca de tecnologia de ponta com forte impacto visual. O vídeo usa uma foto macro única, começando pelos botões de flores de metal no escuro, entrando gradualmente na estrutura mecânica precisa dentro das pétalas e, finalmente, terminando com a flor mecânica desabrochando totalmente e a luz se espalhando para fora como o clímax. Requer iluminação física real, materiais requintados de metal e vidro, movimento mecânico delicado, composição estável, gradação de cores no nível do filme e sem legendas.
 ```
 
@@ -261,7 +254,7 @@ O tema é “Desabrochar Mecânico da Flor”. A imagem precisa destacar as vant
 
 **Prompt:**
 
-```text
+```
 Requisitos gerais de estilo: animação plana em cores de rocha, estética decorativa oriental e da Rota da Seda, textura de pigmento mineral, vermelho cinábrio, ocre, verde pedra, ultramarino, enfeites dourados, texturas de papel e murais, camadas planas, sem fotografia real, sem realismo 3D. O ritmo da imagem muda da quietude para o movimento, e depois do movimento de volta para a quietude, destacando a sensação de viagem e riqueza de “da terra à xícara”. A música é alegre e de estilo ocidental.
 Cena 1: Os galhos começam a aparecer e a riqueza começa (0-4 segundos)
 Blocos de ocre e vermelhão florescem no papel da pintura da Rota da Seda, e um ramo de romã se estende do lado direito da pintura. As folhas são grossas e possuem camadas óbvias de pigmentos minerais. Uma romã gorda apareceu lentamente no galho. Sua concha era vermelha com ouro e seu contorno era redondo e silencioso. A luz do sol incide sobre a casca com manchas redondas douradas e pontos de folha de ouro. A superfície da romã tem um brilho quente, como uma fruta amadurecida pelo tempo. O temperamento de abertura é rico, mas contido.
@@ -295,7 +288,7 @@ Os antigos padrões de estradas ao fundo fundem-se gradualmente com o espaço mo
 
 **Prompt:**
 
-```text
+```
 Da esquerda para a direita, a câmera segue continuamente um homem de casaco preto (consulte<<<image_1_1>>>) através de seis salas conectadas de diferentes cores e atmosferas. A estrutura de cada quarto é a mesma: paredes brancas, piso de madeira clara em espinha, janelas duplas francesas do chão ao teto e cortinas de gaze branca, consulte<<<image_2_2>>>, mas o cenário fora da janela e a atmosfera interna são completamente diferentes. O protagonista se move a uma velocidade constante ao longo do jogo, passando por todas as portas abertas na parede.
 0-5 segundos, a primeira sala, o tema é luta em quadrinhos americanos, o protagonista entra na sala e luta contra o personagem (<<<image_3_3>>>), o personagem perde;
 5-10 segundos, a segunda sala, o tema é quente, estilo feltro, a cena fora da janela é um campo de girassóis (<<<image_4_4>>>), a luz interna é laranja quente e suave, e um pintor está pintando girassóis (<<<image_5_5>>>). O protagonista também muda para um estilo sentido após entrar;
@@ -321,7 +314,7 @@ A qualidade geral do filme é um estilo de publicidade de moda de alta qualidade
 
 **Prompt:**
 
-```text
+```
 Produza um pequeno vídeo científico popular de 30 segundos sobre os três mil anos de evolução do futebol. Todo o filme usa a mesma bola como linha visual principal. A bola rola, viaja e se deforma desde os tempos antigos, conectando diferentes civilizações e épocas. O ritmo geral é compacto, os gráficos são sofisticados, o curta-metragem de ciência histórica é combinado com transições artísticas para destacar a sensação de uma bola que abrange três mil anos e a transmissão oral é simples e poderosa.
 No início, uma bola antiga apareceu lentamente no fundo preto com uma textura do tempo na superfície e depois rolou para uma cena de Cuju do Período dos Reinos Combatentes na China. A imagem se transformou em um estilo de tinta, fazendo referência ao estilo de<<<image_1_1>>>. Antigos vestidos com trajes antigos jogavam Cuju no pátio com movimentos elegantes e a bola quicava sob seus pés. Transmissão oral: História do futebol, começando pelo Cuju.
 Então, a bola continua a rolar para frente e a imagem faz uma transição natural para uma antiga cena de jogo de bola na Grécia. A imagem tem o estilo de uma pintura a óleo clássica e o estilo refere-se a<<<image_2_2>>>. O fundo dos pilares quadrados e de pedra é óbvio, e as pessoas vestindo antigas vestes gregas jogam futebol. A imagem é densa e histórica. Boca a boca: os gregos também adoram jogos de bola.
@@ -346,7 +339,7 @@ Ao final, a bola está no centro de um estádio moderno, e multidões e gritos d
 
 **Prompt:**
 
-```text
+```
 Um vídeo tutorial de 30 segundos sobre como instalar e usar uma máquina de café em cápsulas.
 0-2 segundos, o texto do título no início é: instalação da máquina de café cápsula seedance e tutorial de uso
 2-5 segundos, etapa 1: instale o tanque de água, consulte<<<image_1_1>>>Lente: Tiro médio, visão ligeiramente aérea Posição: Ação na parte traseira da fuselagem: Alinhe o tanque de água com a fenda na parte traseira da fuselagem, empurre-o verticalmente para baixo e ouça um som de "clique" para travá-lo no lugar. Requisitos: Exibir claramente a relação de alinhamento entre a fivela na parte inferior do tanque de água e a fenda na fuselagem, e a linha do nível de água pode ser vista na parte transparente do tanque de água.
@@ -379,7 +372,7 @@ Narrador: "O último passo é enxaguar pela primeira vez. Não é necessário co
 
 **Prompt:**
 
-```text
+```
 Instruções principais: Um curta-metragem narrativo de 26 segundos, com rastreamento e entrelaçamento estáveis, consulte<<<video_1_1>>>, e movimento surround suave, consulte<<<video_2_2>>>. Sensação de viagem suave. A alternância do dia e da noite e o fluxo das quatro estações são realizados nas lentes. A protagonista é uma mulher europeia<<<image_1_3>>>, colocada num mar de gente cheia de fogos de artifício, realçando a sensação máxima de solidão e a qualidade da cinematografia.
 Movimento de câmera segmentado e descrição da cena:
 0-3 segundos (parte traseira lisa): A velha porta de madeira<<<image_2_4>>>se abre com um rangido e a câmera segue a figura de uma mulher europeia usando<<<image_3_5>>>saindo. Ele fez uma pequena pausa na soleira. As ruas à frente estavam salpicadas de luz e sombra, e os sons de falcoaria e de multidões se aproximavam. Ela parecia distante e caminhou lentamente para a rua.
@@ -408,7 +401,7 @@ Movimento de câmera segmentado e descrição da cena:
 
 **Prompt:**
 
-```text
+```
 Instruções principais: Um curta-metragem narrativo de 26 segundos, com rastreamento e entrelaçamento estáveis, consulte<<<video_1_1>>>, e movimento surround suave, consulte<<<video_2_2>>>. Sensação de viagem suave. A alternância do dia e da noite e o fluxo das quatro estações são realizados nas lentes. A protagonista é uma mulher europeia<<<image_1_3>>>, colocada num mar de gente cheia de fogos de artifício, realçando a sensação máxima de solidão e a qualidade da cinematografia.
 Movimento de câmera segmentado e descrição da cena:
 0-3 segundos (parte traseira lisa): A velha porta de madeira<<<image_2_4>>>se abre com um rangido e a câmera segue a figura de uma mulher europeia usando<<<image_3_5>>>saindo. Ele fez uma pequena pausa na soleira. As ruas à frente estavam salpicadas de luz e sombra, e os sons de falcoaria e de multidões se aproximavam. Ela parecia distante e caminhou lentamente para a rua.
@@ -437,7 +430,7 @@ Movimento de câmera segmentado e descrição da cena:
 
 **Prompt:**
 
-```text
+```
 Instruções principais: Um curta-metragem narrativo de 26 segundos, com rastreamento e entrelaçamento estáveis, consulte<<<video_1_1>>>, e movimento surround suave, consulte<<<video_2_2>>>. Sensação de viagem suave. A alternância do dia e da noite e o fluxo das quatro estações são realizados nas lentes. A protagonista é uma mulher europeia<<<image_1_3>>>, colocada num mar de gente cheia de fogos de artifício, realçando a sensação máxima de solidão e a qualidade da cinematografia.
 Movimento de câmera segmentado e descrição da cena:
 0-3 segundos (parte traseira lisa): A velha porta de madeira<<<image_2_4>>>se abre com um rangido e a câmera segue a figura de uma mulher europeia usando<<<image_3_5>>>saindo. Ele fez uma pequena pausa na soleira. As ruas à frente estavam salpicadas de luz e sombra, e os sons de falcoaria e de multidões se aproximavam. Ela parecia distante e caminhou lentamente para a rua.
@@ -466,7 +459,7 @@ Movimento de câmera segmentado e descrição da cena:
 
 **Prompt:**
 
-```text
+```
 Instruções principais: Um curta-metragem narrativo de 26 segundos, com rastreamento e entrelaçamento estáveis, consulte<<<video_1_1>>>, e movimento surround suave, consulte<<<video_2_2>>>. Sensação de viagem suave. A alternância do dia e da noite e o fluxo das quatro estações são realizados nas lentes. A protagonista é uma mulher europeia<<<image_1_3>>>, colocada num mar de gente cheia de fogos de artifício, realçando a sensação máxima de solidão e a qualidade da cinematografia.
 Movimento de câmera segmentado e descrição da cena:
 0-3 segundos (parte traseira lisa): A velha porta de madeira<<<image_2_4>>>se abre com um rangido e a câmera segue a figura de uma mulher europeia usando<<<image_3_5>>>saindo. Ele fez uma pequena pausa na soleira. As ruas à frente estavam salpicadas de luz e sombra, e os sons de falcoaria e de multidões se aproximavam. Ela parecia distante e caminhou lentamente para a rua.
@@ -495,7 +488,7 @@ Movimento de câmera segmentado e descrição da cena:
 
 **Prompt:**
 
-```text
+```
 O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoitos frutados, incluindo quatro sabores: morango, maçã, uva e laranja. O sabor morango refere-se a<<<image_1_1>>>. Os biscoitos e as frutas correspondentes estão dispostos em um arranjo geométrico com forte senso de ordem. O quadro geral é limpo, avançado e rítmico. A fruta de abertura rapidamente estabelece o foco visual, remetendo à composição de<<<video_1_2>>>, e a música é repetida. Em seguida, os biscoitos de diferentes sabores são cuidadosamente arrumados e cortados em close, remetendo à dinâmica e aos movimentos de câmera do<<<video_2_3>>>. Durante o clímax, um biscoito se quebra e entra instantaneamente em câmera lenta. O sanduíche de frutas explode, migalhas voam e o impacto do suco e das partículas é ampliado e exibido. Consulte o impacto do<<<video_3_4>>>. A matriz horizontal forma uma parábola rítmica, referenciando o movimento do<<<video_4_5>>>, destacando a beleza do pedido e a riqueza do produto. Em seguida, volte rapidamente para a edição em ritmo acelerado. O texto final em inglês Uma mordida crocante, um coração cheio de alegria é rapidamente transferido para a imagem, combinado com o forte movimento rítmico do texto e quadro congelado do produto, consulte<<<video_5_6>>>e, finalmente, o sentido da marca é encerrado e os biscoitos e frutas são espalhados em todas as direções, consulte<<<video_6_7>>>. A imagem é cheia de jovens, enérgicos, deliciosos e querem compartilhar um clima publicitário.
 ```
 
@@ -514,7 +507,7 @@ O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoito
 
 **Prompt:**
 
-```text
+```
 O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoitos frutados, incluindo quatro sabores: morango, maçã, uva e laranja. O sabor morango refere-se a<<<image_1_1>>>. Os biscoitos e as frutas correspondentes estão dispostos em um arranjo geométrico com forte senso de ordem. O quadro geral é limpo, avançado e rítmico. A fruta de abertura rapidamente estabelece o foco visual, remetendo à composição de<<<video_1_2>>>, e a música é repetida. Em seguida, os biscoitos de diferentes sabores são cuidadosamente arrumados e cortados em close, remetendo à dinâmica e aos movimentos de câmera do<<<video_2_3>>>. Durante o clímax, um biscoito se quebra e entra instantaneamente em câmera lenta. O sanduíche de frutas explode, migalhas voam e o impacto do suco e das partículas é ampliado e exibido. Consulte o impacto do<<<video_3_4>>>. A matriz horizontal forma uma parábola rítmica, referenciando o movimento do<<<video_4_5>>>, destacando a beleza do pedido e a riqueza do produto. Em seguida, volte rapidamente para a edição em ritmo acelerado. O texto final em inglês Uma mordida crocante, um coração cheio de alegria é rapidamente transferido para a imagem, combinado com o forte movimento rítmico do texto e quadro congelado do produto, consulte<<<video_5_6>>>e, finalmente, o sentido da marca é encerrado e os biscoitos e frutas são espalhados em todas as direções, consulte<<<video_6_7>>>. A imagem é cheia de jovens, enérgicos, deliciosos e querem compartilhar um clima publicitário.
 ```
 
@@ -533,7 +526,7 @@ O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoito
 
 **Prompt:**
 
-```text
+```
 O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoitos frutados, incluindo quatro sabores: morango, maçã, uva e laranja. O sabor morango refere-se a<<<image_1_1>>>. Os biscoitos e as frutas correspondentes estão dispostos em um arranjo geométrico com forte senso de ordem. O quadro geral é limpo, avançado e rítmico. A fruta de abertura rapidamente estabelece o foco visual, remetendo à composição de<<<video_1_2>>>, e a música é repetida. Em seguida, os biscoitos de diferentes sabores são cuidadosamente arrumados e cortados em close, remetendo à dinâmica e aos movimentos de câmera do<<<video_2_3>>>. Durante o clímax, um biscoito se quebra e entra instantaneamente em câmera lenta. O sanduíche de frutas explode, migalhas voam e o impacto do suco e das partículas é ampliado e exibido. Consulte o impacto do<<<video_3_4>>>. A matriz horizontal forma uma parábola rítmica, referenciando o movimento do<<<video_4_5>>>, destacando a beleza do pedido e a riqueza do produto. Em seguida, volte rapidamente para a edição em ritmo acelerado. O texto final em inglês Uma mordida crocante, um coração cheio de alegria é rapidamente transferido para a imagem, combinado com o forte movimento rítmico do texto e quadro congelado do produto, consulte<<<video_5_6>>>e, finalmente, o sentido da marca é encerrado e os biscoitos e frutas são espalhados em todas as direções, consulte<<<video_6_7>>>. A imagem é cheia de jovens, enérgicos, deliciosos e querem compartilhar um clima publicitário.
 ```
 
@@ -552,7 +545,7 @@ O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoito
 
 **Prompt:**
 
-```text
+```
 O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoitos frutados, incluindo quatro sabores: morango, maçã, uva e laranja. O sabor morango refere-se a<<<image_1_1>>>. Os biscoitos e as frutas correspondentes estão dispostos em um arranjo geométrico com forte senso de ordem. O quadro geral é limpo, avançado e rítmico. A fruta de abertura rapidamente estabelece o foco visual, remetendo à composição de<<<video_1_2>>>, e a música é repetida. Em seguida, os biscoitos de diferentes sabores são cuidadosamente arrumados e cortados em close, remetendo à dinâmica e aos movimentos de câmera do<<<video_2_3>>>. Durante o clímax, um biscoito se quebra e entra instantaneamente em câmera lenta. O sanduíche de frutas explode, migalhas voam e o impacto do suco e das partículas é ampliado e exibido. Consulte o impacto do<<<video_3_4>>>. A matriz horizontal forma uma parábola rítmica, referenciando o movimento do<<<video_4_5>>>, destacando a beleza do pedido e a riqueza do produto. Em seguida, volte rapidamente para a edição em ritmo acelerado. O texto final em inglês Uma mordida crocante, um coração cheio de alegria é rapidamente transferido para a imagem, combinado com o forte movimento rítmico do texto e quadro congelado do produto, consulte<<<video_5_6>>>e, finalmente, o sentido da marca é encerrado e os biscoitos e frutas são espalhados em todas as direções, consulte<<<video_6_7>>>. A imagem é cheia de jovens, enérgicos, deliciosos e querem compartilhar um clima publicitário.
 ```
 
@@ -571,7 +564,7 @@ O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoito
 
 **Prompt:**
 
-```text
+```
 O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoitos frutados, incluindo quatro sabores: morango, maçã, uva e laranja. O sabor morango refere-se a<<<image_1_1>>>. Os biscoitos e as frutas correspondentes estão dispostos em um arranjo geométrico com forte senso de ordem. O quadro geral é limpo, avançado e rítmico. A fruta de abertura rapidamente estabelece o foco visual, remetendo à composição de<<<video_1_2>>>, e a música é repetida. Em seguida, os biscoitos de diferentes sabores são cuidadosamente arrumados e cortados em close, remetendo à dinâmica e aos movimentos de câmera do<<<video_2_3>>>. Durante o clímax, um biscoito se quebra e entra instantaneamente em câmera lenta. O sanduíche de frutas explode, migalhas voam e o impacto do suco e das partículas é ampliado e exibido. Consulte o impacto do<<<video_3_4>>>. A matriz horizontal forma uma parábola rítmica, referenciando o movimento do<<<video_4_5>>>, destacando a beleza do pedido e a riqueza do produto. Em seguida, volte rapidamente para a edição em ritmo acelerado. O texto final em inglês Uma mordida crocante, um coração cheio de alegria é rapidamente transferido para a imagem, combinado com o forte movimento rítmico do texto e quadro congelado do produto, consulte<<<video_5_6>>>e, finalmente, o sentido da marca é encerrado e os biscoitos e frutas são espalhados em todas as direções, consulte<<<video_6_7>>>. A imagem é cheia de jovens, enérgicos, deliciosos e querem compartilhar um clima publicitário.
 ```
 
@@ -590,7 +583,7 @@ O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoito
 
 **Prompt:**
 
-```text
+```
 O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoitos frutados, incluindo quatro sabores: morango, maçã, uva e laranja. O sabor morango refere-se a<<<image_1_1>>>. Os biscoitos e as frutas correspondentes estão dispostos em um arranjo geométrico com forte senso de ordem. O quadro geral é limpo, avançado e rítmico. A fruta de abertura rapidamente estabelece o foco visual, remetendo à composição de<<<video_1_2>>>, e a música é repetida. Em seguida, os biscoitos de diferentes sabores são cuidadosamente arrumados e cortados em close, remetendo à dinâmica e aos movimentos de câmera do<<<video_2_3>>>. Durante o clímax, um biscoito se quebra e entra instantaneamente em câmera lenta. O sanduíche de frutas explode, migalhas voam e o impacto do suco e das partículas é ampliado e exibido. Consulte o impacto do<<<video_3_4>>>. A matriz horizontal forma uma parábola rítmica, referenciando o movimento do<<<video_4_5>>>, destacando a beleza do pedido e a riqueza do produto. Em seguida, volte rapidamente para a edição em ritmo acelerado. O texto final em inglês Uma mordida crocante, um coração cheio de alegria é rapidamente transferido para a imagem, combinado com o forte movimento rítmico do texto e quadro congelado do produto, consulte<<<video_5_6>>>e, finalmente, o sentido da marca é encerrado e os biscoitos e frutas são espalhados em todas as direções, consulte<<<video_6_7>>>. A imagem é cheia de jovens, enérgicos, deliciosos e querem compartilhar um clima publicitário.
 ```
 
@@ -609,7 +602,7 @@ O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoito
 
 **Prompt:**
 
-```text
+```
 O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoitos frutados, incluindo quatro sabores: morango, maçã, uva e laranja. O sabor morango refere-se a<<<image_1_1>>>. Os biscoitos e as frutas correspondentes estão dispostos em um arranjo geométrico com forte senso de ordem. O quadro geral é limpo, avançado e rítmico. A fruta de abertura rapidamente estabelece o foco visual, remetendo à composição de<<<video_1_2>>>, e a música é repetida. Em seguida, os biscoitos de diferentes sabores são cuidadosamente arrumados e cortados em close, remetendo à dinâmica e aos movimentos de câmera do<<<video_2_3>>>. Durante o clímax, um biscoito se quebra e entra instantaneamente em câmera lenta. O sanduíche de frutas explode, migalhas voam e o impacto do suco e das partículas é ampliado e exibido. Consulte o impacto do<<<video_3_4>>>. A matriz horizontal forma uma parábola rítmica, referenciando o movimento do<<<video_4_5>>>, destacando a beleza do pedido e a riqueza do produto. Em seguida, volte rapidamente para a edição em ritmo acelerado. O texto final em inglês Uma mordida crocante, um coração cheio de alegria é rapidamente transferido para a imagem, combinado com o forte movimento rítmico do texto e quadro congelado do produto, consulte<<<video_5_6>>>e, finalmente, o sentido da marca é encerrado e os biscoitos e frutas são espalhados em todas as direções, consulte<<<video_6_7>>>. A imagem é cheia de jovens, enérgicos, deliciosos e querem compartilhar um clima publicitário.
 ```
 
@@ -628,7 +621,7 @@ O estilo do comercial é alegre e colorido, tendo como protagonistas os biscoito
 
 **Prompt:**
 
-```text
+```
 Estilo de publicidade de animação 3D, cores brilhantes e transparentes, e a polpa e o suco devem ter uma forte sensação de refrescância e impacto. O temperamento geral é como um curta-metragem de animação comercial de alta qualidade com um pouco de humor exagerado. O personagem lagarto com chifres do deserto é fofo, inteligente e expressivo. Consulte<<<image_1_1>>>. A textura da imagem refere-se à luz natural suave, textura fina de penugem/pele, profundidade de campo macro sonhadora e uma verdadeira sensação infantil na imagem.
 0-3 segundos: A imagem mostra um deserto exposto ao sol escaldante. O ar estava distorcido pelo calor, a areia estava quente e a fumaça parecia subir ao longe. Um lagarto com chifres do deserto estava deitado na areia quente, a língua ligeiramente pendurada, os olhos desfocados, quase secando ao sol. Ele deu dois passos e balançou, e todo o lagarto com chifres do deserto estava prestes a “evaporar”.
 Os efeitos sonoros incluem o zumbido das ondas de calor e um som seco e crepitante ligeiramente exagerado.
@@ -666,7 +659,7 @@ As legendas só podem manter o nome da marca, sem acrescentar muitas palavras.
 
 **Prompt:**
 
-```text
+```
 Curta-metragem cinematográfico de corrida juvenil de 30 segundos, estilo animação 2D. O protagonista é um jovem piloto que dirige uma motocicleta para participar de competições de alto nível. O estilo geral é apaixonado, jovem, emocionalmente intenso e cinematográfico, com início completo, transição e arco emocional claro. Apenas dois tipos de movimentos de câmera são usados ​​em todo o filme: rastreamento em alta velocidade e surround em câmera lenta. Existem muito poucas linhas e aparecem naturalmente como fragmentos de memória. O tom é sincero, gentil e contido, sem gritar slogans ou sensacionalismo excessivo. Não se sinta um desastre, não se expresse negativamente e não exagere na ficção científica. Centra-se no amor, apoio, contra-ataque e crescimento na raça da juventude.
 0 segundos a 5 segundos
 A pista começa ao entardecer com corridas intensas e de alta velocidade. A câmera acompanha a motocicleta do jovem próximo ao solo em alta velocidade. Os pneus roçam a borda da pista. A motocicleta ruge, o vento sopra forte e a atmosfera é tensa e ardente. O jovem estava concentrado e o sol poente desenhava reflexos nítidos na carcaça metálica do carro.
@@ -701,7 +694,7 @@ A câmera circula a locomotiva no ar para um close panorâmico em câmera lenta.
 
 **Prompt:**
 
-```text
+```
 Vídeo em primeira pessoa do drone FPV de uma só vez, 33 segundos de plano geral contínuo, sem edição, sem cortes de salto, sem transições. A câmera parte de dentro das nuvens de alta altitude e forma uma linha de vôo descendente contínua ao longo das nuvens, neblina, luz e sombra, vales, cachoeiras, lagos, campos de flores, edifícios urbanos e praças próximas ao solo. 11 blocos de exibição de idioma claros e independentes aparecem em sequência durante todo o processo. Cada bloco exibe apenas o texto correspondente a um único idioma. Não há mistura, sobreposição ou adição de outros idiomas.
 0–3 segundos, as nuvens<<<image_1_1>>>formam naturalmente “Hello” em chinês;
 3–6 segundos,<<<image_2_2>>>Névoa e luz volumétrica formam “Hello” em inglês;
@@ -732,7 +725,7 @@ A atmosfera geral é um nascer do sol matinal, com luz de fundo dourada, luz vol
 
 **Prompt:**
 
-```text
+```
 Estilo de ação ao vivo, edição rápida, sensação cinematográfica, 4K, 24fps, luz natural quente, performances de personagens reais, sincronização labial natural, sem legendas. Tomando a entrega de uma flor como a pista visual central de todo o vídeo, a flor se espalha rapidamente de um país para outro, conectando diferentes regiões e pessoas ao redor do mundo. Em cada cena, um personagem pega as flores, sorri sinceramente e agradece no idioma local. O ritmo geral é rápido e suave, e as cenas são dinâmicas, enfatizando a verdadeira atmosfera da rua/vida, as calorosas conexões interculturais e a transmissão de boa vontade entre as pessoas.
 Método de transição: Na cena anterior, um personagem entregou a flor para fora da tela e, na cena seguinte, outro personagem pegou a flor na nova cena.
 Ou use panorâmica rápida, desfoque de movimento ou oclusão de primeiro plano para completar transições perfeitas
@@ -766,7 +759,7 @@ Cena 9<<<image_9_9>>>Ruas coreanas, ambiente urbano moderno. A jovem pegou um ga
 
 **Prompt:**
 
-```text
+```
 Mantenha os personagens, o ambiente da selva, o movimento da câmera, a composição, o ritmo da ação e a duração do<<<video_1_1>>>inalterados.
 Um arco de energia azul e branco e uma flecha luminosa<<<image_1_2>>>aparecem lentamente na mão do personagem. O corpo do arco é gradualmente formado pela polimerização de arcos e partículas fracas, com uma delicada textura de corrente fluida, leve luz volumétrica e contorno de energia estável. Durante o processo de puxar o arco, a flecha se condensa em uma flecha de energia de alto brilho no centro da corda do arco. No momento em que o personagem o solta, a flecha dispara em alta velocidade, deixando uma trajetória de energia brilhante, delgada, contínua e nítida.
 ```
@@ -786,7 +779,7 @@ Um arco de energia azul e branco e uma flecha luminosa<<<image_1_2>>>aparecem le
 
 **Prompt:**
 
-```text
+```
 Mantenha os personagens, o ambiente da selva, o movimento da câmera, a composição, o ritmo da ação e a duração do<<<video_1_1>>>inalterados.
 Um arco de energia azul e branco e uma flecha luminosa<<<image_1_2>>>aparecem lentamente na mão do personagem. O corpo do arco é gradualmente formado pela polimerização de arcos e partículas fracas, com uma delicada textura de corrente fluida, leve luz volumétrica e contorno de energia estável. Durante o processo de puxar o arco, a flecha se condensa em uma flecha de energia de alto brilho no centro da corda do arco. No momento em que o personagem o solta, a flecha dispara em alta velocidade, deixando uma trajetória de energia brilhante, delgada, contínua e nítida.
 ```
@@ -806,7 +799,7 @@ Um arco de energia azul e branco e uma flecha luminosa<<<image_1_2>>>aparecem le
 
 **Prompt:**
 
-```text
+```
 Exclua o drone na tela<<<video_1_1>>>e a borda da pista/corpo do carro em primeiro plano no canto inferior esquerdo e complete naturalmente a área excluída.
 Mantenha o grupo de girafas, os galhos das árvores, as pastagens distantes, a luz de fundo dourada do pôr do sol, a perspectiva aérea e a composição da foto completamente inalterados. O plano de fundo concluído deve ser consistente com o ambiente circundante, gerando céu natural, lacunas nos galhos das árvores e detalhes da grama sem manchas, cintilação, deformação, fantasmas ou batidas. Certifique-se de que o tempo dos quadros frontal e traseiro do vídeo seja consistente, que o movimento seja contínuo, que as transições das bordas sejam naturais e que a imagem geral seja semelhante à imagem real original.
 ```
@@ -826,7 +819,7 @@ Mantenha o grupo de girafas, os galhos das árvores, as pastagens distantes, a l
 
 **Prompt:**
 
-```text
+```
 Exclua o drone na tela<<<video_1_1>>>e a borda da pista/corpo do carro em primeiro plano no canto inferior esquerdo e complete naturalmente a área excluída.
 Mantenha o grupo de girafas, os galhos das árvores, as pastagens distantes, a luz de fundo dourada do pôr do sol, a perspectiva aérea e a composição da foto completamente inalterados. O plano de fundo concluído deve ser consistente com o ambiente circundante, gerando céu natural, lacunas nos galhos das árvores e detalhes da grama sem manchas, cintilação, deformação, fantasmas ou batidas. Certifique-se de que o tempo dos quadros frontal e traseiro do vídeo seja consistente, que o movimento seja contínuo, que as transições das bordas sejam naturais e que a imagem geral seja semelhante à imagem real original.
 ```
@@ -846,7 +839,7 @@ Mantenha o grupo de girafas, os galhos das árvores, as pastagens distantes, a l
 
 **Prompt:**
 
-```text
+```
 Substituída a versão original do vídeo de artes marciais para duas pessoas<<<video_1_1>>>por um teste de vento de mãos vazias antes de um duelo com armas frias.
 A cena é substituída por uma plataforma de castelo de pedra medieval, um antigo pátio plano, uma plataforma externa de uma fortaleza na montanha ou um simples campo de duelo de tijolos de pedra. O fundo é a antiga muralha do castelo, o vento, a neblina, a linha da montanha distante e o solo é plano e de pedra<<<image_1_2>>>.
 As roupas do homem com roupas escuras no vídeo foram substituídas por<<<image_2_3>>>, e as roupas do homem com roupas claras no vídeo foram substituídas por<<<image_3_4>>>. A ação permanece a mesma, sem alterar o ritmo original.
@@ -868,7 +861,7 @@ Os efeitos especiais de IA apenas melhoram o ambiente e a textura: roupas soprad
 
 **Prompt:**
 
-```text
+```
 Substituída a versão original do vídeo de artes marciais para duas pessoas<<<video_1_1>>>por um teste de vento de mãos vazias antes de um duelo com armas frias.
 A cena é substituída por uma plataforma de castelo de pedra medieval, um antigo pátio plano, uma plataforma externa de uma fortaleza na montanha ou um simples campo de duelo de tijolos de pedra. O fundo é a antiga muralha do castelo, o vento, a neblina, a linha da montanha distante e o solo é plano e de pedra<<<image_1_2>>>.
 As roupas do homem com roupas escuras no vídeo foram substituídas por<<<image_2_3>>>, e as roupas do homem com roupas claras no vídeo foram substituídas por<<<image_3_4>>>. A ação permanece a mesma, sem alterar o ritmo original.

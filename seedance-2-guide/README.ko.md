@@ -4,22 +4,7 @@
 
 # 🎬 Seedance 2.0 · 완전 사용 가이드
 
-<p align="center">
-  <a href="https://evolink.ai/seedance-2-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2-guide">
-    <img src="./assets/banner.jpg" alt="Seedance 2.0 Human Face Now Available Try Now" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Seedance 2.0<br>Human Face Now Available<br>Try Now</strong>
-</p>
-
-> **공식 사용 사례 및 프롬프트 모음** | 멀티모달 AI 비디오 생성 실전 가이드
->
-> 🚀 **[evolink.ai](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide)** 안정적인 Seedance 1, Seedance 1.5 및 곧 출시될 Seedance 2.0 서비스 제공
-
----
-
+[← Seedance 2.6](../README_ko.md) · [중국어 사례 55개](../use-cases/zh-CN/README.md) · [전체 가이드 · 2.0](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/seedance-2-guide/README.ko.md)
 
 ## ✨ Seedance 2.0은 왜일까?
 
@@ -39,7 +24,7 @@
 
 | 입력 참고 이미지 | 생성 결과 (클릭하여 재생) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/bf952dc4980f4b1bb2ea4566ca67241e~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ca8f0734539f41689b23881749d5105c~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/12c0b5e896cd4e5c805f2cef64f31bbf~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -53,7 +38,7 @@
 
 | 입력 참고 이미지 | 생성 결과 (클릭하여 재생) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49dd0a9e42cf4f2180fae80fe7a2a040~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5d3c5ae8b1148849ee646bd7e7e27c1~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e9d48ee6083d4942b7b2c2e3c39ac3b1~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -67,7 +52,7 @@
 
 | 입력 참고 이미지 | 생성 결과 (클릭하여 재생) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8b2d7ff033ab4568ba2e96bd0ff2c8d1~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4955738fddd94bcc9e6b3c276ee1b288~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/78226d1a908448de8a3c3b5499e09a3d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -81,7 +66,7 @@
 
 | 입력 참고 이미지 | 생성 결과 (클릭하여 재생) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/61c58be74d424d558103fb1701ede56a~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e978cd356308465aad4e706d3f52734a~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8584580cfa024fc6bb3e26d79fcef86d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -211,15 +196,15 @@
 | # | 능력 | 사례 | 진입 |
 |---|------|:-----:|------|
 | 01 | 일관성 전면 향상 | 6 | [보기 →](../use-cases/ko/01-consistency.md) |
-| 02 | 카메라 이동 및 동작 정확 복제 | 7 | [보기 →](../use-cases/ko/02-camera-movement.md) |
+| 02 | 카메라 이동 및 동작 정확 복제 | 6 | [보기 →](../use-cases/ko/02-camera-movement.md) |
 | 03 | 창의적 템플릿/복잡한 특효 복제 | 8 | [보기 →](../use-cases/ko/03-creative-effects.md) |
 | 04 | 스토리 보완 능력 | 3 | [보기 →](../use-cases/ko/04-story-completion.md) |
-| 05 | 비디오 연장 | 4 | [보기 →](../use-cases/ko/05-video-extension.md) |
-| 06 | 더 정확한 음색, 더 진정한 음성 | 10 | [보기 →](../use-cases/ko/06-audio-voice.md) |
-| 07 | 원샷 | 5 | [보기 →](../use-cases/ko/07-continuity.md) |
-| 08 | 비디오 편집 | 5 | [보기 →](../use-cases/ko/08-video-editing.md) |
-| 09 | 음악 동기화 | 4 | [보기 →](../use-cases/ko/09-music-sync.md) |
-| 10 | 감정 표현 | 3 | [보기 →](../use-cases/ko/10-emotion.md) |
+| 05 | 비디오 연장 | 2 | [보기 →](../use-cases/ko/05-video-extension.md) |
+| 06 | 더 정확한 음색, 더 진정한 음성 | 1 | [보기 →](../use-cases/ko/06-audio-voice.md) |
+| 07 | 원샷 | 1 | [보기 →](../use-cases/ko/07-continuity.md) |
+| 08 | 비디오 편집 | 1 | [보기 →](../use-cases/ko/08-video-editing.md) |
+| 09 | 음악 동기화 | 1 | [보기 →](../use-cases/ko/09-music-sync.md) |
+| 10 | 감정 표현 | 1 | [보기 →](../use-cases/ko/10-emotion.md) |
 
 ---
 
@@ -246,15 +231,3 @@
 ## 🤝 기여
 
 새로운 사례 및 프롬프트 템플릿 제출을 환영합니다. PR을 직접 제출하세요!
-
----
-
-## 🚀 Seedance 2.0 Gateway Service 얼리 액세스
-
-EvoLink를 통해 Seedance 2.0 Gateway Service에 얼리 액세스하세요 — 지금 바로 멀티모달 AI 비디오 애플리케이션 구축을 시작하세요.
-
-<p align="center">
-  <a href="https://Seedance2api.app"><strong>👉 얼리 액세스 신청 →</strong></a>
-</p>
-
-`jimeng` `seedance` `ai-video` `multimodal` `prompts` `video-generation` `bytedance`

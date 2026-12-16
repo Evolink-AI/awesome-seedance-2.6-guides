@@ -1,15 +1,8 @@
 # Offizieller Seedance 2.5 Guide
 
-[Zurück zum Repository README](../../README.de.md) · [Zurück zum originalen Seedance 2 Guide Index](../README.md)
+[Zurück zum Repository README](../../README_de.md) · [Zurück zum originalen Seedance 2 Guide Index](../README.md) · [Vollständiger Leitfaden · 2.5](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/README.de.md)
 
-> [!NOTE]
-> Aktuell lauffähige API-Snippets verwenden weiterhin den stabilen Seedance 2 API-Pfad, während Seedance 2.5 early access ausgerollt wird. Ersetze verifizierte `seedance-2.0-*` model IDs nicht durch unverifizierte 2.5 IDs.
-
-Seedance 2.5 early access ist über EvoLink geöffnet. Dieses Repository macht aus den offiziellen Launch-Materialien einen GitHub-nativen Guide für Creator, Entwickler und AI-Video-Teams.
-
-Der Guide umfasst 36 offizielle Medien aus Launch-Demos, Showcase-Arbeiten, Narrative Control, multilingualer Darstellung und kontrollierbarer Bearbeitung. Es sind offizielle Fälle, deshalb gibt es keine Autor- oder Source-Zeile je Case.
-
-[Get Seedance 2.5 Early Access](https://evolink.ai/seedream-5-0?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.5-guide) · [Aktuelle Seedance API Beispiele](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+36 Videos mit Referenzmaterial und fertigen Szenen.
 
 ## „Above the Fold“-Video
 
@@ -21,7 +14,7 @@ Der Guide umfasst 36 offizielle Medien aus Launch-Demos, Showcase-Arbeiten, Narr
 
 **Prompt:**
 
-```text
+```
 Eine hochwertige, filmische 30-sekündige 3D-Motion-Graphics-Sequenz, die exquisite Steampunk- und Retro-Miniaturlandschaftsstile mit kontinuierlichen und sanften Umgebungs- und durchdringenden Kamerabewegungen verwendet.
 [0-10 Sekunden]: Makro-Nahaufnahme eines Zifferblatts aus antikem Messing, das sich auf wundersame Weise in ineinandergreifende rotierende Zahnkränze und volumetrischen Nebel entfaltet. Die Kamera dringt durch die Zahnräder nach unten, und ein mechanischer Ornithopter schwebt aus einer Miniaturschlucht aus Stapeln alter alter Bücher in den Himmel.
 [10-20 Sekunden]: Die Kamera folgt der Flugbahn des Ornithopters, während er vorwärts gleitet und nahtlos in eine sich mit hoher Geschwindigkeit drehende verzierte Phantombox aus Messing (Zoetrope) eindringt, die dynamisches Licht und Schatten eines galoppierenden mechanischen Pferdes projiziert. Das Licht und der Schatten sprangen aus der Box, und die Szene verwandelte sich augenblicklich in eine hängende Seilbahn mit Messingstruktur, die durch den Wald mechanischer Zahnräder entlang der schimmernden Kupferschienen fuhr, getaucht in goldenes Stundenlicht auf Filmniveau.
@@ -39,7 +32,7 @@ Technische Spezifikationen: Hyperrealistische mechanische Texturen, satte Messin
 
 **Prompt:**
 
-```text
+```
 Ein rasanter, filmischer Kurzfilm mit nahtlosem Übergang (Match-Cut) und dynamischen elektronischen Beats. In der Mitte des Gemäldes ist immer eine makellose Kristallkugel befestigt, in deren Innenseite das leuchtende „Seedance“-Logo eingraviert ist. Die Kristallkugel behält den extremen Fokus bei, und mit dem kraftvollen Trommelschlag der Musik wechselt der Hintergrund nahtlos und mit hoher Geschwindigkeit:
 Szene 1: Makro-Nahaufnahme, filmartiges Wasser, das um die Kristallkugel spritzt und komplexes Licht und Schatten bricht.
 Szene 2: Ein Retro-Café am Morgen. Die Kristallkugel wird auf den Holztisch gelegt. Der Hintergrund ist der aufsteigende Kaffeedampf und der verschwommene Pendlerstrom vor dem Fenster.
@@ -65,7 +58,7 @@ Befolgen Sie genau die dynamische Hintergrundmusik-Rhythmusbearbeitung (steckeng
 
 **Prompt:**
 
-```text
+```
 Kurzfilm zum filmischen Markenkonzept.<<<image_1_1>>>ist das erste Bild, der Bildschirm wackelt leicht, die Kamera zoomt allmählich heran und erreicht den schnell verschwindenden Baumschatten vor dem Fenster. Der Baumschatten weicht immer schneller zurück und schneidet plötzlich zu<<<image_2_2>>>, die Geschwindigkeit verlangsamt sich plötzlich, die Kamera bewegt sich langsam am Bach entlang und die Vögel singen und die Blumen duften.
 Die Kamera bewegte sich zum Wasser hinab. Der Soundeffekt beinhaltete das Geräusch von Blasen im Wasser. Eine Gruppe orangefarbener Quallen schwamm anmutig vor der Kamera.<<<image_3_3>>>. Die Kamera zog sich langsam zurück. Eine Gruppe kleiner Fische schwankte an der Kamera vorbei und durch das Wasser ins Fenster.<<<image_4_4>>>. Das Mädchen schaute nach links und rechts und beobachtete den kleinen Fisch.
 Die Kamera fährt langsam zurück und das Bild ist unscharf, dann fokussiert sie erneut und das Bild wird klarer und wechselt zum Rhythmus der Musik: Chinesisches Gartenfenster<<<image_5_5>>>Lichtkreise, Kirchenglas-Buntfenster, Flugzeugbullaugen, Kuppeloberlichter, Erkerfenster, Jalousien, europäische Dachgauben, Katzenaugen an Türen, Kamerasucher, Vogelaugen und Nahaufnahmen menschlicher Augen.
@@ -87,7 +80,7 @@ Auf dem Bildschirm bleibt eine Nahaufnahme menschlicher Augen zu sehen, dann wer
 
 **Prompt:**
 
-```text
+```
 Ein 15-sekündiges, nahtloses Looping-Video mit kreativer Textanimation, 4K, 30 fps. Jede Sprache dauert etwa 1,2 Sekunden und der Übergang wird durch Textauflösung, Verformung oder Partikelstreuung ohne harte Schnitte erreicht. Die Hintergrundmusik hat einen deutlichen Rhythmus und starke Verzögerungen
 0-1,2s Chinesische „Schöpfung“·Op optische Täuschung reiner schwarzer Hintergrund, schwarze und weiße konzentrische Kreise breiten sich von der Mitte aus aus und bilden einen visuellen Tunnel. Das weiße dreidimensionale chinesische Schriftzeichen „Creation“ ragt langsam aus der Mitte des Kreises in Richtung Kamera. Es ist fett und serifenlos mit subtilen Schatten an den Rändern. Die konzentrischen Kreise erzeugen beim Fortschreiten des Textes Wellen und Verzerrungen, wie Wellen auf dem Wasser. Der Text hielt inne, nachdem er vollständig herausragte, löste sich dann in blauen Buntstiftpartikeln auf und schwebte davon.
 1,2–2,4 s Englisch „CREATE“ · Handgemalter, warmgelber Kraftpapier-Texturhintergrund mit Buntstift, grobe blaue Buntstiftstriche schreiben das englische „CREATE“ in Großbuchstaben nacheinander. Die Pinselstriche weisen deutliche Pastellkörnigkeit und überlappende Markierungen auf, und die letzte horizontale Linie des E ist leicht erhöht. Nach dem Schreiben weist die Oberfläche der Buchstaben einen leichten wachsartigen Glanz auf und auf dem Hintergrund zeichnen sich schwache Bleistifthilfslinien ab. Der Text wird dann in die Scanlinien der CRT gesaugt und verschwindet.
@@ -112,7 +105,7 @@ Ein 15-sekündiges, nahtloses Looping-Video mit kreativer Textanimation, 4K, 30 
 
 **Prompt:**
 
-```text
+```
 【Allgemeine Stileinstellung】
 Ein 30-sekündiger visueller High-End-Blockbuster auf Markenniveau mit starkem Kinogefühl und High-End-Textur. Das Bild betont verträumte Lichtpunkte (Bokeh), seidige Bewegungsunschärfeübergänge (Bewegungsunschärfe), volumetrische Beleuchtung und den ultrarealistischen Ausdruck materieller Details.
 [Storyboard-Beschreibung]
@@ -133,7 +126,7 @@ Der Rhythmus der Kamera verlangsamt sich und geht in die ultimativ schöne Zeitl
 
 **Prompt:**
 
-```text
+```
 Eine Tiefsee-Korallenriffszene, eine tropische Unterwasserwelt, die von Blau dominiert wird, mit einem großen Bereich gesunder und wohlhabender bunter lebender Korallen, darunter Zweigkorallen, Hirnkorallen, Scheibenkorallen und Weichkorallen, mit einer großen Anzahl tropischer Fische, die auf natürliche Weise zwischen ihnen hin und her pendeln. Die Nahansicht ist klar und lebendig, während die Fernansicht allmählich blauer und grauer wird und der Kontrast schwächer wird. Das natürliche Licht oben wird durch das Meerwasser gefiltert, um ein weiches, volumetrisches Licht zu erzeugen. Im Meerwasser gibt es kleine Schwebeteilchen und ein leichtes Strömungsgefühl. 8-12 in verschiedenen Größen. Der schirmförmige Körper hat einen sanften Biolumineszenzeffekt, die Tentakel flattern sanft mit den Wellen und an den Enden der Tentakel befinden sich schwache violette Lichtpunkte. Die Größe der Qualle steht im Verhältnis zu den Korallen und Fischen und der Lichteffekt ist weich und blendfrei und bildet verträumte Lichtpunkte auf dem dunklen Meerwasserhintergrund. Die Bewegung des Quallenschwarms ist natürlich, in einer langsam ansteigenden Spirale, und einige Quallen schwimmen an der Vorderseite der Linse vorbei, wodurch ein leichter Lens Flare-Effekt entsteht. Durch die blaue Beleuchtung unter Wasser harmoniert das Leuchten der Quallen harmonisch mit den schwachen Reflexionen der umliegenden Korallen. Während des Schwimmvorgangs der Quallengruppe entstanden Blasen, die nach oben schwebten und im Meer das Wort „Seedance“ bildeten.
 ```
 
@@ -147,7 +140,7 @@ Eine Tiefsee-Korallenriffszene, eine tropische Unterwasserwelt, die von Blau dom
 
 **Prompt:**
 
-```text
+```
 Filmische Textur, High-End-Gefühl, goldene Wüste am Morgen, ein minimalistisches weißes Kunstmuseumsgebäude, das über den Sanddünen schwebt, mit feinen Steintexturen und sanften Reflexionen auf der Gebäudeoberfläche. Sonnenlicht dringt durch Sand und Staub und erzeugt volumetrisches Licht, und die Dünen in der Ferne sind deutlich geschichtet. Die Kamera beginnt mit einem Ultraweitwinkel-Wüstenpanorama, bewegt sich langsam vorwärts, durchdringt den fliegenden Sand und dringt in das Innere des schwimmenden Gebäudes ein. Im Innenraum sind schwebende Skulpturen, durchscheinende Seideninstallationen und eine Figur in einem weißen Gewand zu sehen, dessen Stoff sich auf natürliche Weise im Wind wiegt. Die Kamera bewegt sich sanft um die Charaktere herum, und schließlich öffnen sich die Gebäudewände langsam und geben den Blick auf eine weite Fläche aus Himmel und Wüste frei. Hochwertiger künstlerischer Werbestil, echte Beleuchtung, exquisite Materialien, Komposition auf Filmniveau, elegante Bewegung, surreal, aber authentisch.
 ```
 
@@ -161,7 +154,7 @@ Filmische Textur, High-End-Gefühl, goldene Wüste am Morgen, ein minimalistisch
 
 **Prompt:**
 
-```text
+```
 Ein 30-sekündiger Markenkonzept-Kurzfilm auf hohem Niveau mit großer visueller Spannung. Die Eröffnung nimmt eine surreale Umkehrperspektive ein. Die Kamera dreht sich mit der Schwerkraft und zeigt die Füße des Models in Retro-Wildlederstiefeln, die leichtfüßig über die welligen roten Sanddünen treten. Die Makrolinse verdeckt die mattierte Samtstruktur der Stiefeloberfläche und die darauf verschmutzten rauen roten Sandpartikel. Dann kommt es zu einer Reihe von Montagen voller Schwerelosigkeit und verträumter Farben: Junge männliche und weibliche Models fallen leicht nach hinten, inmitten des wogenden bernsteinfarbenen Windes und Sandes und des kalten Randlichts; Die Kamera schneidet schnell zu einer sehr scharfen Nahaufnahme des Gesichts – Wind und Sand wehen durch die mit winzigen goldenen Sandflecken befleckten Wimpern, und das Model trägt eine Retro-Sonnenbrille mit Metallrahmen, die sengende Sonne und der Sturm der Wildnis spiegeln sich deutlich in den gebogenen Gläsern. Dann strichen die Finger, die alte und dicke Silberringe trugen, sanft über die rauen Felswände und das im Wind tanzende Schilf.
 Die Bilder nutzen ausgiebig eine äußerst ausdrucksstarke Linsensprache: Durch eine Makrolinse mit sehr geringem Winkel, durch die verschwommenen und klaren natürlichen Mineralkristalle werden der tiefe und weite Sternenhimmel und die mutwillig reisenden Entdecker von oben eingefangen. Die große Szene ist dicht mit hochwertigen Nahaufnahmen durchsetzt: die Textur des im Wind raschelnden Flammleinenhemds, die straffe und kalte Kinnpartie des Models und der Schweißglanz auf der Haut am Hals, der im Gegenlicht glänzt. Durch die Kombination von Fischaugenobjektiven, schnell rotierenden Kamerabewegungen und seidigen visuellen Versetzungsübergängen entsteht eine geheimnisvolle Dynamik, die avantgardistisch und voller wilder Spannung ist.
 Am Höhepunkt des Kurzfilms zoomt die Kamera dramatisch heraus, durchbricht die „vierte Wand“ und zeigt, dass es sich tatsächlich um ein fortschrittliches virtuelles Studio mit einem riesigen kreisförmigen LED-Sternbahndach und einer echten roten Sandfläche handelt, das perfekt mit der Weite der Wildnis und dem Flair eines bahnbrechenden Industriestudios kollidiert. Am Ende verlangsamt sich das Tempo und kehrt zu einer Nahaufnahme zarter Texturen zurück: Eine Frau mit zerzausten Haaren lehnt an einem Retro-Geländewagen. Die Kamera fährt langsam über den fleckigen und abblätternden schweren Metalllack des Fahrzeugs. Lässig lässt die Frau den feinen Sand in ihrer Handfläche von ihren Fingern gleiten. Das kühle und helle Seitenlicht des Mondlichts umreißt präzise die rauen Stoffporen der abgenutzten Lederjacke, das kalte Licht, das vom schweren Metallreißverschluss reflektiert wird, und die kalte dreidimensionale Gesichtskontur der Frau. Das Gesamtdesign präsentiert eine Farbästhetik auf Retro-Filmniveau mit tiefem Nachtblau, das mit feurigem Mineralorange verflochten ist. Das Bild ist atmosphärisch, frei und voller hochwertiger Markenspannung. Schließlich erscheint der Text „seedance“ anmutig in der Bildmitte.
@@ -177,7 +170,7 @@ Am Höhepunkt des Kurzfilms zoomt die Kamera dramatisch heraus, durchbricht die 
 
 **Prompt:**
 
-```text
+```
 Kurzfilm zum immateriellen Kulturerbe der Peking-Oper mit filmischem Flair, orientalischer Ästhetik, Wärme und Zurückhaltung. Hinter den Kulissen traditioneller Theatergruppen und Handwerksbetriebe stellen Handwerksmeister in aller Stille Kopfbedeckungen für die Peking-Oper her, arrangieren Kostüme und skizzieren das Gesichts-Make-up. Die Details ihrer Hände sind fein und die Seidenfäden, Perlen, Farben und Stickmuster sind alle von hoher Qualität. Ein junger Lehrling schaute aufmerksam zu, nahm dann sorgfältig die Werkzeuge entgegen und führte unter Anleitung des Meisters die kleinen Schritte aus. Der alte Meister richtete seinen Kopf auf und richtete seine Kleidung, als würde er ihm sanft ein Handwerk und eine Emotion in die Hände geben. Schließlich war der junge Mann ordentlich gekleidet und stand neben der Bühne, wo er gerade auf die Bühne gehen wollte. Das schwache Licht beleuchtete sein Kostüm und sein Profil, und der alte Meister schaute ruhig hinter ihm zu. Die Gesamtatmosphäre ist ruhig, liebevoll und hat einen Hauch von Tradition, mit wenigen Untertiteln und passenden Zeilen dazwischen.
 ```
 
@@ -191,7 +184,7 @@ Kurzfilm zum immateriellen Kulturerbe der Peking-Oper mit filmischem Flair, orie
 
 **Prompt:**
 
-```text
+```
 „Ozeanische Zivilisation“
 (Epische Science-Fiction / Dune × Interstellar / Keine reale Person / Skulptur-Lebensform)
 [0–5 Sekunden | Kosmische Öffnung·Ozean als planetarisches Gedächtnis]
@@ -247,7 +240,7 @@ Epische Science-Fiction-Ästhetik / Dünenwind und Sandmeer-Zivilisationsstruktu
 
 **Prompt:**
 
-```text
+```
 Das Thema ist „Mechanische Blumenblüte“. Das Bild muss die Vorteile des generierten Videomodells in Bezug auf Licht und Schatten, künstlerische Details, Realismus, Kamerabewegung und filmisches Charaktergefühl hervorheben. Der Gesamtstil ist eine High-End-Technologie-Markenwerbung mit starker visueller Wirkung. Das Video verwendet eine One-Shot-Makroaufnahme, die bei den metallischen Blütenknospen im Dunkeln beginnt, sich nach und nach in die präzise mechanische Struktur im Inneren der Blütenblätter einfügt und schließlich mit dem vollständigen Aufblühen der mechanischen Blume und dem sich nach außen ausbreitenden Licht als Höhepunkt endet. Erfordert echte physische Beleuchtung, exquisite Metall- und Glasmaterialien, feine mechanische Bewegung, stabile Komposition, Farbkorrektur auf Filmniveau und keine Untertitel
 ```
 
@@ -261,7 +254,7 @@ Das Thema ist „Mechanische Blumenblüte“. Das Bild muss die Vorteile des gen
 
 **Prompt:**
 
-```text
+```
 Allgemeine Anforderungen an den Stil: Felsfarbanimation, dekorative Ästhetik des Orients und der Seidenstraße, Mineralpigmenttextur, Zinnoberrot, Ocker, Steingrün, Ultramarin, Goldverzierungen, Papier- und Wandtexturen, Ebenenschichtung, keine echte Fotografie, kein 3D-Realismus. Der Rhythmus des Bildes wechselt von Stille zu Bewegung und dann von Bewegung zurück zur Stille, was das Gefühl der Reise und des Reichtums von „Vom Land zur Tasse“ hervorhebt. Die Musik ist fröhlich und im westlichen Stil.
 Aufnahme 1: Die Zweige beginnen zu erscheinen und die Fülle beginnt (0-4 Sekunden)
 Auf dem Papier des Seidenstraßengemäldes erblühen Ocker- und Zinnoberrotblöcke, und auf der rechten Seite des Gemäldes erstreckt sich ein Granatapfelzweig. Die Blätter sind dick und weisen deutliche Schichten mineralischer Pigmente auf. Langsam erschien ein praller Granatapfel auf dem Zweig. Sein Panzer war rot mit Gold darin und sein Umriss war rund und ruhig. Das Sonnenlicht fällt auf die Schale mit goldenen runden Flecken und Goldfolienpunkten. Die Oberfläche des Granatapfels hat einen warmen Glanz, wie eine mit der Zeit gereifte Frucht. Das Eröffnungstemperament ist reich, aber zurückhaltend.
@@ -295,7 +288,7 @@ Die alten Straßenmuster im Hintergrund verschmelzen allmählich mit dem moderne
 
 **Prompt:**
 
-```text
+```
 Von links nach rechts folgt die Kamera stetig einem Mann im schwarzen Mantel (siehe<<<image_1_1>>>) durch sechs miteinander verbundene Räume unterschiedlicher Farben und Atmosphären. Die Struktur jedes Zimmers ist gleich: weiße Wände, helle Holzböden mit Fischgrätenmuster, raumhohe französische Doppelfenster und weiße Gazevorhänge, siehe<<<image_2_2>>>, aber die Landschaft vor dem Fenster und die Innenatmosphäre sind völlig unterschiedlich. Der Protagonist bewegt sich während des Spiels mit konstanter Geschwindigkeit und geht durch jede offene Tür an der Wand.
 0–5 Sekunden, der erste Raum, das Thema sind amerikanische Comic-Kämpfe, der Protagonist betritt den Raum und kämpft gegen die Figur (<<<image_3_3>>>), die Figur verliert;
 5-10 Sekunden, der zweite Raum, das Thema ist warm, gefühlter Stil, die Szene vor dem Fenster ist ein Sonnenblumenfeld (<<<image_4_4>>>), das Innenlicht ist warm orange und sanft und ein Maler malt Sonnenblumen (<<<image_5_5>>>). Auch der Protagonist verwandelt sich nach dem Betreten in einen Filzstil;
@@ -321,7 +314,7 @@ Die Gesamtqualität des Films entspricht dem Stil der High-End-Modewerbung. Das 
 
 **Prompt:**
 
-```text
+```
 Produzieren Sie ein 30-sekündiges kurzes populärwissenschaftliches Video über die dreitausendjährige Entwicklung des Fußballs. Der gesamte Film verwendet denselben Ball als visuelle Hauptlinie. Der Ball rollt, reist und verformt sich seit der Antike und verbindet so verschiedene Zivilisationen und Epochen. Der Gesamtrhythmus ist kompakt, die Grafik hochwertig, der historisch-wissenschaftliche Kurzfilm wird mit künstlerischen Übergängen kombiniert, um das Gefühl eines dreitausend Jahre alten Balls hervorzuheben, und die mündliche Übertragung ist einfach und kraftvoll.
 Zu Beginn tauchte langsam eine antike Kugel mit einer Textur der Zeit auf der Oberfläche aus dem schwarzen Hintergrund auf und rollte dann in eine Cuju-Szene aus der Zeit der Streitenden Reiche in China. Das Bild wurde in einen Freihandstil umgewandelt, der auf den Stil von<<<image_1_1>>>verweist. Alte Menschen in antiken Kostümen spielten im Hof ​​Cuju mit eleganten Bewegungen und der Ball hüpfte unter ihren Füßen. Mündliche Übertragung: Fußballgeschichte, beginnend mit Cuju.
 Dann rollt der Ball weiter vorwärts und das Bild geht auf natürliche Weise zu einer antiken griechischen Ballspielszene über. Das Bild ist im Stil eines klassischen Ölgemäldes gehalten und der Stil bezieht sich auf<<<image_2_2>>>. Der Hintergrund des Platzes und der Steinsäulen ist offensichtlich und Menschen in antiken griechischen Gewändern spielen Fußball. Das Bild ist dick und historisch. Mundpropaganda: Auch Griechen lieben Ballspiele.
@@ -346,7 +339,7 @@ Am Ende befindet sich der Ball in der Mitte eines modernen Stadions, und im Hint
 
 **Prompt:**
 
-```text
+```
 Ein 30-sekündiges Tutorial-Video zur Installation und Verwendung einer Kapselkaffeemaschine.
 0-2 Sekunden, der Titeltext am Anfang lautet: Anleitung zur Installation und Verwendung der Seedance-Kapselkaffeemaschine
 2–5 Sekunden, Schritt 1: Wassertank installieren, siehe<<<image_1_1>>>Objektiv: Mittlere Aufnahme, leicht von oben gesehen Position: Aktion auf der Rückseite des Rumpfes: Richten Sie den Wassertank mit dem Schlitz auf der Rückseite des Rumpfes aus, drücken Sie ihn vertikal nach unten und hören Sie ein „Klick“-Geräusch, um ihn zu verriegeln. Anforderungen: Zeigen Sie deutlich die Ausrichtungsbeziehung zwischen der Schnalle am Boden des Wassertanks und dem Schlitz am Rumpf an, und die Wasserstandslinie ist im transparenten Teil des Wassertanks zu sehen.
@@ -379,7 +372,7 @@ Erzähler: „Der letzte Schritt besteht darin, das erste Mal zu spülen. Sie m�
 
 **Prompt:**
 
-```text
+```
 Kernanweisungen: Ein 26-sekündiger One-Shot-Erzählkurzfilm mit stabiler Verfolgung und Verflechtung, siehe<<<video_1_1>>>, und sanfter Surround-Bewegung, siehe<<<video_2_2>>>. Sanftes Reisegefühl. Der Wechsel von Tag und Nacht und der Verlauf der vier Jahreszeiten werden im Objektiv verwirklicht. Die Protagonistin ist eine europäische Frau<<<image_1_3>>>, platziert in einem Meer von Menschen voller Feuerwerkskörper, was das ultimative Gefühl der Einsamkeit und die Qualität der Kinematographie hervorhebt.
 Segmentierte Kamerabewegung und Szenenbeschreibung:
 0-3 Sekunden (glatte Rückseite): Die alte Holztür<<<image_2_4>>>öffnet sich mit einem Knarren, und die Kamera folgt der Gestalt einer Europäerin, die<<<image_3_5>>>trägt und hinausgeht. An der Schwelle blieb er kurz stehen. Die Straßen vor uns waren mit Licht und Schatten gesprenkelt, und die Geräusche von Feilschen und Menschenmassen näherten sich. Sie wirkte distanziert und ging langsam auf die Straße.
@@ -408,7 +401,7 @@ Segmentierte Kamerabewegung und Szenenbeschreibung:
 
 **Prompt:**
 
-```text
+```
 Kernanweisungen: Ein 26-sekündiger One-Shot-Erzählkurzfilm mit stabiler Verfolgung und Verflechtung, siehe<<<video_1_1>>>, und sanfter Surround-Bewegung, siehe<<<video_2_2>>>. Sanftes Reisegefühl. Der Wechsel von Tag und Nacht und der Verlauf der vier Jahreszeiten werden im Objektiv verwirklicht. Die Protagonistin ist eine europäische Frau<<<image_1_3>>>, platziert in einem Meer von Menschen voller Feuerwerkskörper, was das ultimative Gefühl der Einsamkeit und die Qualität der Kinematographie hervorhebt.
 Segmentierte Kamerabewegung und Szenenbeschreibung:
 0-3 Sekunden (glatte Rückseite): Die alte Holztür<<<image_2_4>>>öffnet sich mit einem Knarren, und die Kamera folgt der Gestalt einer Europäerin, die<<<image_3_5>>>trägt und hinausgeht. An der Schwelle blieb er kurz stehen. Die Straßen vor uns waren mit Licht und Schatten gesprenkelt, und die Geräusche von Feilschen und Menschenmassen näherten sich. Sie wirkte distanziert und ging langsam auf die Straße.
@@ -437,7 +430,7 @@ Segmentierte Kamerabewegung und Szenenbeschreibung:
 
 **Prompt:**
 
-```text
+```
 Kernanweisungen: Ein 26-sekündiger One-Shot-Erzählkurzfilm mit stabiler Verfolgung und Verflechtung, siehe<<<video_1_1>>>, und sanfter Surround-Bewegung, siehe<<<video_2_2>>>. Sanftes Reisegefühl. Der Wechsel von Tag und Nacht und der Verlauf der vier Jahreszeiten werden im Objektiv verwirklicht. Die Protagonistin ist eine europäische Frau<<<image_1_3>>>, platziert in einem Meer von Menschen voller Feuerwerkskörper, was das ultimative Gefühl der Einsamkeit und die Qualität der Kinematographie hervorhebt.
 Segmentierte Kamerabewegung und Szenenbeschreibung:
 0-3 Sekunden (glatte Rückseite): Die alte Holztür<<<image_2_4>>>öffnet sich mit einem Knarren, und die Kamera folgt der Gestalt einer Europäerin, die<<<image_3_5>>>trägt und hinausgeht. An der Schwelle blieb er kurz stehen. Die Straßen vor uns waren mit Licht und Schatten gesprenkelt, und die Geräusche von Feilschen und Menschenmassen näherten sich. Sie wirkte distanziert und ging langsam auf die Straße.
@@ -466,7 +459,7 @@ Segmentierte Kamerabewegung und Szenenbeschreibung:
 
 **Prompt:**
 
-```text
+```
 Kernanweisungen: Ein 26-sekündiger One-Shot-Erzählkurzfilm mit stabiler Verfolgung und Verflechtung, siehe<<<video_1_1>>>, und sanfter Surround-Bewegung, siehe<<<video_2_2>>>. Sanftes Reisegefühl. Der Wechsel von Tag und Nacht und der Verlauf der vier Jahreszeiten werden im Objektiv verwirklicht. Die Protagonistin ist eine europäische Frau<<<image_1_3>>>, platziert in einem Meer von Menschen voller Feuerwerkskörper, was das ultimative Gefühl der Einsamkeit und die Qualität der Kinematographie hervorhebt.
 Segmentierte Kamerabewegung und Szenenbeschreibung:
 0-3 Sekunden (glatte Rückseite): Die alte Holztür<<<image_2_4>>>öffnet sich mit einem Knarren, und die Kamera folgt der Gestalt einer Europäerin, die<<<image_3_5>>>trägt und hinausgeht. An der Schwelle blieb er kurz stehen. Die Straßen vor uns waren mit Licht und Schatten gesprenkelt, und die Geräusche von Feilschen und Menschenmassen näherten sich. Sie wirkte distanziert und ging langsam auf die Straße.
@@ -495,7 +488,7 @@ Segmentierte Kamerabewegung und Szenenbeschreibung:
 
 **Prompt:**
 
-```text
+```
 Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Protagonisten, darunter vier Geschmacksrichtungen: Erdbeere, Apfel, Traube und Orange. Der Erdbeergeschmack bezieht sich auf<<<image_1_1>>>. Die Kekse und die dazugehörigen Früchte sind in einer geometrischen Anordnung mit ausgeprägtem Sinn für Ordnung angeordnet. Das Gesamtbild ist klar, fortschrittlich und rhythmisch. Die Eröffnungsfrucht stellt schnell den visuellen Fokus her und verweist auf die Komposition von<<<video_1_2>>>, und die Musik wird neu geschlagen. Anschließend werden die Kekse verschiedener Geschmacksrichtungen fein säuberlich arrangiert und in Nahaufnahmen geschnitten, in Anlehnung an die Dynamik und Kamerabewegungen von<<<video_2_3>>>. Während des Höhepunkts wird ein Keks zerbrochen und sofort geht es in Zeitlupe über. Das fruchtige Sandwich explodiert, Krümel fliegen herum und der Aufprall von Saft und Partikeln wird vergrößert und angezeigt. Beachten Sie die Auswirkungen von<<<video_3_4>>>. Die horizontale Anordnung bildet eine rhythmische Parabel, die auf die Bewegung von<<<video_4_5>>>verweist und die Schönheit der Ordnung und Produktvielfalt hervorhebt. Dann schnell zurück zur rasanten Bearbeitung. Der abschließende englische Text „Ein Bissen Knusprigkeit, ein Herz voller Freude“ wird schnell ins Bild geschaltet, kombiniert mit der starken rhythmischen Textbewegung und dem Produkt-Standbild, siehe<<<video_5_6>>>, und schließlich wird der Markensinn verpackt, und die Kekse und Früchte werden in alle Richtungen ausgebreitet, siehe<<<video_6_7>>>. Das Bild ist voller junger, energischer, köstlicher und werblicher Atmosphäre.
 ```
 
@@ -514,7 +507,7 @@ Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Prota
 
 **Prompt:**
 
-```text
+```
 Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Protagonisten, darunter vier Geschmacksrichtungen: Erdbeere, Apfel, Traube und Orange. Der Erdbeergeschmack bezieht sich auf<<<image_1_1>>>. Die Kekse und die dazugehörigen Früchte sind in einer geometrischen Anordnung mit ausgeprägtem Sinn für Ordnung angeordnet. Das Gesamtbild ist klar, fortschrittlich und rhythmisch. Die Eröffnungsfrucht stellt schnell den visuellen Fokus her und verweist auf die Komposition von<<<video_1_2>>>, und die Musik wird neu geschlagen. Anschließend werden die Kekse verschiedener Geschmacksrichtungen fein säuberlich arrangiert und in Nahaufnahmen geschnitten, in Anlehnung an die Dynamik und Kamerabewegungen von<<<video_2_3>>>. Während des Höhepunkts wird ein Keks zerbrochen und sofort geht es in Zeitlupe über. Das fruchtige Sandwich explodiert, Krümel fliegen herum und der Aufprall von Saft und Partikeln wird vergrößert und angezeigt. Beachten Sie die Auswirkungen von<<<video_3_4>>>. Die horizontale Anordnung bildet eine rhythmische Parabel, die auf die Bewegung von<<<video_4_5>>>verweist und die Schönheit der Ordnung und Produktvielfalt hervorhebt. Dann schnell zurück zur rasanten Bearbeitung. Der abschließende englische Text „Ein Bissen Knusprigkeit, ein Herz voller Freude“ wird schnell ins Bild geschaltet, kombiniert mit der starken rhythmischen Textbewegung und dem Produkt-Standbild, siehe<<<video_5_6>>>, und schließlich wird der Markensinn verpackt, und die Kekse und Früchte werden in alle Richtungen ausgebreitet, siehe<<<video_6_7>>>. Das Bild ist voller junger, energischer, köstlicher und werblicher Atmosphäre.
 ```
 
@@ -533,7 +526,7 @@ Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Prota
 
 **Prompt:**
 
-```text
+```
 Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Protagonisten, darunter vier Geschmacksrichtungen: Erdbeere, Apfel, Traube und Orange. Der Erdbeergeschmack bezieht sich auf<<<image_1_1>>>. Die Kekse und die dazugehörigen Früchte sind in einer geometrischen Anordnung mit ausgeprägtem Sinn für Ordnung angeordnet. Das Gesamtbild ist klar, fortschrittlich und rhythmisch. Die Eröffnungsfrucht stellt schnell den visuellen Fokus her und verweist auf die Komposition von<<<video_1_2>>>, und die Musik wird neu geschlagen. Anschließend werden die Kekse verschiedener Geschmacksrichtungen fein säuberlich arrangiert und in Nahaufnahmen geschnitten, in Anlehnung an die Dynamik und Kamerabewegungen von<<<video_2_3>>>. Während des Höhepunkts wird ein Keks zerbrochen und sofort geht es in Zeitlupe über. Das fruchtige Sandwich explodiert, Krümel fliegen herum und der Aufprall von Saft und Partikeln wird vergrößert und angezeigt. Beachten Sie die Auswirkungen von<<<video_3_4>>>. Die horizontale Anordnung bildet eine rhythmische Parabel, die auf die Bewegung von<<<video_4_5>>>verweist und die Schönheit der Ordnung und Produktvielfalt hervorhebt. Dann schnell zurück zur rasanten Bearbeitung. Der abschließende englische Text „Ein Bissen Knusprigkeit, ein Herz voller Freude“ wird schnell ins Bild geschaltet, kombiniert mit der starken rhythmischen Textbewegung und dem Produkt-Standbild, siehe<<<video_5_6>>>, und schließlich wird der Markensinn verpackt, und die Kekse und Früchte werden in alle Richtungen ausgebreitet, siehe<<<video_6_7>>>. Das Bild ist voller junger, energischer, köstlicher und werblicher Atmosphäre.
 ```
 
@@ -552,7 +545,7 @@ Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Prota
 
 **Prompt:**
 
-```text
+```
 Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Protagonisten, darunter vier Geschmacksrichtungen: Erdbeere, Apfel, Traube und Orange. Der Erdbeergeschmack bezieht sich auf<<<image_1_1>>>. Die Kekse und die dazugehörigen Früchte sind in einer geometrischen Anordnung mit ausgeprägtem Sinn für Ordnung angeordnet. Das Gesamtbild ist klar, fortschrittlich und rhythmisch. Die Eröffnungsfrucht stellt schnell den visuellen Fokus her und verweist auf die Komposition von<<<video_1_2>>>, und die Musik wird neu geschlagen. Anschließend werden die Kekse verschiedener Geschmacksrichtungen fein säuberlich arrangiert und in Nahaufnahmen geschnitten, in Anlehnung an die Dynamik und Kamerabewegungen von<<<video_2_3>>>. Während des Höhepunkts wird ein Keks zerbrochen und sofort geht es in Zeitlupe über. Das fruchtige Sandwich explodiert, Krümel fliegen herum und der Aufprall von Saft und Partikeln wird vergrößert und angezeigt. Beachten Sie die Auswirkungen von<<<video_3_4>>>. Die horizontale Anordnung bildet eine rhythmische Parabel, die auf die Bewegung von<<<video_4_5>>>verweist und die Schönheit der Ordnung und Produktvielfalt hervorhebt. Dann schnell zurück zur rasanten Bearbeitung. Der abschließende englische Text „Ein Bissen Knusprigkeit, ein Herz voller Freude“ wird schnell ins Bild geschaltet, kombiniert mit der starken rhythmischen Textbewegung und dem Produkt-Standbild, siehe<<<video_5_6>>>, und schließlich wird der Markensinn verpackt, und die Kekse und Früchte werden in alle Richtungen ausgebreitet, siehe<<<video_6_7>>>. Das Bild ist voller junger, energischer, köstlicher und werblicher Atmosphäre.
 ```
 
@@ -571,7 +564,7 @@ Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Prota
 
 **Prompt:**
 
-```text
+```
 Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Protagonisten, darunter vier Geschmacksrichtungen: Erdbeere, Apfel, Traube und Orange. Der Erdbeergeschmack bezieht sich auf<<<image_1_1>>>. Die Kekse und die dazugehörigen Früchte sind in einer geometrischen Anordnung mit ausgeprägtem Sinn für Ordnung angeordnet. Das Gesamtbild ist klar, fortschrittlich und rhythmisch. Die Eröffnungsfrucht stellt schnell den visuellen Fokus her und verweist auf die Komposition von<<<video_1_2>>>, und die Musik wird neu geschlagen. Anschließend werden die Kekse verschiedener Geschmacksrichtungen fein säuberlich arrangiert und in Nahaufnahmen geschnitten, in Anlehnung an die Dynamik und Kamerabewegungen von<<<video_2_3>>>. Während des Höhepunkts wird ein Keks zerbrochen und sofort geht es in Zeitlupe über. Das fruchtige Sandwich explodiert, Krümel fliegen herum und der Aufprall von Saft und Partikeln wird vergrößert und angezeigt. Beachten Sie die Auswirkungen von<<<video_3_4>>>. Die horizontale Anordnung bildet eine rhythmische Parabel, die auf die Bewegung von<<<video_4_5>>>verweist und die Schönheit der Ordnung und Produktvielfalt hervorhebt. Dann schnell zurück zur rasanten Bearbeitung. Der abschließende englische Text „Ein Bissen Knusprigkeit, ein Herz voller Freude“ wird schnell ins Bild geschaltet, kombiniert mit der starken rhythmischen Textbewegung und dem Produkt-Standbild, siehe<<<video_5_6>>>, und schließlich wird der Markensinn verpackt, und die Kekse und Früchte werden in alle Richtungen ausgebreitet, siehe<<<video_6_7>>>. Das Bild ist voller junger, energischer, köstlicher und werblicher Atmosphäre.
 ```
 
@@ -590,7 +583,7 @@ Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Prota
 
 **Prompt:**
 
-```text
+```
 Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Protagonisten, darunter vier Geschmacksrichtungen: Erdbeere, Apfel, Traube und Orange. Der Erdbeergeschmack bezieht sich auf<<<image_1_1>>>. Die Kekse und die dazugehörigen Früchte sind in einer geometrischen Anordnung mit ausgeprägtem Sinn für Ordnung angeordnet. Das Gesamtbild ist klar, fortschrittlich und rhythmisch. Die Eröffnungsfrucht stellt schnell den visuellen Fokus her und verweist auf die Komposition von<<<video_1_2>>>, und die Musik wird neu geschlagen. Anschließend werden die Kekse verschiedener Geschmacksrichtungen fein säuberlich arrangiert und in Nahaufnahmen geschnitten, in Anlehnung an die Dynamik und Kamerabewegungen von<<<video_2_3>>>. Während des Höhepunkts wird ein Keks zerbrochen und sofort geht es in Zeitlupe über. Das fruchtige Sandwich explodiert, Krümel fliegen herum und der Aufprall von Saft und Partikeln wird vergrößert und angezeigt. Beachten Sie die Auswirkungen von<<<video_3_4>>>. Die horizontale Anordnung bildet eine rhythmische Parabel, die auf die Bewegung von<<<video_4_5>>>verweist und die Schönheit der Ordnung und Produktvielfalt hervorhebt. Dann schnell zurück zur rasanten Bearbeitung. Der abschließende englische Text „Ein Bissen Knusprigkeit, ein Herz voller Freude“ wird schnell ins Bild geschaltet, kombiniert mit der starken rhythmischen Textbewegung und dem Produkt-Standbild, siehe<<<video_5_6>>>, und schließlich wird der Markensinn verpackt, und die Kekse und Früchte werden in alle Richtungen ausgebreitet, siehe<<<video_6_7>>>. Das Bild ist voller junger, energischer, köstlicher und werblicher Atmosphäre.
 ```
 
@@ -609,7 +602,7 @@ Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Prota
 
 **Prompt:**
 
-```text
+```
 Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Protagonisten, darunter vier Geschmacksrichtungen: Erdbeere, Apfel, Traube und Orange. Der Erdbeergeschmack bezieht sich auf<<<image_1_1>>>. Die Kekse und die dazugehörigen Früchte sind in einer geometrischen Anordnung mit ausgeprägtem Sinn für Ordnung angeordnet. Das Gesamtbild ist klar, fortschrittlich und rhythmisch. Die Eröffnungsfrucht stellt schnell den visuellen Fokus her und verweist auf die Komposition von<<<video_1_2>>>, und die Musik wird neu geschlagen. Anschließend werden die Kekse verschiedener Geschmacksrichtungen fein säuberlich arrangiert und in Nahaufnahmen geschnitten, in Anlehnung an die Dynamik und Kamerabewegungen von<<<video_2_3>>>. Während des Höhepunkts wird ein Keks zerbrochen und sofort geht es in Zeitlupe über. Das fruchtige Sandwich explodiert, Krümel fliegen herum und der Aufprall von Saft und Partikeln wird vergrößert und angezeigt. Beachten Sie die Auswirkungen von<<<video_3_4>>>. Die horizontale Anordnung bildet eine rhythmische Parabel, die auf die Bewegung von<<<video_4_5>>>verweist und die Schönheit der Ordnung und Produktvielfalt hervorhebt. Dann schnell zurück zur rasanten Bearbeitung. Der abschließende englische Text „Ein Bissen Knusprigkeit, ein Herz voller Freude“ wird schnell ins Bild geschaltet, kombiniert mit der starken rhythmischen Textbewegung und dem Produkt-Standbild, siehe<<<video_5_6>>>, und schließlich wird der Markensinn verpackt, und die Kekse und Früchte werden in alle Richtungen ausgebreitet, siehe<<<video_6_7>>>. Das Bild ist voller junger, energischer, köstlicher und werblicher Atmosphäre.
 ```
 
@@ -628,7 +621,7 @@ Der Stil des Werbespots ist hell und farbenfroh, mit fruchtigen Keksen als Prota
 
 **Prompt:**
 
-```text
+```
 3D-Animationswerbestil, helle und transparente Farben sowie Fruchtfleisch und Saft sollten ein starkes Gefühl von Erfrischung und Wirkung haben. Das Gesamttemperament ähnelt einem hochwertigen kommerziellen Animationskurzfilm mit etwas übertriebenem Humor. Die Figur der Wüstengehörntenechse ist süß, klug und ausdrucksstark. Bitte beziehen Sie sich auf<<<image_1_1>>>. Die Textur des Bildes bezieht sich auf das weiche natürliche Licht, die feine Flaum-/Hautstruktur, die verträumte Makro-Tiefenschärfe und ein wirklich kindliches Gefühl im Bild.
 0-3 Sekunden: Das Bild zeigt eine Wüste, die der sengenden Sonne ausgesetzt ist. Die Luft war durch die Hitze verzerrt, der Sand war heiß und in der Ferne schien Rauch aufzusteigen. Eine Wüstengehörnechse lag im heißen Sand, ihre Zunge hing leicht heraus, ihre Augen waren unscharf und trocknete in der Sonne fast aus. Es machte zwei Schritte und schwankte, und die gesamte Wüstengehörnteidechse war kurz davor, zu „verdampfen“.
 Zu den Soundeffekten gehören das Surren von Hitzewellen und ein leicht übertriebenes, trockenes Knistern.
@@ -666,7 +659,7 @@ Die Untertitel können lediglich den Markennamen beibehalten, ohne zu viele Wör
 
 **Prompt:**
 
-```text
+```
 30 Sekunden filmischer Jugend-Rennkurzfilm im 2D-Animationsstil. Der Protagonist ist ein junger Fahrer, der ein Motorrad fährt, um an hochkarätigen Wettbewerben teilzunehmen. Der Gesamtstil ist leidenschaftlich, jugendlich, emotional intensiv und filmisch, mit einem vollständigen Anfang, Übergang und einem klaren emotionalen Bogen. Im gesamten Film kommen nur zwei Arten von Kamerabewegungen zum Einsatz: High-Speed-Tracking und Slow-Motion-Surround. Es gibt nur sehr wenige Zeilen und sie erscheinen auf natürliche Weise wie Erinnerungsfragmente. Der Ton ist aufrichtig, sanft und zurückhaltend, ohne Parolen zu rufen oder übermäßig reißerisch zu wirken. Fühlen Sie sich nicht in einer Katastrophe, äußern Sie sich nicht negativ und übertreiben Sie Science-Fiction nicht. Es konzentriert sich auf Liebe, Unterstützung, Gegenangriff und Wachstum im Rennen der Jugend.
 0 Sekunden bis 5 Sekunden
 Die Strecke beginnt in der Abenddämmerung mit rasanten und intensiven Rennen. Die Kamera folgt dem Motorrad des jungen Mannes mit hoher Geschwindigkeit dicht am Boden. Die Reifen streift den Streckenrand. Das Motorrad dröhnt, der Wind weht heftig und die Atmosphäre ist angespannt und feurig. Der junge Mann war konzentriert, und die untergehende Sonne zeichnete scharfe Lichter auf die Metallhülle des Autos.
@@ -701,7 +694,7 @@ Die Kamera umkreist die Lokomotive in der Luft, um eine Panorama-Nahaufnahme in 
 
 **Prompt:**
 
-```text
+```
 One-Shot-Video aus der First-Person-Perspektive einer FPV-Drohne, 33 Sekunden durchgehende Totalaufnahme, kein Schnitt, keine Sprungschnitte, keine Übergänge. Die Kamera startet im Inneren der hochgelegenen Wolken und bildet eine kontinuierlich absteigende Fluglinie entlang der Wolken, Nebel, Licht und Schatten, Täler, Wasserfälle, Seen, Blumenfelder, städtischen Gebäuden und bodennahen Plätzen. Während des gesamten Prozesses erscheinen nacheinander 11 klare und unabhängige Sprachanzeigeblöcke. Jeder Block zeigt nur den Text an, der einer einzelnen Sprache entspricht. Es gibt kein Mischen, Überlappen oder Hinzufügen anderer Sprachen.
 0–3 Sekunden,<<<image_1_1>>>-Wolken bilden auf Chinesisch auf natürliche Weise „Hallo“;
 3–6 Sekunden,<<<image_2_2>>>Nebel und volumetrisches Licht bilden Englisch „Hallo“;
@@ -732,7 +725,7 @@ Die Gesamtatmosphäre ist ein Sonnenaufgang am frühen Morgen mit goldener Hinte
 
 **Prompt:**
 
-```text
+```
 Live-Action-Stil, schnelle Bearbeitung, Kinogefühl, 4K, 24 fps, warmes natürliches Licht, echte Charakterdarbietungen, natürliche Lippensynchronisation, keine Untertitel. Da die Übergabe einer Blume der zentrale visuelle Hinweis des gesamten Videos ist, breitet sich die Blume schnell von einem Land zum nächsten aus und verbindet verschiedene Regionen und Menschen auf der ganzen Welt. In jeder Szene nimmt eine Figur die Blumen entgegen, lächelt aufrichtig und sagt in der Landessprache „Danke“. Der Gesamtrhythmus ist lebhaft und sanft, und die Aufnahmen sind dynamisch und betonen die echte Straßen-/Lebensatmosphäre, herzliche interkulturelle Verbindungen und die Vermittlung von gutem Willen zwischen den Menschen.
 Übergangsmethode: In der vorherigen Einstellung reichte eine Figur die Blume aus dem Bildschirm, und in der nächsten Einstellung fing eine andere Figur die Blume in der neuen Szene auf.
 Oder verwenden Sie schnelles Schwenken, Bewegungsunschärfe oder Vordergrundverdeckung, um nahtlose Übergänge zu erzielen
@@ -766,7 +759,7 @@ Szene 9<<<image_9_9>>>Koreanische Straßen, modernes urbanes Flair. Die junge Fr
 
 **Prompt:**
 
-```text
+```
 Behalten Sie die Charaktere, die Dschungelumgebung, die Kamerabewegung, die Komposition, das Action-Tempo und die Dauer von<<<video_1_1>>>bei.
 Langsam erscheinen in der Hand des Charakters ein blau-weißer Energiebogen und ein leuchtender Pfeil<<<image_1_2>>>. Der Bogenkörper entsteht nach und nach durch die Polymerisation schwacher Bögen und Partikel mit einer zart fließenden Stromtextur, leichtem volumetrischem Licht und einem stabilen Energieumriss. Beim Spannen des Bogens verdichtet sich der Pfeil in der Mitte der Bogensehne zu einem hochhellen Energiepfeil. Sobald der Charakter loslässt, schießt der Pfeil mit hoher Geschwindigkeit heraus und hinterlässt eine helle, schlanke, kontinuierliche und scharfe Energieflugbahn.
 ```
@@ -786,7 +779,7 @@ Langsam erscheinen in der Hand des Charakters ein blau-weißer Energiebogen und 
 
 **Prompt:**
 
-```text
+```
 Behalten Sie die Charaktere, die Dschungelumgebung, die Kamerabewegung, die Komposition, das Action-Tempo und die Dauer von<<<video_1_1>>>bei.
 Langsam erscheinen in der Hand des Charakters ein blau-weißer Energiebogen und ein leuchtender Pfeil<<<image_1_2>>>. Der Bogenkörper entsteht nach und nach durch die Polymerisation schwacher Bögen und Partikel mit einer zart fließenden Stromtextur, leichtem volumetrischem Licht und einem stabilen Energieumriss. Beim Spannen des Bogens verdichtet sich der Pfeil in der Mitte der Bogensehne zu einem hochhellen Energiepfeil. Sobald der Charakter loslässt, schießt der Pfeil mit hoher Geschwindigkeit heraus und hinterlässt eine helle, schlanke, kontinuierliche und scharfe Energieflugbahn.
 ```
@@ -806,7 +799,7 @@ Langsam erscheinen in der Hand des Charakters ein blau-weißer Energiebogen und 
 
 **Prompt:**
 
-```text
+```
 Löschen Sie die Drohne im<<<video_1_1>>>-Bildschirm und die Vordergrundspur/Karosseriekante in der unteren linken Ecke und vervollständigen Sie den gelöschten Bereich auf natürliche Weise.
 Behalten Sie die Giraffengruppe, die Äste, das ferne Grasland, das goldene Sonnenuntergangshintergrundlicht, die Luftperspektive und die Aufnahmekomposition völlig unverändert bei. Der fertige Hintergrund sollte mit der Umgebung übereinstimmen und einen natürlichen Himmel, Astlücken und Grasdetails ohne Verschmieren, Flackern, Verformung, Geisterbilder oder Überlagerungen erzeugen. Stellen Sie sicher, dass das Timing der vorderen und hinteren Bilder des Videos konsistent ist, die Bewegung kontinuierlich ist, die Kantenübergänge natürlich sind und das Gesamtbild dem Originalbild einer echten Aufnahme entspricht.
 ```
@@ -826,7 +819,7 @@ Behalten Sie die Giraffengruppe, die Äste, das ferne Grasland, das goldene Sonn
 
 **Prompt:**
 
-```text
+```
 Löschen Sie die Drohne im<<<video_1_1>>>-Bildschirm und die Vordergrundspur/Karosseriekante in der unteren linken Ecke und vervollständigen Sie den gelöschten Bereich auf natürliche Weise.
 Behalten Sie die Giraffengruppe, die Äste, das ferne Grasland, das goldene Sonnenuntergangshintergrundlicht, die Luftperspektive und die Aufnahmekomposition völlig unverändert bei. Der fertige Hintergrund sollte mit der Umgebung übereinstimmen und einen natürlichen Himmel, Astlücken und Grasdetails ohne Verschmieren, Flackern, Verformung, Geisterbilder oder Überlagerungen erzeugen. Stellen Sie sicher, dass das Timing der vorderen und hinteren Bilder des Videos konsistent ist, die Bewegung kontinuierlich ist, die Kantenübergänge natürlich sind und das Gesamtbild dem Originalbild einer echten Aufnahme entspricht.
 ```
@@ -846,7 +839,7 @@ Behalten Sie die Giraffengruppe, die Äste, das ferne Grasland, das goldene Sonn
 
 **Prompt:**
 
-```text
+```
 Ersetzte die Originalversion des Zwei-Personen-Kampfsportvideos<<<video_1_1>>>durch einen Test mit leeren Händen vor einem Kaltwaffenduell.
 Die Szene wird durch eine mittelalterliche Steinburgplattform, eine alte Hofwohnung, eine äußere Plattform einer Bergfestung oder ein einfaches Duellfeld aus Steinziegeln ersetzt. Der Hintergrund ist die alte Burgmauer, Wind, Nebel, eine ferne Berglinie und der Boden ist flach und steinig<<<image_1_2>>>.
 Die Kleidung des Mannes in dunkler Kleidung im Video wird durch<<<image_2_3>>>ersetzt, und die Kleidung des Mannes in heller Kleidung im Video wird durch<<<image_3_4>>>ersetzt. Die Aktion bleibt gleich, ohne den ursprünglichen Rhythmus zu verändern.
@@ -868,7 +861,7 @@ KI-Spezialeffekte verbessern nur die Umgebung und die Textur: vom Wind verwehte 
 
 **Prompt:**
 
-```text
+```
 Ersetzte die Originalversion des Zwei-Personen-Kampfsportvideos<<<video_1_1>>>durch einen Test mit leeren Händen vor einem Kaltwaffenduell.
 Die Szene wird durch eine mittelalterliche Steinburgplattform, eine alte Hofwohnung, eine äußere Plattform einer Bergfestung oder ein einfaches Duellfeld aus Steinziegeln ersetzt. Der Hintergrund ist die alte Burgmauer, Wind, Nebel, eine ferne Berglinie und der Boden ist flach und steinig<<<image_1_2>>>.
 Die Kleidung des Mannes in dunkler Kleidung im Video wird durch<<<image_2_3>>>ersetzt, und die Kleidung des Mannes in heller Kleidung im Video wird durch<<<image_3_4>>>ersetzt. Die Aktion bleibt gleich, ohne den ursprünglichen Rhythmus zu verändern.

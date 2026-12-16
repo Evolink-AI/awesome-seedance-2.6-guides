@@ -1,15 +1,8 @@
 # Seedance 2.5 Official Guide
 
-[Back to repository README](../../README.md) · [Back to original Seedance 2 guide index](../README.md)
+[Back to repository README](../../README.md) · [Back to original Seedance 2 guide index](../README.md) · [Full guide · 2.5](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/README.md)
 
-> [!NOTE]
-> Current runnable API snippets still use the stable Seedance 2 API path while Seedance 2.5 early access is rolling out. Do not replace verified `seedance-2.0-*` model IDs with unverified 2.5 IDs.
-
-Seedance 2.5 early access is now open through EvoLink. This repository turns the official Seedance 2.5 launch materials into a GitHub-native guide for creators, developers, and AI video teams.
-
-The guide covers 36 official media assets across launch demos, showcase works, narrative control, multilingual expression, and controllable editing. The examples are official cases, so individual case blocks do not include creator attribution or source lines.
-
-[Get Seedance 2.5 Early Access](https://evolink.ai/seedream-5-0?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.5-guide) · [Current Seedance API Examples](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+36 videos, including the reference clips and the finished sequences.
 
 ## Above the fold video
 
@@ -21,7 +14,7 @@ The guide covers 36 official media assets across launch demos, showcase works, n
 
 **Prompt:**
 
-```text
+```
 A high-end, cinematic 30-second 3D motion graphics sequence, using exquisite steampunk and retro miniature landscape styles, with continuous and smooth surrounding and penetrating camera movements.
 [0-10 seconds]: Macro close-up of an antique brass clock face, miraculously unfolding into intermeshing rotating gear rings and volumetric fog. The camera penetrates downward through the gears, and a mechanical ornithopter is hovering into the sky from a miniature canyon made of stacks of old ancient books.
 [10-20 seconds]: The camera follows the trajectory of the ornithopter as it glides forward, seamlessly penetrating into a high-speed rotating ornate brass phantom box (Zoetrope), which projects dynamic light and shadow of a galloping mechanical horse. The light and shadow jumped out of the box, and the scene instantly transformed into a brass-textured suspended cable car, which was traveling through the forest of mechanical gears along the shimmering copper rails, bathed in movie-level golden hour light.
@@ -39,7 +32,7 @@ Technical specifications: Hyper-realistic mechanical textures, rich brass and go
 
 **Prompt:**
 
-```text
+```
 A fast-paced, cinematic seamless transition (match-cut) short film with dynamic electronic beats. A flawless crystal ball is always fixed in the center of the painting, with the luminous ‘seedance’ logo engraved inside. The crystal ball maintains extreme focus, and with the powerful music drum beat, the background switches seamlessly at high speed:
 Scene 1: Macro close-up, film-like water splashing around the crystal ball, refracting complex light and shadow.
 Scene 2: A retro cafe in the morning. The crystal ball is placed on the wooden table. The background is the rising steam of coffee and the blurry flow of commuters outside the window.
@@ -65,7 +58,7 @@ Closely follow the dynamic BGM rhythm editing (stuck transition), top-notch cine
 
 **Prompt:**
 
-```text
+```
 Cinematic brand concept short film.<<<image_1_1>>>is the first frame, the screen shakes slightly, the camera gradually zooms in, and comes to the rapidly receding tree shadow outside the window. The tree shadow recedes faster and faster, and suddenly cuts to<<<image_2_2>>>, the speed suddenly slows down, the camera slowly moves along the stream, and the birds are singing and the flowers are fragrant.
 The camera moved down to the water. The sound effect included the sound of bubbles in the water. A group of orange jellyfish swam gracefully in front of the camera.<<<image_3_3>>>. The camera slowly pulled back. A group of small fish swayed past the camera and passed through the water and into the window.<<<image_4_4>>>. The girl looked left and right, watching the small fish.
 The camera slowly pulls back and the picture is out of focus, then refocuses and the picture becomes clear, switching to the rhythm of the music: Chinese garden window<<<image_5_5>>>light circles, church glass stained windows, aircraft portholes, dome skylights, bay windows, blinds, European dormer windows, cat eyes on doors, camera viewfinders, bird eyes, and close-ups of human eyes.
@@ -87,7 +80,7 @@ The screen stays on a close-up of human eyes, then the eyes are closed, and the 
 
 **Prompt:**
 
-```text
+```
 A 15-second seamless looping creative text animation video, 4K, 30fps. Each language takes about 1.2 seconds, and the transition is achieved through text dissolution, deformation, or particle scattering, without hard cuts. The background music has an obvious rhythm and strong lag
 0-1.2s Chinese "Creation"·Op optical illusion pure black background, black and white concentric circles spread out from the center to form a visual tunnel. The white three-dimensional Chinese character "Creation" slowly protrudes from the center of the circle toward the camera. It is bold and sans serif with subtle shadows on the edges. The concentric circles create ripples and distortions as the text advances, like ripples on water. The text paused after it was completely protruded, then dissolved into blue crayon particles and floated away.
 1.2-2.4s English "CREATE" · Hand-painted crayon warm yellow kraft paper texture background, rough blue crayon strokes write the uppercase English "CREATE" one by one. The brush strokes have obvious pastel graininess and overlapping marks, and the last horizontal line of the E is slightly raised. After writing, the surface of the letters has a slight waxy sheen, and faint pencil auxiliary lines appear on the background. The text is then sucked into the CRT scan lines and disappears.
@@ -112,7 +105,7 @@ A 15-second seamless looping creative text animation video, 4K, 30fps. Each lang
 
 **Prompt:**
 
-```text
+```
 【Overall style setting】
 A 30-second high-end brand-level visual blockbuster with a strong cinematic feel and high-end texture. The picture emphasizes dreamy light spots (Bokeh), silky motion blur transitions (Motion blur), volumetric lighting, and ultra-realistic material detail expression.
 [Storyboard description]
@@ -133,7 +126,7 @@ The rhythm of the camera slows down and enters the ultimate beautiful slow motio
 
 **Prompt:**
 
-```text
+```
 A deep-sea coral reef scene, a tropical underwater world dominated by blue, with a large area of healthy and prosperous colorful live corals, including branch corals, brain corals, disc corals and soft sea fan corals, with a large number of tropical fish naturally shuttled among them. The close-up view is clear and vivid, while the distant view gradually turns bluer and grayer, and the contrast weakens. The natural light above is filtered by the seawater to form a soft volumetric light. There are small suspended particles and a slight sense of flow in the seawater. 8-12 of various sizes. The umbrella-shaped body has a soft bioluminescence effect, the tentacles flutter gently with the waves, and there are faint purple light spots at the ends of the tentacles. The size of the jellyfish is in proportion to the corals and fish, and the luminous effect is soft and non-glaring, forming dreamy spots of light on the dark seawater background. The movement of the jellyfish swarm is natural, in a slowly rising spiral, and some jellyfish swim past the front of the lens, creating a slight lens flare effect. Keeping the blue-toned lighting underwater, the glow of the jellyfish coexists harmoniously with the faint reflections of the surrounding corals. During the swimming process of the jellyfish group, bubbles were generated, and the bubbles floated up, forming the word "Seedance" in the sea.
 ```
 
@@ -147,7 +140,7 @@ A deep-sea coral reef scene, a tropical underwater world dominated by blue, with
 
 **Prompt:**
 
-```text
+```
 Cinematic texture, high-end sense, golden desert in the morning, a minimalist white art museum building floating above the sand dunes, with fine stone textures and soft reflections on the building surface. Sunlight passes through the sand and dust to form volumetric light, and the dunes in the distance are clearly layered. The camera starts from an ultra-wide-angle desert panorama, slowly moves forward, passes through the flying sand, and enters the interior of the floating building. The interior features suspended sculptures, translucent silk installations and a character in a white robe, with the fabric swaying naturally in the wind. The camera moves smoothly around the characters, and finally the building walls slowly open up to reveal a vast expanse of sky and desert. High-end artistic advertising style, real lighting, exquisite materials, movie-level composition, elegant movement, surreal but authentic.
 ```
 
@@ -161,7 +154,7 @@ Cinematic texture, high-end sense, golden desert in the morning, a minimalist wh
 
 **Prompt:**
 
-```text
+```
 A 30-second high-level brand concept short film with great visual tension. The opening adopts a surreal inverted perspective. The camera flips with gravity, showing the model's feet wearing retro suede boots stepping lightly on the undulating red sand dunes. The macro lens closes up the frosted velvet texture of the boots' surface and the rough red sand particles stained on it. Then it cuts to a series of montages full of weightlessness and dreamy colors: young male and female models fall lightly backward amidst the surging amber wind and sand and the cold edge light; the camera quickly cuts to a very sharp close-up of the face - the wind and sand blow through the eyelashes stained with tiny golden sand, and the model wears retro metal frame sunglasses, the scorching sun and storm of the wilderness are clearly reflected in the curved lenses. Then, the fingers wearing old and thick silver rings gently brushed against the rough rock walls and the reeds dancing in the wind.
 The images make extensive use of highly expressive lens language: through a very low-angle macro lens, through the blurred and clear natural mineral crystals, the deep and vast starry sky and the explorers traveling wantonly are captured from above. The grand scene is densely interspersed with high-quality close-ups: the texture of the slub linen shirt rustling in the wind, the model's tight and cold jawline, and the sheen of sweat on the skin of the neck shining under the backlight. Combining fisheye lenses, fast rotating camera movements and silky visual dislocation transitions, it creates a mysterious dynamic that is avant-garde and full of wild tension.
 At the climax of the short film, the camera zooms out dramatically, breaking the 'fourth wall', revealing that this is actually an advanced virtual studio with a giant LED star track circular canopy and a real red sand array, perfectly colliding with the vastness of the wilderness and the sense of a pioneering industrial studio. At the end, the pace slows down and returns to a close-up of delicate textures: a woman with disheveled hair leans against a retro off-road vehicle. The camera slowly sweeps across the mottled and peeling heavy metal paint on the vehicle. The woman casually lets the fine sand in her palm slip from her fingers. The cool and bright moonlight side light accurately outlines the rough fabric pores of the distressed leather jacket, the cold light reflected by the heavy metal zipper, and the woman's cold three-dimensional facial contour. The overall design presents a retro film-level color aesthetic, with deep night blue intertwined with fiery mineral orange. The picture is atmospheric, free, and full of high-quality brand tension. Finally, the text "seedance" gracefully appears in the center of the picture.
@@ -177,7 +170,7 @@ At the climax of the short film, the camera zooms out dramatically, breaking the
 
 **Prompt:**
 
-```text
+```
 Peking Opera intangible cultural heritage short film, with a cinematic feel, oriental aesthetics, warmth and restraint. In the backstage of traditional theater troupes and handicraft workshops, master craftsmen quietly make Peking opera headdresses, arrange costumes, and outline facial makeup. The details of their hands are delicate, and the silk threads, beads, paints, and embroidery patterns are all of high quality. A young apprentice watched carefully, then carefully took the tools and completed the small steps under the guidance of the master. The old master straightened his head and straightened his clothes, as if gently handing over a craft and emotion into his hands. Finally, the young man was dressed neatly and stood beside the stage where he was about to go on stage. The dim light illuminated his costume and profile, and the old master watched quietly behind him. The overall atmosphere is quiet, affectionate, and has a sense of heritage, with few subtitles and appropriate lines interspersed.
 ```
 
@@ -191,7 +184,7 @@ Peking Opera intangible cultural heritage short film, with a cinematic feel, ori
 
 **Prompt:**
 
-```text
+```
 "Oceanic Civilization"
 (Epic science fiction / Dune × Interstellar / No real person / Sculpture life form)
 [0–5 seconds | Cosmic opening·Ocean as planetary memory]
@@ -247,7 +240,7 @@ Epic science fiction aesthetics / Dune wind and sand sea civilization structure 
 
 **Prompt:**
 
-```text
+```
 The theme is "Mechanical Flower Blooming". The picture needs to highlight the advantages of the generated video model in terms of light and shadow, art details, realism, camera movement and character cinematic feel. The overall style is a high-end technology brand advertisement with strong visual impact. The video uses a one-shot macro shot, starting from the metal flower buds in the dark, gradually entering the precise mechanical structure inside the petals, and finally ending with the mechanical flower fully blooming and the light spreading outward as the climax. Requires real physical lighting, exquisite metal and glass materials, delicate mechanical movement, stable composition, film-level color grading, and no subtitles
 ```
 
@@ -261,7 +254,7 @@ The theme is "Mechanical Flower Blooming". The picture needs to highlight the ad
 
 **Prompt:**
 
-```text
+```
 Overall style requirements: rock color plane animation, Oriental and Silk Road decorative aesthetics, mineral pigment texture, cinnabar red, ocher, stone green, ultramarine, gold embellishments, paper and mural textures, plane layering, no real photography, no 3D realism. The rhythm of the picture changes from stillness to movement, and then from movement back to stillness, highlighting the sense of journey and richness of "from land to cup". The music is cheerful and Western style.
 Shot 1: The branches are beginning to appear, and the richness begins (0-4 seconds)
 Blocks of ocher and vermilion bloom on the paper of the Silk Road painting, and a pomegranate branch stretches out from the right side of the painting. The leaves are thick and have obvious layers of mineral pigments. A plump pomegranate slowly appeared on the branch. Its shell was red with gold in it, and its outline was round and quiet. The sunlight falls on the peel with golden round spots and gold foil dots. The surface of the pomegranate has a warm luster, like a fruit that has been ripened by time. The opening temperament is rich but restrained.
@@ -295,7 +288,7 @@ The ancient road patterns in the background gradually merge with the modern spac
 
 **Prompt:**
 
-```text
+```
 From left to right, the camera steadily follows a man in a black coat (refer to<<<image_1_1>>>) through six connected rooms of different colors and atmospheres. The structure of each room is the same: white walls, herringbone light wooden floors, French double floor-to-ceiling windows, and white gauze curtains, refer to<<<image_2_2>>>, but the scenery outside the window and the indoor atmosphere are completely different. The protagonist moves at a constant speed throughout the game, passing through every open door on the wall.
 0-5 seconds, the first room, the theme is American comic fighting, the protagonist enters the room and fights the character (<<<image_3_3>>>), the character loses;
 5-10 seconds, the second room, the theme is warm, felt style, the scene outside the window is a sunflower field (<<<image_4_4>>>), the indoor light is warm orange and soft, and a painter is painting sunflowers (<<<image_5_5>>>). The protagonist also changes into a felt style after entering;
@@ -321,7 +314,7 @@ The overall film quality is high-end fashion advertising style. The light is com
 
 **Prompt:**
 
-```text
+```
 Produce a 30-second short popular science video about the three thousand years of evolution of football. The entire film uses the same ball as the main visual line. The ball rolls, travels, and deforms from ancient times, connecting different civilizations and eras. The overall rhythm is compact, the graphics are high-end, the historical science short film is combined with artistic transitions to highlight the feeling of a ball spanning three thousand years, and the oral broadcast is simple and powerful.
 At the beginning, an ancient ball slowly appeared from the black background with a texture of time on the surface, and then rolled into a Cuju scene from the Warring States Period in China. The picture turned into an ink style, referencing the style of<<<image_1_1>>>. Ancient people dressed in ancient costumes played Cuju in the courtyard with elegant movements and the ball bounced under their feet. Oral broadcast: Football story, starting with Cuju.
 Then, the ball continues to roll forward, and the picture naturally transitions to an ancient Greek ball game scene. The picture is in the style of a classical oil painting, and the style refers to<<<image_2_2>>>. The background of the square and stone pillars is obvious, and people wearing ancient Greek robes play football. The picture is thick and historical. Word of mouth: Greeks also love ball games.
@@ -346,7 +339,7 @@ At the end, the ball is in the center of a modern stadium, and crowds and cheers
 
 **Prompt:**
 
-```text
+```
 A 30-second tutorial video on how to install and use a capsule coffee machine.
 0-2 seconds, the title text at the beginning is: seedance capsule coffee machine installation and use tutorial
 2-5 seconds, step 1: install water tank, refer to<<<image_1_1>>>Lens: Medium shot, slightly overhead view Position: Action on the back of the fuselage: Align the water tank with the slot on the back of the fuselage, push it vertically downwards, and hear a "click" sound to lock it in place. Requirements: Clearly display the alignment relationship between the buckle at the bottom of the water tank and the slot on the fuselage, and the water level line can be seen in the transparent part of the water tank.
@@ -379,7 +372,7 @@ Narrator: "The last step is to rinse for the first time. No need to put in the c
 
 **Prompt:**
 
-```text
+```
 Core instructions: A 26-second one-shot narrative short film, with stable tracking and interweaving, refer to<<<video_1_1>>>, and smooth surround movement, refer to<<<video_2_2>>>. Smooth travel feeling. The alternation of day and night and the flow of the four seasons are realized within the lens. The protagonist is a European woman<<<image_1_3>>>, placed in a sea of ​​people full of fireworks, highlighting the ultimate sense of loneliness and the quality of cinematography.
 Segmented camera movement and scene description:
 0-3 seconds (smooth back): The old wooden door<<<image_2_4>>>opens with a creak, and the camera follows the figure of a European woman wearing<<<image_3_5>>>walking out. He paused slightly at the threshold. The streets ahead were mottled with light and shadow, and the sounds of hawking and crowds were approaching. She looked distant and slowly walked into the street.
@@ -408,7 +401,7 @@ Segmented camera movement and scene description:
 
 **Prompt:**
 
-```text
+```
 Core instructions: A 26-second one-shot narrative short film, with stable tracking and interweaving, refer to<<<video_1_1>>>, and smooth surround movement, refer to<<<video_2_2>>>. Smooth travel feeling. The alternation of day and night and the flow of the four seasons are realized within the lens. The protagonist is a European woman<<<image_1_3>>>, placed in a sea of ​​people full of fireworks, highlighting the ultimate sense of loneliness and the quality of cinematography.
 Segmented camera movement and scene description:
 0-3 seconds (smooth back): The old wooden door<<<image_2_4>>>opens with a creak, and the camera follows the figure of a European woman wearing<<<image_3_5>>>walking out. He paused slightly at the threshold. The streets ahead were mottled with light and shadow, and the sounds of hawking and crowds were approaching. She looked distant and slowly walked into the street.
@@ -437,7 +430,7 @@ Segmented camera movement and scene description:
 
 **Prompt:**
 
-```text
+```
 Core instructions: A 26-second one-shot narrative short film, with stable tracking and interweaving, refer to<<<video_1_1>>>, and smooth surround movement, refer to<<<video_2_2>>>. Smooth travel feeling. The alternation of day and night and the flow of the four seasons are realized within the lens. The protagonist is a European woman<<<image_1_3>>>, placed in a sea of ​​people full of fireworks, highlighting the ultimate sense of loneliness and the quality of cinematography.
 Segmented camera movement and scene description:
 0-3 seconds (smooth back): The old wooden door<<<image_2_4>>>opens with a creak, and the camera follows the figure of a European woman wearing<<<image_3_5>>>walking out. He paused slightly at the threshold. The streets ahead were mottled with light and shadow, and the sounds of hawking and crowds were approaching. She looked distant and slowly walked into the street.
@@ -466,7 +459,7 @@ Segmented camera movement and scene description:
 
 **Prompt:**
 
-```text
+```
 Core instructions: A 26-second one-shot narrative short film, with stable tracking and interweaving, refer to<<<video_1_1>>>, and smooth surround movement, refer to<<<video_2_2>>>. Smooth travel feeling. The alternation of day and night and the flow of the four seasons are realized within the lens. The protagonist is a European woman<<<image_1_3>>>, placed in a sea of ​​people full of fireworks, highlighting the ultimate sense of loneliness and the quality of cinematography.
 Segmented camera movement and scene description:
 0-3 seconds (smooth back): The old wooden door<<<image_2_4>>>opens with a creak, and the camera follows the figure of a European woman wearing<<<image_3_5>>>walking out. He paused slightly at the threshold. The streets ahead were mottled with light and shadow, and the sounds of hawking and crowds were approaching. She looked distant and slowly walked into the street.
@@ -495,7 +488,7 @@ Segmented camera movement and scene description:
 
 **Prompt:**
 
-```text
+```
 The style of the commercial is bright and colorful, with fruity biscuits as the protagonist, including four flavors: strawberry, apple, grape, and orange. The strawberry flavor refers to<<<image_1_1>>>. The biscuits and corresponding fruits are arranged in a geometric array with a strong sense of order. The overall picture is clean, advanced, and rhythmic. The opening fruit quickly establishes visual focus, referring to the composition of<<<video_1_2>>>, and the music is re-beated. Then the biscuits of different flavors are neatly arranged and cut into close-ups, referring to the dynamics and camera movements of<<<video_2_3>>>. During the climax, a biscuit is broken and instantly enters slow motion. The fruity sandwich explodes, crumbs fly, and the juice and particle impact are magnified and displayed. Refer to the impact of<<<video_3_4>>>. The horizontal array forms a rhythmic parabola, referencing the movement of<<<video_4_5>>>, highlighting the beauty of order and product richness. Then quickly back to fast-paced editing. The ending English text One bite of crispness, a heart full of delight is quickly switched into the picture, combined with the strong rhythm text movement and product freeze-frame, refer to<<<video_5_6>>>, and finally the brand sense is wrapped up, and the biscuits and fruits are spread out in all directions, refer to<<<video_6_7>>>. The picture is full of young, energetic, delicious, and want to share advertising atmosphere.
 ```
 
@@ -514,7 +507,7 @@ The style of the commercial is bright and colorful, with fruity biscuits as the 
 
 **Prompt:**
 
-```text
+```
 The style of the commercial is bright and colorful, with fruity biscuits as the protagonist, including four flavors: strawberry, apple, grape, and orange. The strawberry flavor refers to<<<image_1_1>>>. The biscuits and corresponding fruits are arranged in a geometric array with a strong sense of order. The overall picture is clean, advanced, and rhythmic. The opening fruit quickly establishes visual focus, referring to the composition of<<<video_1_2>>>, and the music is re-beated. Then the biscuits of different flavors are neatly arranged and cut into close-ups, referring to the dynamics and camera movements of<<<video_2_3>>>. During the climax, a biscuit is broken and instantly enters slow motion. The fruity sandwich explodes, crumbs fly, and the juice and particle impact are magnified and displayed. Refer to the impact of<<<video_3_4>>>. The horizontal array forms a rhythmic parabola, referencing the movement of<<<video_4_5>>>, highlighting the beauty of order and product richness. Then quickly back to fast-paced editing. The ending English text One bite of crispness, a heart full of delight is quickly switched into the picture, combined with the strong rhythm text movement and product freeze-frame, refer to<<<video_5_6>>>, and finally the brand sense is wrapped up, and the biscuits and fruits are spread out in all directions, refer to<<<video_6_7>>>. The picture is full of young, energetic, delicious, and want to share advertising atmosphere.
 ```
 
@@ -533,7 +526,7 @@ The style of the commercial is bright and colorful, with fruity biscuits as the 
 
 **Prompt:**
 
-```text
+```
 The style of the commercial is bright and colorful, with fruity biscuits as the protagonist, including four flavors: strawberry, apple, grape, and orange. The strawberry flavor refers to<<<image_1_1>>>. The biscuits and corresponding fruits are arranged in a geometric array with a strong sense of order. The overall picture is clean, advanced, and rhythmic. The opening fruit quickly establishes visual focus, referring to the composition of<<<video_1_2>>>, and the music is re-beated. Then the biscuits of different flavors are neatly arranged and cut into close-ups, referring to the dynamics and camera movements of<<<video_2_3>>>. During the climax, a biscuit is broken and instantly enters slow motion. The fruity sandwich explodes, crumbs fly, and the juice and particle impact are magnified and displayed. Refer to the impact of<<<video_3_4>>>. The horizontal array forms a rhythmic parabola, referencing the movement of<<<video_4_5>>>, highlighting the beauty of order and product richness. Then quickly back to fast-paced editing. The ending English text One bite of crispness, a heart full of delight is quickly switched into the picture, combined with the strong rhythm text movement and product freeze-frame, refer to<<<video_5_6>>>, and finally the brand sense is wrapped up, and the biscuits and fruits are spread out in all directions, refer to<<<video_6_7>>>. The picture is full of young, energetic, delicious, and want to share advertising atmosphere.
 ```
 
@@ -552,7 +545,7 @@ The style of the commercial is bright and colorful, with fruity biscuits as the 
 
 **Prompt:**
 
-```text
+```
 The style of the commercial is bright and colorful, with fruity biscuits as the protagonist, including four flavors: strawberry, apple, grape, and orange. The strawberry flavor refers to<<<image_1_1>>>. The biscuits and corresponding fruits are arranged in a geometric array with a strong sense of order. The overall picture is clean, advanced, and rhythmic. The opening fruit quickly establishes visual focus, referring to the composition of<<<video_1_2>>>, and the music is re-beated. Then the biscuits of different flavors are neatly arranged and cut into close-ups, referring to the dynamics and camera movements of<<<video_2_3>>>. During the climax, a biscuit is broken and instantly enters slow motion. The fruity sandwich explodes, crumbs fly, and the juice and particle impact are magnified and displayed. Refer to the impact of<<<video_3_4>>>. The horizontal array forms a rhythmic parabola, referencing the movement of<<<video_4_5>>>, highlighting the beauty of order and product richness. Then quickly back to fast-paced editing. The ending English text One bite of crispness, a heart full of delight is quickly switched into the picture, combined with the strong rhythm text movement and product freeze-frame, refer to<<<video_5_6>>>, and finally the brand sense is wrapped up, and the biscuits and fruits are spread out in all directions, refer to<<<video_6_7>>>. The picture is full of young, energetic, delicious, and want to share advertising atmosphere.
 ```
 
@@ -571,7 +564,7 @@ The style of the commercial is bright and colorful, with fruity biscuits as the 
 
 **Prompt:**
 
-```text
+```
 The style of the commercial is bright and colorful, with fruity biscuits as the protagonist, including four flavors: strawberry, apple, grape, and orange. The strawberry flavor refers to<<<image_1_1>>>. The biscuits and corresponding fruits are arranged in a geometric array with a strong sense of order. The overall picture is clean, advanced, and rhythmic. The opening fruit quickly establishes visual focus, referring to the composition of<<<video_1_2>>>, and the music is re-beated. Then the biscuits of different flavors are neatly arranged and cut into close-ups, referring to the dynamics and camera movements of<<<video_2_3>>>. During the climax, a biscuit is broken and instantly enters slow motion. The fruity sandwich explodes, crumbs fly, and the juice and particle impact are magnified and displayed. Refer to the impact of<<<video_3_4>>>. The horizontal array forms a rhythmic parabola, referencing the movement of<<<video_4_5>>>, highlighting the beauty of order and product richness. Then quickly back to fast-paced editing. The ending English text One bite of crispness, a heart full of delight is quickly switched into the picture, combined with the strong rhythm text movement and product freeze-frame, refer to<<<video_5_6>>>, and finally the brand sense is wrapped up, and the biscuits and fruits are spread out in all directions, refer to<<<video_6_7>>>. The picture is full of young, energetic, delicious, and want to share advertising atmosphere.
 ```
 
@@ -590,7 +583,7 @@ The style of the commercial is bright and colorful, with fruity biscuits as the 
 
 **Prompt:**
 
-```text
+```
 The style of the commercial is bright and colorful, with fruity biscuits as the protagonist, including four flavors: strawberry, apple, grape, and orange. The strawberry flavor refers to<<<image_1_1>>>. The biscuits and corresponding fruits are arranged in a geometric array with a strong sense of order. The overall picture is clean, advanced, and rhythmic. The opening fruit quickly establishes visual focus, referring to the composition of<<<video_1_2>>>, and the music is re-beated. Then the biscuits of different flavors are neatly arranged and cut into close-ups, referring to the dynamics and camera movements of<<<video_2_3>>>. During the climax, a biscuit is broken and instantly enters slow motion. The fruity sandwich explodes, crumbs fly, and the juice and particle impact are magnified and displayed. Refer to the impact of<<<video_3_4>>>. The horizontal array forms a rhythmic parabola, referencing the movement of<<<video_4_5>>>, highlighting the beauty of order and product richness. Then quickly back to fast-paced editing. The ending English text One bite of crispness, a heart full of delight is quickly switched into the picture, combined with the strong rhythm text movement and product freeze-frame, refer to<<<video_5_6>>>, and finally the brand sense is wrapped up, and the biscuits and fruits are spread out in all directions, refer to<<<video_6_7>>>. The picture is full of young, energetic, delicious, and want to share advertising atmosphere.
 ```
 
@@ -609,7 +602,7 @@ The style of the commercial is bright and colorful, with fruity biscuits as the 
 
 **Prompt:**
 
-```text
+```
 The style of the commercial is bright and colorful, with fruity biscuits as the protagonist, including four flavors: strawberry, apple, grape, and orange. The strawberry flavor refers to<<<image_1_1>>>. The biscuits and corresponding fruits are arranged in a geometric array with a strong sense of order. The overall picture is clean, advanced, and rhythmic. The opening fruit quickly establishes visual focus, referring to the composition of<<<video_1_2>>>, and the music is re-beated. Then the biscuits of different flavors are neatly arranged and cut into close-ups, referring to the dynamics and camera movements of<<<video_2_3>>>. During the climax, a biscuit is broken and instantly enters slow motion. The fruity sandwich explodes, crumbs fly, and the juice and particle impact are magnified and displayed. Refer to the impact of<<<video_3_4>>>. The horizontal array forms a rhythmic parabola, referencing the movement of<<<video_4_5>>>, highlighting the beauty of order and product richness. Then quickly back to fast-paced editing. The ending English text One bite of crispness, a heart full of delight is quickly switched into the picture, combined with the strong rhythm text movement and product freeze-frame, refer to<<<video_5_6>>>, and finally the brand sense is wrapped up, and the biscuits and fruits are spread out in all directions, refer to<<<video_6_7>>>. The picture is full of young, energetic, delicious, and want to share advertising atmosphere.
 ```
 
@@ -628,7 +621,7 @@ The style of the commercial is bright and colorful, with fruity biscuits as the 
 
 **Prompt:**
 
-```text
+```
 3D animation advertising style, bright and transparent colors, and the pulp and juice should have a strong sense of refreshing and impact. The overall temperament is like a high-quality commercial animation short film with a bit of exaggerated humor. The desert horned lizard character is cute, smart and expressive. Please refer to<<<image_1_1>>>. The texture of the picture refers to the soft natural light, fine fluff/skin texture, dreamy macro depth of field, and a real childlike feeling in the picture.
 0-3 seconds: The picture shows a desert exposed to the scorching sun. The air was distorted by heat, the sand was hot, and smoke seemed to be rising in the distance. A desert horned lizard lay on the hot sand, its tongue hanging out slightly, its eyes unfocused, almost drying out in the sun. It took two steps and swayed, and the entire desert horned lizard was about to "evaporate".
 Sound effects include the whirring sound of heat waves and a slightly exaggerated dry crackling sound.
@@ -666,7 +659,7 @@ The subtitles can only keep the brand name, without adding too many words.
 
 **Prompt:**
 
-```text
+```
 30 seconds cinematic youth racing short film, 2d animation style. The protagonist is a young driver who drives a motorcycle to participate in high-profile competitions. The overall style is passionate, youthful, emotionally intense, and cinematic, with a complete beginning, transition, and clear emotional arc. Only two types of camera movements are used in the entire film: high-speed tracking and slow-motion surround. There are very few lines, and they appear naturally like memory fragments. The tone is sincere, gentle, and restrained, without shouting slogans or overly sensationalizing. Don’t feel disaster, don’t express negatively, and don’t exaggerate science fiction. It focuses on love, support, counterattack and growth in the race of youth.
 0 seconds to 5 seconds
 The track begins at dusk with high-speed and intense racing. The camera follows the young man's motorcycle closely to the ground at high speed. The tires skim the edge of the track. The motorcycle roars, the wind blows fiercely, and the atmosphere is tense and fiery. The young man was concentrating, and the setting sun drew sharp highlights on the metal shell of the car.
@@ -701,7 +694,7 @@ The camera circles the locomotive in mid-air for a slow-motion panoramic close-u
 
 **Prompt:**
 
-```text
+```
 One-shot FPV drone first-person video, 33 seconds of continuous long shot, no editing, no jump cuts, no transitions. The camera starts from inside the high-altitude clouds and forms a continuous descending flight line along the clouds, fog, light and shadow, valleys, waterfalls, lakes, flower fields, urban buildings and near-ground squares. 11 clear and independent language display blocks appear in sequence throughout the process. Each block only displays the text corresponding to a single language. There is no mixing, overlapping, or adding other languages.
 0–3 seconds,<<<image_1_1>>>clouds naturally form “Hello” in Chinese;
 3–6 seconds,<<<image_2_2>>>Mist and volumetric light form English “Hello”;
@@ -732,7 +725,7 @@ The overall atmosphere is an early morning sunrise, with golden backlight, soft 
 
 **Prompt:**
 
-```text
+```
 Live-action style, fast editing, cinematic feel, 4K, 24fps, warm natural light, real character performances, natural lip sync, no subtitles. Taking the delivery of a flower as the core visual clue of the entire video, the flower quickly spreads from one country to the next, connecting different regions and people around the world. In every scene, a character takes the flowers, smiles sincerely, and says "thank you" in the local language. The overall rhythm is brisk and smooth, and the shots are dynamic, emphasizing the real street/life atmosphere, warm cross-cultural connections, and the transmission of goodwill between people.
 Transition method: In the previous shot, a character handed the flower out of the screen, and in the next shot, another character caught the flower in the new scene.
 Or use fast panning, motion blur, or foreground occlusion to complete seamless transitions
@@ -766,7 +759,7 @@ Scene 9<<<image_9_9>>>Korean streets, modern urban feel. The young woman took a 
 
 **Prompt:**
 
-```text
+```
 Keep the characters, jungle environment, camera movement, composition, action pacing and duration of<<<video_1_1>>>unchanged.
 A blue-white energy bow and a luminous arrow<<<image_1_2>>>slowly appear in the character's hand. The bow body is gradually formed by the polymerization of weak arcs and particles, with a delicate flowing current texture, slight volumetric light and stable energy outline. During the process of drawing the bow, the arrow condenses into a high-bright energy arrow in the center of the bow string. The moment the character lets go, the arrow shoots out at high speed, leaving a bright, slender, continuous and sharp energy trajectory.
 ```
@@ -786,7 +779,7 @@ A blue-white energy bow and a luminous arrow<<<image_1_2>>>slowly appear in the 
 
 **Prompt:**
 
-```text
+```
 Keep the characters, jungle environment, camera movement, composition, action pacing and duration of<<<video_1_1>>>unchanged.
 A blue-white energy bow and a luminous arrow<<<image_1_2>>>slowly appear in the character's hand. The bow body is gradually formed by the polymerization of weak arcs and particles, with a delicate flowing current texture, slight volumetric light and stable energy outline. During the process of drawing the bow, the arrow condenses into a high-bright energy arrow in the center of the bow string. The moment the character lets go, the arrow shoots out at high speed, leaving a bright, slender, continuous and sharp energy trajectory.
 ```
@@ -806,7 +799,7 @@ A blue-white energy bow and a luminous arrow<<<image_1_2>>>slowly appear in the 
 
 **Prompt:**
 
-```text
+```
 Delete the drone in the<<<video_1_1>>>screen and the foreground track/car body edge in the lower left corner, and naturally complete the deleted area.
 Keep the giraffe group, tree branches, distant grassland, golden sunset backlight, aerial perspective and shot composition completely unchanged. The completed background should be consistent with the surrounding environment, generating natural sky, tree branch gaps, and grass details without smearing, flickering, deformation, ghosting, or beating. Ensure that the timing of the front and rear frames of the video is consistent, the motion is continuous, the edge transitions are natural, and the overall image is like the original real-shot picture.
 ```
@@ -826,7 +819,7 @@ Keep the giraffe group, tree branches, distant grassland, golden sunset backligh
 
 **Prompt:**
 
-```text
+```
 Delete the drone in the<<<video_1_1>>>screen and the foreground track/car body edge in the lower left corner, and naturally complete the deleted area.
 Keep the giraffe group, tree branches, distant grassland, golden sunset backlight, aerial perspective and shot composition completely unchanged. The completed background should be consistent with the surrounding environment, generating natural sky, tree branch gaps, and grass details without smearing, flickering, deformation, ghosting, or beating. Ensure that the timing of the front and rear frames of the video is consistent, the motion is continuous, the edge transitions are natural, and the overall image is like the original real-shot picture.
 ```
@@ -846,7 +839,7 @@ Keep the giraffe group, tree branches, distant grassland, golden sunset backligh
 
 **Prompt:**
 
-```text
+```
 Replaced the original version of the two-person martial arts video<<<video_1_1>>>with an empty-handed test of the wind before a cold weapon duel.
 The scene is replaced with a medieval stone castle platform, an ancient courtyard flat, a mountain fortress outer platform, or a simple stone brick duel field. The background is the ancient castle wall, wind, fog, distant mountain line, and the ground is flat and stone<<<image_1_2>>>.
 The clothes of the man in dark clothes in the video are replaced by<<<image_2_3>>>, and the clothes of the man in light clothes in the video are replaced by<<<image_3_4>>>. The action remains the same, without changing the original rhythm.
@@ -868,7 +861,7 @@ AI special effects only enhance the environment and texture: wind blown clothes,
 
 **Prompt:**
 
-```text
+```
 Replaced the original version of the two-person martial arts video<<<video_1_1>>>with an empty-handed test of the wind before a cold weapon duel.
 The scene is replaced with a medieval stone castle platform, an ancient courtyard flat, a mountain fortress outer platform, or a simple stone brick duel field. The background is the ancient castle wall, wind, fog, distant mountain line, and the ground is flat and stone<<<image_1_2>>>.
 The clothes of the man in dark clothes in the video are replaced by<<<image_2_3>>>, and the clothes of the man in light clothes in the video are replaced by<<<image_3_4>>>. The action remains the same, without changing the original rhythm.

@@ -9,6 +9,8 @@
 
 ---
 
+<a id="case-2-3-10-1"></a>
+
 ## Case 2-3-10-1 · Breakdown Scream (In Front of Mirror)
 
 **Input:** 2 images + 1 reference video (emotion/movement)
@@ -21,9 +23,11 @@
 
 | ref1 (Character) | ref2 (Posture Reference) | ▶ Reference Emotion Video | ▶ Generated Result |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/1/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/1/ref2.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/1/ref1.mp4) | [![▶ Click to Play](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5bd881c43c24c98b1800c4325a93b1c~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7110ae56583d4132bafb82e5911f2b37~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/446164e5dce74a04bc9cffba70222235~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/fcc502d6e355479b823da15179fdfd57~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c11cc291caf8402c8a430279da992ad5~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/0a89eaa67e484b369d0793ee315c707f~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-10-2"></a>
 
 ## Case 2-3-10-2 · Range Hood Ad (Emotion Contrast)
 
@@ -37,9 +41,11 @@ This is a range hood advertisement. @image1 as the first frame. A woman elegantl
 
 | ref1 (Elegant Woman) | ref2 (Disheveled Man) | ref3 (Range Hood) | ▶ Generated Result |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/2/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/2/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/2/ref3.png" width="120"> | [![▶ Click to Play](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/395fafa70bb846e7a1868ab87479822c~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/12f6fcce01184310ba7203348742ae83~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d938803c19ba46b2a764a7fa017ee0bd~tplv-e844mpvzdi-image.image" width="120"> | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4f9797b7ff0e467ab36cb848074a9dcb~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a917ba867f4e49abbe52ccbcd5109bea~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-10-3"></a>
 
 ## Case 2-3-10-3 · Person Transforms to Bear (Comedy Burst)
 
@@ -53,7 +59,7 @@ This is a range hood advertisement. @image1 as the first frame. A woman elegantl
 
 | ref1 (First Frame) | ref2 (Face) | ref3 (Expression) | ref4 (Bear) | ▶ Generated Result |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/3/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/3/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/3/ref3.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/3/ref4.png" width="120"> | [![▶ Click to Play](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/3/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-10/3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/612c381dcb874618b5f70216a298b749~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/0538df756dd14cbeb5b5265468a62f12~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/dc0606fa8d814eb1b0a14329efa56d91~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8793f9d665b740cb8842b18ecd77cc0c~tplv-e844mpvzdi-image.image" width="120"> | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/131146abad284d2694f4221c7c428223~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/75dfafd888034850a78ef5c1ead75b16~tplv-e844mpvzdi-image.image) |
 
 ---
 

@@ -1,12 +1,10 @@
-# Original Seedance 2 Guide
+# Seedance 2.0 case library
 
-This directory preserves the original Seedance 2 guide content: 55 cases across 10 core capabilities, with language-specific indexes and detailed use-case pages.
+[Seedance 2.6](../README.md) · [Seedance 2.5](en/official-seedance-2-5-guide.md) · [Seedance 2.0](../seedance-2-guide/README.md)
 
-Use it as the jump target for the current verified Seedance 2 API path while the Seedance 2.5 early access rollout is opening.
+The [Chinese index](zh-CN/README.md) covers all 55 examples in ten categories. Other languages include a selection and link to the complete collection.
 
-For the archived full Seedance 2 README content, including the original quick start, parameter notes, advanced techniques, and prompt templates, start here:
-
-- [Full original Seedance 2 guide](../seedance-2-guide/README.md)
+Media sources for this edition include the [Seedance 2.0 manual](https://jimeng.jianying.com/tutorials/seedance-2-0) and the [opera performer example](https://www.seedancetwo.com/zh/manual#case-6).
 
 ## Language Index
 

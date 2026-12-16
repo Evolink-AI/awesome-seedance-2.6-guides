@@ -4,55 +4,7 @@
 
 # 🎬 Seedance 2.0 · Complete User Guide
 
-<p align="center">
-  <a href="https://evolink.ai/seedance-2-0?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedance-2-guide">
-    <img src="./assets/banner.jpg" alt="Seedance 2.0 Human Face Now Available Try Now" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Seedance 2.0<br>Human Face Now Available<br>Try Now</strong>
-</p>
-
-> 🔌 API docs, pricing, and integration examples: [Seedance-2.0-Gateway-Service](https://github.com/EvoLinkAI/Seedance-2.0-Gateway-Service)
-> 
-> 🧩 OpenClaw skill integration: [seedance2-video-gen-skill-for-openclaw](https://github.com/EvoLinkAI/seedance2-video-gen-skill-for-openclaw)
->
-> 🎞️ Prompt cookbook: [awesome-seedance-2.0-prompts](https://github.com/EvoLinkAI/awesome-seedance-2.0-prompts)
-
-> **Official Use Cases & Prompts Collection** | Multimodal AI Video Generation Practical Guide
->
-> 🚀 **[evolink.ai](https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide)** provides stable Seedance 1, Seedance 1.5, and Seedance 2.0 services.
-
-## EvoLink Quick Start
-
-Use this guide as the practical entry point, then move into the Seedance 2.0 API path when you are ready to generate videos.
-
-<p align="center">
-  <a href="https://evolink.ai/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide"><strong>Model Page</strong></a> &nbsp;·&nbsp;
-  <a href="https://docs.evolink.ai?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide"><strong>Docs</strong></a> &nbsp;·&nbsp;
-  <a href="https://evolink.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide"><strong>API Key</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/EvoLinkAI/Seedance-2.0-Gateway-Service"><strong>API Examples</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/EvoLinkAI/awesome-seedance-2.0-prompts"><strong>Seedance Prompts</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/EvoLinkAI/seedance2-video-gen-skill-for-openclaw"><strong>Skill</strong></a>
-</p>
-
-```bash
-export EVOLINK_API_KEY="your_key_here"
-
-curl --request POST \
-  --url https://api.evolink.ai/v1/videos/generations \
-  --header "Authorization: Bearer ${EVOLINK_API_KEY}" \
-  --header 'Content-Type: application/json' \
-  --data '{
-    "model": "seedance-2.0-text-to-video",
-    "prompt": "A cinematic product reveal, slow dolly-in, reflective glass table, soft studio lighting, premium commercial style",
-    "duration": 5,
-    "quality": "720p",
-    "aspect_ratio": "16:9",
-    "generate_audio": true
-  }'
-```
+[← Seedance 2.6](../README.md) · [55 cases in Chinese](../use-cases/zh-CN/README.md) · [Full guide · 2.0](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/seedance-2-guide/README.md)
 
 ## ✨ Why Seedance 2.0?
 
@@ -72,7 +24,7 @@ A girl elegantly hangs laundry, then reaches into the bucket to grab another pie
 
 | Input Reference Image | Generated Result (Click to Play) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/bf952dc4980f4b1bb2ea4566ca67241e~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ca8f0734539f41689b23881749d5105c~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/12c0b5e896cd4e5c805f2cef64f31bbf~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -86,7 +38,7 @@ The character in the painting has a guilty expression, eyes glancing left and ri
 
 | Input Reference Image | Generated Result (Click to Play) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49dd0a9e42cf4f2180fae80fe7a2a040~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5d3c5ae8b1148849ee646bd7e7e27c1~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e9d48ee6083d4942b7b2c2e3c39ac3b1~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -100,7 +52,7 @@ Camera pulls back slightly (revealing full street view) and follows the female l
 
 | Input Reference Image | Generated Result (Click to Play) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-3/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8b2d7ff033ab4568ba2e96bd0ff2c8d1~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4955738fddd94bcc9e6b3c276ee1b288~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/78226d1a908448de8a3c3b5499e09a3d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -114,7 +66,7 @@ Camera follows the man in black as he flees rapidly, with a group of people chas
 
 | Input Reference Image | Generated Result (Click to Play) |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/ref1.png" width="200"> | [<img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.jpg" width="200">](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/1/1-4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/61c58be74d424d558103fb1701ede56a~tplv-e844mpvzdi-image.image" width="200"> | [<img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e978cd356308465aad4e706d3f52734a~tplv-e844mpvzdi-compress:q75.webp" width="200">](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/8584580cfa024fc6bb3e26d79fcef86d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -248,7 +200,7 @@ No scene cuts throughout, one continuous shot.
 | 03 | Creative Templates/Complex Effects Replication | 8 | [View →](../use-cases/en/03-creative-effects.md) |
 | 04 | Story Completion Capability | 3 | [View →](../use-cases/en/04-story-completion.md) |
 | 05 | Video Extension | 4 | [View →](../use-cases/en/05-video-extension.md) |
-| 06 | More Accurate Voice, More Authentic Sound | 10 | [View →](../use-cases/en/06-audio-voice.md) |
+| 06 | More Accurate Voice, More Authentic Sound | 6 | [View →](../use-cases/en/06-audio-voice.md) |
 | 07 | One Continuous Shot | 5 | [View →](../use-cases/en/07-continuity.md) |
 | 08 | Video Editing | 5 | [View →](../use-cases/en/08-video-editing.md) |
 | 09 | Music Beat Sync | 4 | [View →](../use-cases/en/09-music-sync.md) |
@@ -280,15 +232,3 @@ No scene cuts throughout, one continuous shot.
 ## 🤝 Contributing
 
 Welcome to submit new cases and prompt templates, simply create a PR!
-
----
-
-## 🚀 Seedance 2.0 Gateway Service Now Available
-
-Start building multimodal AI video applications today with the Seedance 2.0 Gateway Service through EvoLink.
-
-<p align="center">
-  <a href="https://evolink.ai/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-guide"><strong>Seedance Guide</strong></a>
-</p>
-
-`jimeng` `seedance` `ai-video` `multimodal` `prompts` `video-generation` `bytedance`

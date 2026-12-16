@@ -10,6 +10,8 @@
 
 ---
 
+<a id="case-2-3-1-1"></a>
+
 ## 사례 2-3-1-1 · 캐릭터 장면 일관성
 
 **입력:** 1개 참조 이미지 | **기간:** 15초
@@ -22,9 +24,11 @@
 
 | 참조 이미지 | ▶ 생성 결과 |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/1/ref1.png" width="120"> | [![▶ 클릭하여 재생](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/85e504c1ed7e4224bb659c3a8482ec0f~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 클릭하여 재생](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f926cc76b0264159b68d6ca46618d8f8~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/74afe9b4872c4c85abbcf7a3fc5ab0af~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-2"></a>
 
 ## 사례 2-3-1-2 · 캐릭터 교체 + 스타일 일관성
 
@@ -38,9 +42,11 @@
 
 | ▶ 참조 비디오 | ▶ 생성 결과 |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/ref1.mp4) | [![▶ 클릭하여 재생](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/2/result.mp4) |
+| [▶ 참고 영상](https://image.agent-skills.cc/uploads/manual/v2_006.mp4) | [▶ 생성 결과](https://image.agent-skills.cc/uploads/manual/v2_007.mp4) |
 
 ---
+
+<a id="case-2-3-1-3"></a>
 
 ## 사례 2-3-1-3 · 복잡한 전환 일관성
 
@@ -54,9 +60,11 @@
 
 | ▶ 참조 비디오 | ▶ 생성 결과 |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/ref1.mp4) | [![▶ 클릭하여 재생](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/3/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d51e269aa4314443b33c8d392a3b7ec5~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/227fde6d9b804f4f97d5a000ebbcc693~tplv-e844mpvzdi-image.image) | [![▶ 클릭하여 재생](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/84cf17eca6fb4387b1e0369c76e6a437~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/07660c811760485c9f1ce1fb6d377777~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-4"></a>
 
 ## 사례 2-3-1-4 · 제품 세부사항 + 텍스트 일관성 (자석 리본 광고)
 
@@ -73,9 +81,11 @@
 
 | 참조 이미지 | ▶ 생성 결과 |
 |:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/4/ref1.png" width="120"> | [![▶ 클릭하여 재생](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/4/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/4/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/816453eba32845e39ce74f114f0d7ed8~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 클릭하여 재생](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ad8a80002aa641c28b255782dba60ca0~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/739bdef077154fd5bf54268a6c417a4c~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-5"></a>
 
 ## 사례 2-3-1-5 · 다중 각도 제품 디스플레이 (핸드백)
 
@@ -89,9 +99,11 @@
 
 | 참조 이미지 1 (측면) | 참조 이미지 2 (메인) | 참조 이미지 3 (재질) | ▶ 생성 결과 |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/ref3.png" width="120"> | [![▶ 클릭하여 재생](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/5/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4bc5c458d3b948c282ce4c7c75bd3670~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3dfe2e5a0313417295adfac066defd78~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/baae45b4193f481ba6ecac60f15e8d91~tplv-e844mpvzdi-image.image" width="120"> | [![▶ 클릭하여 재생](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c7880a45b32048bca7da51e134e4c62a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/931d889661e6477f9ea8ccb88e376b07~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-1-6"></a>
 
 ## 사례 2-3-1-6 · 다중 장면 공간 스티칭
 
@@ -105,7 +117,7 @@
 
 | 첫 번째 프레임 (이미지 1) | 상단 (이미지 2) | 좌측 (이미지 3) | 우측 (이미지 4) | ▶ 참조 카메라 움직임 | ▶ 생성 결과 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref2.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref3.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref4.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/ref1.mp4) | [![▶ 클릭하여 재생](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-1/6/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5c8dcdc20eb4070aed099f5d31fdc0a~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3a332f1798d543dfab5fbcc4057a4083~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f7feaccbeaa04dd9b8be66b39da532ed~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4467168264114834bf67fe057f40b605~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/059cecdd1cea47ba9b83001d608a8a99~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2d94fbe8489c476797e20fcd56ece5a2~tplv-e844mpvzdi-image.image) | [![▶ 클릭하여 재생](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d0284c453cf1460684d12dd7a073e6bd~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/98e235c56bc34a85821d0b4df8433d80~tplv-e844mpvzdi-image.image) |
 
 ---
 

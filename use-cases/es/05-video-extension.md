@@ -12,6 +12,8 @@
 
 ---
 
+<a id="case-2-3-5-1"></a>
+
 ## Caso 2-3-5-1 · Anuncio de Burro en Motocicleta (Extender 15s)
 
 **Entrada:** 2 imágenes de referencia de personaje + 1 video original
@@ -27,9 +29,11 @@ Escena 3: El fondo es plano de montaña nevada. Burro monta motocicleta volando 
 
 | ref1 | ref2 | ▶ Video Original | ▶ Resultado Generado |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref2.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/ref1.mp4) | [![▶ Haz Clic para Reproducir](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/1/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/526949bd8d6041c89f281d694a667280~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f46fae9797654683b9b5dd189d968ae0~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/6ff87c7906744a5a9ad0740a3c54be6a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/1f6cf5efa5b84b13b87b5e1064bc74b3~tplv-e844mpvzdi-image.image) | [![▶ Haz Clic para Reproducir](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/175d55328f174916bd8497cee51a6f67~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a0267e9b373144d399673c912420a079~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-5-2"></a>
 
 ## Caso 2-3-5-2 · Anuncio de Fitness (Extender 6s)
 
@@ -44,9 +48,11 @@ Extiende el video 6 segundos. Aparece música de guitarra eléctrica energética
 
 | ref1 (Ropa de Fitness) | ref2 (Logo) | ▶ Video Original | ▶ Resultado Generado |
 |:---:|:---:|:---:|:---:|
-| <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.png" width="120"> | <img src="https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref2.png" width="120"> | [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/ref1.mp4) | [![▶ Haz Clic para Reproducir](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/2/result.mp4) |
+| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/baafbbb9279342b896cb95f97163f603~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/49b4ae52d8704b21b072617285688648~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a9529689309446958f59f2321b74b1ee~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/b0ec4c068bb447be8b0c61163faa7e43~tplv-e844mpvzdi-image.image) | [![▶ Haz Clic para Reproducir](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e13d61286dd24e588c1075029de8142a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/91713bfcd377453eb9d2bc9e3dd49345~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-5-3"></a>
 
 ## Caso 2-3-5-3 · Final de Marca de Café (Extender 15s)
 
@@ -61,9 +67,11 @@ Extiende @video1 15 segundos. 1-5 segundos: Luz y sombra pasan lentamente a trav
 
 | ▶ Video Original | ▶ Resultado Generado |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/ref1.mp4) | [![▶ Haz Clic para Reproducir](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/3/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ef68cc988e6b47ffa1041b8929764b2c~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/45491c93c03b4ff0a56e8a86e3e05a6a~tplv-e844mpvzdi-image.image) | [![▶ Haz Clic para Reproducir](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7e6f07bd9db642df923ae692e56426eb~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e24d176f7cfb4ddd971a5546a157ccce~tplv-e844mpvzdi-image.image) |
 
 ---
+
+<a id="case-2-3-5-4"></a>
 
 ## Caso 2-3-5-4 · Girasoles Callejeros (Extender Adelante 10s)
 
@@ -78,7 +86,7 @@ Extiende adelante 10 segundos. En luz de tarde cálida, la cámara comienza desd
 
 | ▶ Video Original | ▶ Resultado Generado |
 |:---:|:---:|
-| [![▶ ref1](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/ref1.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/ref1.mp4) | [![▶ Haz Clic para Reproducir](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/result.jpg)](https://pub-babc88c25d274cfeb8b2ae0cd0816872.r2.dev/assets/2-3-5/4/result.mp4) |
+| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7b2d7d6719064cb7b0c13270ace075aa~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/861ab54a460c48b4bb65ee894e4058fe~tplv-e844mpvzdi-image.image) | [![▶ Haz Clic para Reproducir](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/92e9cec0571349c886caf8d41527d830~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/0d65a10a16b1471e8f0691149162a0ae~tplv-e844mpvzdi-image.image) |
 
 ---
 

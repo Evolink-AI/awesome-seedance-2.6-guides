@@ -1,15 +1,8 @@
 # Seedance 2.5 Resmi Rehberi
 
-[Repository README’ye dön](../../README.tr.md) · [Orijinal Seedance 2 indeksine dön](../README.md)
+[Repository README’ye dön](../../README_tr.md) · [Orijinal Seedance 2 indeksine dön](../README.md) · [Kılavuzun tamamı · 2.5](https://github.com/Evolink-AI/awesome-seedance-2.6-guides/blob/314246488a754f044555dcc9b64de0ccf8e3d8fc/README.tr.md)
 
-> [!NOTE]
-> Çalıştırılabilir API snippetleri, Seedance 2.5 early access rollout sırasında hâlâ kararlı Seedance 2 API yolunu kullanır. Doğrulanmış `seedance-2.0-*` model IDlerini doğrulanmamış 2.5 IDleriyle değiştirmeyin.
-
-Seedance 2.5 early access EvoLink üzerinden açıldı. Bu repo resmi lansman materyallerini creatorlar, geliştiriciler ve AI video ekipleri için GitHub-native bir rehbere dönüştürür.
-
-Rehber; lansman demoları, showcase işleri, narrative control, çok dilli ifade ve kontrol edilebilir editing boyunca 36 resmi medya varlığını kapsar. Tümü resmi case olduğu için case bloklarında ayrı creator veya source satırı yoktur.
-
-[Get Seedance 2.5 Early Access](https://evolink.ai/seedream-5-0?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2.5-guide) · [Güncel Seedance API örnekleri](https://github.com/EvoLinkAI/Seedance-2.5-Gateway-Service)
+Referans çekimlerini ve son hâllerini içeren 36 video.
 
 ## Ekranın üst kısmındaki video
 
@@ -21,7 +14,7 @@ Rehber; lansman demoları, showcase işleri, narrative control, çok dilli ifade
 
 **Prompt:**
 
-```text
+```
 Sürekli ve pürüzsüz çevreleyen ve delici kamera hareketleriyle zarif steampunk ve retro minyatür manzara stillerini kullanan üst düzey, sinematik 30 saniyelik 3D hareketli grafik sekansı.
 [0-10 saniye]: Antik pirinç saat yüzünün makro yakın çekimi, mucizevi bir şekilde iç içe geçmiş dönen dişli halkaları ve hacimsel sis şeklinde ortaya çıkıyor. Kamera dişlilerin arasından aşağıya doğru ilerliyor ve mekanik bir ornitopter, eski antik kitap yığınlarından oluşan minyatür bir kanyondan gökyüzüne doğru süzülüyor.
 [10-20 saniye]: Kamera, ileri doğru kayarken ornitopterin yörüngesini takip ederek, dört nala koşan mekanik bir atın dinamik ışığını ve gölgesini yansıtan yüksek hızlı dönen, süslü pirinç hayalet kutuya (Zoetrope) kusursuz bir şekilde nüfuz eder. Işık ve gölge kutunun dışına sıçradı ve sahne anında, film seviyesinde altın saat ışığıyla yıkanmış, parıldayan bakır raylar boyunca mekanik dişliler ormanının içinden geçen pirinç dokulu asma bir teleferiğe dönüştü.
@@ -39,7 +32,7 @@ Teknik özellikler: Hiper gerçekçi mekanik dokular, zengin pirinç ve altın t
 
 **Prompt:**
 
-```text
+```
 Dinamik elektronik ritimlere sahip, hızlı tempolu, sinematik kusursuz geçişli (eşleştirmeli) kısa film. Kusursuz bir kristal küre her zaman tablonun merkezine sabitlenir ve içine parlak 'seedance' logosu kazınmıştır. Kristal küre olağanüstü odaklanmayı korur ve güçlü müzik davul ritmiyle arka plan yüksek hızda sorunsuz bir şekilde değişir:
 Sahne 1: Makro yakın çekim, kristal kürenin etrafından sıçrayan, karmaşık ışık ve gölgeyi kıran film benzeri su.
 Sahne 2: Sabahleyin retro bir kafe. Kristal küre ahşap masanın üzerine yerleştirilir. Arka planda yükselen kahve buharı ve pencerenin dışındaki işe gidip gelenlerin bulanık akışı var.
@@ -65,7 +58,7 @@ Dinamik BGM ritim düzenlemeyi (sıkışmış geçiş), birinci sınıf sinemati
 
 **Prompt:**
 
-```text
+```
 Sinematik marka konsepti kısa filmi.<<<image_1_1>>>ilk karedir, ekran hafifçe sallanır, kamera yavaş yavaş yakınlaşır ve pencerenin dışında hızla uzaklaşan ağaç gölgesine gelir. Ağacın gölgesi giderek daha hızlı uzaklaşıyor ve aniden<<<image_2_2>>>'e doğru kesiliyor, hız aniden yavaşlıyor, kamera dere boyunca yavaşça hareket ediyor, kuşlar şarkı söylüyor ve çiçekler güzel kokulu.
 Kamera suya doğru ilerledi. Ses efekti sudaki kabarcıkların sesini içeriyordu. Bir grup turuncu denizanası kameranın önünde zarafetle yüzüyordu. TOKENYER TUTUCU2. Kamera yavaşça geri çekildi. Bir grup küçük balık kameranın yanından geçerek suyun içinden pencereye doğru ilerledi. TOKENYER TUTUCU3. Kız küçük balıkları seyrederek sağa sola baktı.
 Kamera yavaşça geri çekiliyor ve resim odak dışına çıkıyor, sonra yeniden odaklanıyor ve resim netleşerek müziğin ritmine geçiyor: Çin bahçe penceresi<<<image_5_5>>>ışık halkaları, kilise camı vitray pencereler, uçak lumbozları, kubbe çatı pencereleri, cumbalı pencereler, panjurlar, Avrupa çatı pencereleri, kapılardaki kedi gözleri, kamera vizörleri, kuş gözleri ve insan gözlerinin yakın çekimleri.
@@ -87,7 +80,7 @@ Ekran insan gözünün yakın çekiminde kalıyor, ardından gözler kapatılıy
 
 **Prompt:**
 
-```text
+```
 15 saniyelik kesintisiz döngülü yaratıcı metin animasyonu videosu, 4K, 30 fps. Her dil yaklaşık 1,2 saniye sürer ve geçiş, metnin çözülmesi, deformasyonu veya parçacık saçılması yoluyla, sert kesintiler olmadan gerçekleştirilir. Fon müziğinin bariz bir ritmi ve güçlü bir gecikmesi var
 0-1.2s Çin "Yaratılışı"·Op optik illüzyon saf siyah arka plan, siyah ve beyaz eşmerkezli daireler görsel bir tünel oluşturacak şekilde merkezden yayılır. Beyaz üç boyutlu Çince karakter "Yaratılış" yavaşça dairenin merkezinden kameraya doğru çıkıntı yapıyor. Kalın ve sans serif olup kenarlarında ince gölgeler vardır. Eşmerkezli daireler, metin ilerledikçe sudaki dalgalanmalar gibi dalgalanmalar ve çarpıklıklar yaratır. Metin tamamen dışarı çıktıktan sonra durakladı, sonra mavi pastel boya parçacıklarına ayrılarak uçup gitti.
 1.2-2.4s İngilizce "CREATE" · El yapımı pastel boya sıcak sarı kraft kağıt dokusu arka planı, kaba mavi pastel boya darbeleri büyük İngilizce "CREATE" harflerini tek tek yazıyor. Fırça darbelerinde bariz pastel grenler ve üst üste binen işaretler var ve E'nin son yatay çizgisi hafifçe kalkık. Yazdıktan sonra harflerin yüzeyinde hafif mumsu bir parlaklık oluşur ve arka planda hafif kurşun kalem yardımcı çizgileri belirir. Metin daha sonra CRT tarama satırlarına çekilir ve kaybolur.
@@ -112,7 +105,7 @@ Ekran insan gözünün yakın çekiminde kalıyor, ardından gözler kapatılıy
 
 **Prompt:**
 
-```text
+```
 [Genel stil ayarı]
 Güçlü bir sinema hissi ve üst düzey dokuya sahip, 30 saniyelik üst düzey, marka düzeyinde gişe rekorları kıran bir görsel film. Resim rüya gibi ışık noktalarını (Bokeh), ipeksi hareket bulanıklığı geçişlerini (Hareket bulanıklığı), hacimsel aydınlatmayı ve ultra gerçekçi malzeme ayrıntı ifadesini vurguluyor.
 [Öykü açıklaması]
@@ -133,7 +126,7 @@ Kameranın ritmi yavaşlar ve son derece güzel ağır çekime (Ağır çekim) g
 
 **Prompt:**
 
-```text
+```
 Dal mercanları, beyin mercanları, disk mercanları ve yumuşak deniz yelpaze mercanları da dahil olmak üzere, aralarında doğal olarak mekik dokuyan çok sayıda tropik balığın da bulunduğu, sağlıklı ve başarılı, renkli canlı mercanlardan oluşan geniş bir alana sahip, derin deniz mercan resifleri sahnesi, mavinin hakim olduğu tropikal bir su altı dünyası. Yakın görüntü net ve canlıdır, uzaktaki görüntü ise giderek mavileşip grileşir ve kontrast zayıflar. Yukarıdaki doğal ışık, yumuşak, hacimsel bir ışık oluşturmak için deniz suyu tarafından filtrelenir. Deniz suyunda küçük asılı parçacıklar ve hafif bir akış hissi vardır. 8-12 adet çeşitli boyutlarda. Şemsiye şeklindeki gövde yumuşak bir biyolüminesans etkisine sahiptir, dokunaçlar dalgalarla birlikte hafifçe çırpınır ve dokunaçların uçlarında soluk mor ışık noktaları vardır. Denizanasının boyutu mercanlar ve balıklarla orantılıdır ve ışık efekti yumuşaktır ve göz kamaştırmaz, karanlık deniz suyu arka planında rüya gibi ışık noktaları oluşturur. Denizanası sürüsünün yavaş yavaş yükselen bir sarmal şeklinde hareketi doğaldır ve bazı denizanaları merceğin önünden yüzerek hafif bir mercek parlaması etkisi yaratır. Mavi tonlu aydınlatmayı su altında tutan denizanasının ışıltısı, çevredeki mercanların soluk yansımalarıyla uyumlu bir şekilde bir arada var oluyor. Denizanası grubunun yüzmesi sırasında kabarcıklar oluştu ve kabarcıklar denizde "Seedance" kelimesini oluşturacak şekilde yukarı doğru süzüldü.
 ```
 
@@ -147,7 +140,7 @@ Dal mercanları, beyin mercanları, disk mercanları ve yumuşak deniz yelpaze m
 
 **Prompt:**
 
-```text
+```
 Sinematik doku, üst düzey his, sabahları altın rengi çöl, kum tepelerinin üzerinde yüzen minimalist beyaz sanat müzesi binası, ince taş dokular ve bina yüzeyindeki yumuşak yansımalar. Güneş ışığı kum ve tozun içinden geçerek hacimsel ışık oluşturuyor ve uzaktaki kum tepeleri açıkça katmanlı. Kamera ultra geniş açılı bir çöl panoramasından başlıyor, yavaşça ileri doğru hareket ediyor, uçuşan kumların arasından geçiyor ve yüzen binanın iç kısmına giriyor. İç mekanda asılı heykeller, yarı saydam ipek enstalasyonlar ve kumaşın rüzgarda doğal olarak sallandığı beyaz cübbeli bir karakter yer alıyor. Kamera karakterlerin etrafında yumuşak bir şekilde hareket ediyor ve sonunda binanın duvarları yavaşça açılarak uçsuz bucaksız gökyüzü ve çölü ortaya çıkarıyor. Üst düzey sanatsal reklam stili, gerçek aydınlatma, mükemmel malzemeler, film düzeyinde kompozisyon, zarif hareket, gerçeküstü ama özgün.
 ```
 
@@ -161,7 +154,7 @@ Sinematik doku, üst düzey his, sabahları altın rengi çöl, kum tepelerinin 
 
 **Prompt:**
 
-```text
+```
 30 saniyelik, görsel gerilimi yüksek, üst düzey marka konseptli kısa film. Açılış gerçeküstü bir ters bakış açısını benimsiyor. Kamera yerçekimiyle dönüyor ve modelin retro süet çizmeler giyen ayaklarının dalgalı kırmızı kum tepeleri üzerinde hafifçe adım attığını gösteriyor. Makro lens, botların yüzeyindeki buzlu kadife dokusunu ve üzerinde lekelenen kaba kırmızı kum parçacıklarını kapatıyor. Daha sonra ağırlıksızlık ve rüya gibi renklerle dolu bir dizi montaja geçiliyor: Genç erkek ve kadın modeller, hızla esen kehribar rengi rüzgarın, kumun ve soğuk kenar ışığının ortasında hafifçe geriye düşüyor; Kamera hızla yüzün çok keskin bir yakın çekimini yapıyor; rüzgâr ve kum, minik altın kumla lekelenmiş kirpiklerin arasından esiyor ve model, retro metal çerçeveli güneş gözlüğü takıyor; vahşi doğanın kavurucu güneşi ve fırtınası, kavisli merceklere açıkça yansıyor. Daha sonra eski ve kalın gümüş yüzükler takan parmaklar kaba kaya duvarlara ve rüzgarda dans eden sazlıklara hafifçe sürtündü.
 Görüntüler son derece etkileyici mercek dilini kapsamlı bir şekilde kullanıyor: çok düşük açılı bir makro mercek aracılığıyla, bulanık ve net doğal mineral kristalleri aracılığıyla, derin ve uçsuz bucaksız yıldızlı gökyüzü ve ahlaksızca seyahat eden kaşifler yukarıdan yakalanıyor. Büyük sahne, yüksek kaliteli yakın çekimlerle yoğun bir şekilde serpiştirilmiştir: rüzgarda hışırdayan şantuklu keten gömleğin dokusu, modelin gergin ve soğuk çene çizgisi ve arka ışık altında parıldayan boyun derisindeki ter parıltısı. Balık gözü lensleri, hızlı dönen kamera hareketlerini ve ipeksi görsel dislokasyon geçişlerini birleştirerek avangart ve vahşi gerilim dolu gizemli bir dinamik yaratıyor.
 Kısa filmin doruk noktasında, kamera dramatik bir şekilde uzaklaşarak 'dördüncü duvarı' kırıyor ve buranın aslında dev bir LED yıldız yolu dairesel kanopisi ve gerçek kırmızı kum dizisi ile gelişmiş bir sanal stüdyo olduğunu ortaya koyuyor; vahşi doğanın uçsuz bucaksızlığı ve öncü bir endüstriyel stüdyo hissi ile mükemmel bir şekilde çarpışıyor. Sonunda tempo yavaşlıyor ve hassas dokuların yakın çekimine geri dönüyor: darmadağınık saçlı bir kadın, retro bir arazi aracına yaslanıyor. Kamera yavaşça aracın üzerindeki benekli ve soyulmuş ağır metal boyanın üzerinde geziniyor. Kadın avucundaki ince kumun parmaklarının arasından kayıp gitmesine izin veriyor. Serin ve parlak ay ışığı yan ışık, eskitilmiş deri ceketin kaba kumaş gözeneklerini, ağır metal fermuarın yansıttığı soğuk ışığı ve kadının soğuk üç boyutlu yüz hatlarını doğru bir şekilde özetlemektedir. Genel tasarım, ateşli mineral turuncuyla iç içe geçmiş derin gece mavisi ile retro film düzeyinde renk estetiği sunuyor. Resim atmosferik, özgür ve yüksek kaliteli marka gerilimiyle dolu. Son olarak, resmin ortasında "seedance" metni zarif bir şekilde beliriyor.
@@ -177,7 +170,7 @@ Kısa filmin doruk noktasında, kamera dramatik bir şekilde uzaklaşarak 'dörd
 
 **Prompt:**
 
-```text
+```
 Pekin Operası'nın somut olmayan kültürel miras kısa filmi, sinema hissi, oryantal estetik, sıcaklık ve kısıtlama. Geleneksel tiyatro topluluklarının ve el sanatları atölyelerinin sahne arkasında usta zanaatkarlar sessizce Pekin operasının başlıklarını yapıyor, kostümleri düzenliyor ve yüz makyajının ana hatlarını çiziyor. Ellerindeki detaylar narin, ipek iplikler, boncuklar, boyalar, işlemeler çok kaliteli. Genç bir çırak dikkatle izledi, sonra dikkatle aletleri aldı ve ustanın rehberliğinde küçük adımları tamamladı. Yaşlı usta sanki bir zanaatı ve duyguyu nazikçe ellerine veriyormuş gibi başını kaldırdı ve elbiselerini düzeltti. Sonunda genç adam düzgünce giyinmiş ve sahneye çıkmak üzere olduğu sahnenin yanında duruyordu. Loş ışık kostümünü ve profilini aydınlatıyordu ve yaşlı usta sessizce arkasından izliyordu. Genel atmosfer sessiz, sevecen ve birkaç altyazı ve serpiştirilmiş uygun satırlarla bir miras duygusu taşıyor.
 ```
 
@@ -191,7 +184,7 @@ Pekin Operası'nın somut olmayan kültürel miras kısa filmi, sinema hissi, or
 
 **Prompt:**
 
-```text
+```
 "Okyanus Medeniyeti"
 (Epik bilim kurgu / Dune × Yıldızlararası / Gerçek olmayan / Heykel yaşam formu)
 [0–5 saniye | Kozmik açılış·Gezegensel hafıza olarak okyanus]
@@ -247,7 +240,7 @@ Epik bilim kurgu estetiği / Kumul rüzgarı ve kumdan deniz medeniyet yapısı 
 
 **Prompt:**
 
-```text
+```
 Tema "Mekanik Çiçek Açıyor". Resmin, oluşturulan video modelinin ışık ve gölge, sanatsal ayrıntılar, gerçekçilik, kamera hareketi ve karakterin sinematik hissi açısından avantajlarını vurgulaması gerekir. Genel stil, güçlü görsel etkiye sahip, üst düzey teknolojiye sahip bir marka reklamıdır. Videoda, karanlıktaki metal çiçek tomurcuklarından başlayarak yavaş yavaş yaprakların içindeki hassas mekanik yapıya giren ve son olarak mekanik çiçeğin tamamen açmasıyla ve ışığın doruk noktası olarak dışarıya doğru yayılmasıyla sona eren tek seferlik bir makro çekim kullanılıyor. Gerçek fiziksel aydınlatma, mükemmel metal ve cam malzemeler, hassas mekanik hareket, sabit kompozisyon, film düzeyinde renk derecelendirme gerektirir ve altyazı gerektirmez
 ```
 
@@ -261,7 +254,7 @@ Tema "Mekanik Çiçek Açıyor". Resmin, oluşturulan video modelinin ışık ve
 
 **Prompt:**
 
-```text
+```
 Genel stil gereksinimleri: kaya rengi düzlem animasyonu, Doğu ve İpek Yolu dekoratif estetiği, mineral pigment dokusu, zinober kırmızısı, koyu sarı, taş yeşili, lacivert, altın süslemeler, kağıt ve duvar dokuları, düzlem katmanlama, gerçek fotoğraf yok, 3D gerçekçilik yok. Resmin ritmi durgunluktan harekete, sonra hareketten dinginliğe dönüşerek yolculuk duygusunu ve "karadan bardağa" zenginliğini vurguluyor. Müzik neşeli ve Batı tarzıdır.
 1. Çekim: Dallar çıkmaya başlıyor ve zenginlik başlıyor (0-4 saniye)
 İpek Yolu tablosunun kağıdı üzerinde aşı boyası ve vermilyon blokları çiçek açıyor ve tablonun sağ tarafından bir nar dalı uzanıyor. Yapraklar kalındır ve belirgin mineral pigment katmanlarına sahiptir. Dalda yavaş yavaş tombul bir nar belirdi. Kabuğu, içinde altın bulunan kırmızıydı ve dış hatları yuvarlak ve sessizdi. Güneş ışığı, altın yuvarlak noktalar ve altın varak noktalarla kabuğun üzerine düşer. Narın yüzeyi zamanla olgunlaşmış bir meyve gibi sıcak bir parlaklığa sahiptir. Açılış mizacı zengin ama ölçülü.
@@ -295,7 +288,7 @@ Arka plandaki antik yol desenleri, zamanın bu bardak meyve suyunda birleşmesi 
 
 **Prompt:**
 
-```text
+```
 Kamera, soldan sağa, siyah ceketli bir adamı (<<<image_1_1>>>'a bakın) farklı renk ve atmosfere sahip altı bağlantılı oda boyunca sürekli olarak takip ediyor. Her odanın yapısı aynıdır: beyaz duvarlar, balıksırtı açık renkli ahşap zeminler, Fransız çift tavandan tabana pencereler ve beyaz tül perdeler,<<<image_2_2>>>'e bakın, ancak pencerenin dışındaki manzara ve iç mekan atmosferi tamamen farklıdır. Kahraman oyun boyunca sabit bir hızla hareket eder ve duvardaki her açık kapıdan geçer.
 0-5 saniye, ilk oda, tema Amerikan çizgi roman dövüşüdür, kahraman odaya girer ve karakterle (<<<image_3_3>>>) savaşır, karakter kaybeder;
 5-10 saniye, ikinci oda, tema sıcak, keçe tarzında, pencerenin dışındaki sahne bir ayçiçeği tarlası (<<<image_4_4>>>), iç mekan ışığı sıcak turuncu ve yumuşak ve bir ressam ayçiçeklerini boyuyor (<<<image_5_5>>>). Kahraman da girdikten sonra keçe stiline dönüşüyor;
@@ -321,7 +314,7 @@ Genel film kalitesi üst düzey moda reklam stilidir. Işık tamamen pencerenin 
 
 **Prompt:**
 
-```text
+```
 Futbolun üç bin yıllık evrimi hakkında 30 saniyelik kısa bir popüler bilim videosu hazırlayın. Filmin tamamı ana görsel çizgiyle aynı topu kullanıyor. Top, farklı medeniyetleri ve çağları birbirine bağlayarak eski zamanlardan beri yuvarlanıyor, seyahat ediyor ve deforme oluyor. Genel ritim kompakt, grafikler üst düzey, tarihi bilim kısa filmi, üç bin yıla yayılan bir top hissini vurgulamak için sanatsal geçişlerle birleştirildi ve sözlü yayın basit ve güçlü.
 Başlangıçta, yüzeyinde zaman dokusu bulunan eski bir top yavaş yavaş siyah arka plandan belirdi ve ardından Çin'deki Savaşan Devletler Dönemi'nden bir Cuju sahnesine doğru yuvarlandı. Resim,<<<image_1_1>>>stiline gönderme yaparak mürekkep stiline dönüştü. Antik kostümler giyen eski insanlar avluda zarif hareketlerle Cuju oynuyordu ve top ayaklarının altından sekiyordu. Sözlü yayın: Cuju ile başlayan futbol hikayesi.
 Daha sonra top ileri doğru yuvarlanmaya devam ediyor ve resim doğal olarak eski bir Yunan top oyunu sahnesine dönüşüyor. Resim klasik yağlıboya tarzındadır ve stil<<<image_2_2>>>'e gönderme yapmaktadır. Meydanın ve taş sütunların arka planı belli oluyor ve antik Yunan kıyafetleri giyen insanlar futbol oynuyor. Resim kalın ve tarihseldir. Kulaktan kulağa: Yunanlılar top oyunlarını da seviyorlar.
@@ -346,7 +339,7 @@ Sonunda top modern bir stadyumun merkezinde bulunuyor ve dünyanın her yerinden
 
 **Prompt:**
 
-```text
+```
 Kapsül kahve makinesinin nasıl kurulacağına ve kullanılacağına dair 30 saniyelik eğitim videosu.
 0-2 saniye, başlangıçtaki başlık metni şu: sedance kapsül kahve makinesi kurulumu ve kullanımı eğitimi
 2-5 saniye, adım 1: su tankını takın,<<<image_1_1>>>'a bakın
@@ -383,7 +376,7 @@ Anlatıcı: "Son adım, ilk kez durulamadır. Kapsülü yerleştirmenize gerek y
 
 **Prompt:**
 
-```text
+```
 Temel talimatlar:<<<video_1_1>>>'a göre istikrarlı izleme ve iç içe geçme özelliğine ve<<<video_2_2>>>'e göre yumuşak surround hareket özelliğine sahip 26 saniyelik tek çekimlik anlatı kısa filmi. Pürüzsüz seyahat hissi. Gece-gündüz değişimi ve dört mevsimin akışı mercekte gerçekleşiyor. Kahramanımız, havai fişeklerle dolu bir insan denizinin içine yerleştirilmiş, nihai yalnızlık duygusunu ve sinematografinin kalitesini vurgulayan Avrupalı ​​bir kadın<<<image_1_3>>>'dir.
 Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 0-3 saniye (düz arkası):<<<image_2_4>>>eski ahşap kapısı gıcırdayarak açılıyor ve kamera,<<<image_3_5>>>giyen Avrupalı bir kadının dışarı çıkmasını izliyor. Eşikte biraz durakladı. İlerideki sokaklar ışık ve gölgelerle beneklenmişti, şahinlerin ve kalabalığın sesleri yaklaşıyordu. Uzak görünüyordu ve yavaşça sokağa doğru yürüdü.
@@ -412,7 +405,7 @@ Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 
 **Prompt:**
 
-```text
+```
 Temel talimatlar:<<<video_1_1>>>'a göre istikrarlı izleme ve iç içe geçme özelliğine ve<<<video_2_2>>>'e göre yumuşak surround hareket özelliğine sahip 26 saniyelik tek çekimlik anlatı kısa filmi. Pürüzsüz seyahat hissi. Gece-gündüz değişimi ve dört mevsimin akışı mercekte gerçekleşiyor. Kahramanımız, havai fişeklerle dolu bir insan denizinin içine yerleştirilmiş, nihai yalnızlık duygusunu ve sinematografinin kalitesini vurgulayan Avrupalı ​​bir kadın<<<image_1_3>>>'dir.
 Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 0-3 saniye (düz arkası):<<<image_2_4>>>eski ahşap kapısı gıcırdayarak açılıyor ve kamera,<<<image_3_5>>>giyen Avrupalı bir kadının dışarı çıkmasını izliyor. Eşikte biraz durakladı. İlerideki sokaklar ışık ve gölgelerle beneklenmişti, şahinlerin ve kalabalığın sesleri yaklaşıyordu. Uzak görünüyordu ve yavaşça sokağa doğru yürüdü.
@@ -441,7 +434,7 @@ Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 
 **Prompt:**
 
-```text
+```
 Temel talimatlar:<<<video_1_1>>>'a göre istikrarlı izleme ve iç içe geçme özelliğine ve<<<video_2_2>>>'e göre yumuşak surround hareket özelliğine sahip 26 saniyelik tek çekimlik anlatı kısa filmi. Pürüzsüz seyahat hissi. Gece-gündüz değişimi ve dört mevsimin akışı mercekte gerçekleşiyor. Kahramanımız, havai fişeklerle dolu bir insan denizinin içine yerleştirilmiş, nihai yalnızlık duygusunu ve sinematografinin kalitesini vurgulayan Avrupalı ​​bir kadın<<<image_1_3>>>'dir.
 Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 0-3 saniye (düz arkası):<<<image_2_4>>>eski ahşap kapısı gıcırdayarak açılıyor ve kamera,<<<image_3_5>>>giyen Avrupalı bir kadının dışarı çıkmasını izliyor. Eşikte biraz durakladı. İlerideki sokaklar ışık ve gölgelerle beneklenmişti, şahinlerin ve kalabalığın sesleri yaklaşıyordu. Uzak görünüyordu ve yavaşça sokağa doğru yürüdü.
@@ -470,7 +463,7 @@ Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 
 **Prompt:**
 
-```text
+```
 Temel talimatlar:<<<video_1_1>>>'a göre istikrarlı izleme ve iç içe geçme özelliğine ve<<<video_2_2>>>'e göre yumuşak surround hareket özelliğine sahip 26 saniyelik tek çekimlik anlatı kısa filmi. Pürüzsüz seyahat hissi. Gece-gündüz değişimi ve dört mevsimin akışı mercekte gerçekleşiyor. Kahramanımız, havai fişeklerle dolu bir insan denizinin içine yerleştirilmiş, nihai yalnızlık duygusunu ve sinematografinin kalitesini vurgulayan Avrupalı ​​bir kadın<<<image_1_3>>>'dir.
 Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 0-3 saniye (düz arkası):<<<image_2_4>>>eski ahşap kapısı gıcırdayarak açılıyor ve kamera,<<<image_3_5>>>giyen Avrupalı bir kadının dışarı çıkmasını izliyor. Eşikte biraz durakladı. İlerideki sokaklar ışık ve gölgelerle beneklenmişti, şahinlerin ve kalabalığın sesleri yaklaşıyordu. Uzak görünüyordu ve yavaşça sokağa doğru yürüdü.
@@ -499,7 +492,7 @@ Bölümlere ayrılmış kamera hareketi ve sahne açıklaması:
 
 **Prompt:**
 
-```text
+```
 Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve bunlar arasında dört çeşit tat bulunur: çilek, elma, üzüm ve portakal. Çilek aroması<<<image_1_1>>>'ı ifade eder. Bisküviler ve karşılık gelen meyveler, güçlü bir düzen duygusuyla geometrik bir dizide düzenlenmiştir. Genel resim temiz, gelişmiş ve ritmiktir. Açılış meyvesi,<<<video_1_2>>>'in kompozisyonuna gönderme yaparak görsel odağı hızla oluşturuyor ve müzik yeniden çalınıyor. Daha sonra farklı tatlara sahip bisküviler,<<<video_2_3>>>'nin dinamiklerine ve kamera hareketlerine atıfta bulunarak düzgün bir şekilde düzenlenir ve yakın çekimler halinde kesilir. Zirve sırasında bir bisküvi kırılır ve anında yavaş çekime girer. Meyveli sandviç patlıyor, kırıntılar uçuşuyor ve meyve suyu ile parçacıkların etkisi büyütülüp sergileniyor.<<<video_3_4>>>'ün etkisine bakın. Yatay dizi,<<<video_4_5>>>'ün hareketine atıfta bulunarak, düzenin güzelliğini ve ürün zenginliğini vurgulayan ritmik bir parabol oluşturur. Daha sonra hızlı bir şekilde hızlı düzenlemeye geri dönün. Bitiş İngilizce metni Bir ısırık canlılık, keyif dolu bir kalp, güçlü ritim metin hareketi ve ürün dondurulan çerçeveyle birleşerek hızla resme dönüştürülür,<<<video_5_6>>>'e bakın ve son olarak marka duygusu sarılır ve bisküviler ve meyveler her yöne yayılır,<<<video_6_7>>>'ya bakın. Resim genç, enerjik, lezzetli ve reklam atmosferini paylaşmak isteyenlerle dolu.
 ```
 
@@ -518,7 +511,7 @@ Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve
 
 **Prompt:**
 
-```text
+```
 Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve bunlar arasında dört çeşit tat bulunur: çilek, elma, üzüm ve portakal. Çilek aroması<<<image_1_1>>>'ı ifade eder. Bisküviler ve karşılık gelen meyveler, güçlü bir düzen duygusuyla geometrik bir dizide düzenlenmiştir. Genel resim temiz, gelişmiş ve ritmiktir. Açılış meyvesi,<<<video_1_2>>>'in kompozisyonuna gönderme yaparak görsel odağı hızla oluşturuyor ve müzik yeniden çalınıyor. Daha sonra farklı tatlara sahip bisküviler,<<<video_2_3>>>'nin dinamiklerine ve kamera hareketlerine atıfta bulunarak düzgün bir şekilde düzenlenir ve yakın çekimler halinde kesilir. Zirve sırasında bir bisküvi kırılır ve anında yavaş çekime girer. Meyveli sandviç patlıyor, kırıntılar uçuşuyor ve meyve suyu ile parçacıkların etkisi büyütülüp sergileniyor.<<<video_3_4>>>'ün etkisine bakın. Yatay dizi,<<<video_4_5>>>'ün hareketine atıfta bulunarak, düzenin güzelliğini ve ürün zenginliğini vurgulayan ritmik bir parabol oluşturur. Daha sonra hızlı bir şekilde hızlı düzenlemeye geri dönün. Bitiş İngilizce metni Bir ısırık canlılık, keyif dolu bir kalp, güçlü ritim metin hareketi ve ürün dondurulan çerçeveyle birleşerek hızla resme dönüştürülür,<<<video_5_6>>>'e bakın ve son olarak marka duygusu sarılır ve bisküviler ve meyveler her yöne yayılır,<<<video_6_7>>>'ya bakın. Resim genç, enerjik, lezzetli ve reklam atmosferini paylaşmak isteyenlerle dolu.
 ```
 
@@ -537,7 +530,7 @@ Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve
 
 **Prompt:**
 
-```text
+```
 Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve bunlar arasında dört çeşit tat bulunur: çilek, elma, üzüm ve portakal. Çilek aroması<<<image_1_1>>>'ı ifade eder. Bisküviler ve karşılık gelen meyveler, güçlü bir düzen duygusuyla geometrik bir dizide düzenlenmiştir. Genel resim temiz, gelişmiş ve ritmiktir. Açılış meyvesi,<<<video_1_2>>>'in kompozisyonuna gönderme yaparak görsel odağı hızla oluşturuyor ve müzik yeniden çalınıyor. Daha sonra farklı tatlara sahip bisküviler,<<<video_2_3>>>'nin dinamiklerine ve kamera hareketlerine atıfta bulunarak düzgün bir şekilde düzenlenir ve yakın çekimler halinde kesilir. Zirve sırasında bir bisküvi kırılır ve anında yavaş çekime girer. Meyveli sandviç patlıyor, kırıntılar uçuşuyor ve meyve suyu ile parçacıkların etkisi büyütülüp sergileniyor.<<<video_3_4>>>'ün etkisine bakın. Yatay dizi,<<<video_4_5>>>'ün hareketine atıfta bulunarak, düzenin güzelliğini ve ürün zenginliğini vurgulayan ritmik bir parabol oluşturur. Daha sonra hızlı bir şekilde hızlı düzenlemeye geri dönün. Bitiş İngilizce metni Bir ısırık canlılık, keyif dolu bir kalp, güçlü ritim metin hareketi ve ürün dondurulan çerçeveyle birleşerek hızla resme dönüştürülür,<<<video_5_6>>>'e bakın ve son olarak marka duygusu sarılır ve bisküviler ve meyveler her yöne yayılır,<<<video_6_7>>>'ya bakın. Resim genç, enerjik, lezzetli ve reklam atmosferini paylaşmak isteyenlerle dolu.
 ```
 
@@ -556,7 +549,7 @@ Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve
 
 **Prompt:**
 
-```text
+```
 Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve bunlar arasında dört çeşit tat bulunur: çilek, elma, üzüm ve portakal. Çilek aroması<<<image_1_1>>>'ı ifade eder. Bisküviler ve karşılık gelen meyveler, güçlü bir düzen duygusuyla geometrik bir dizide düzenlenmiştir. Genel resim temiz, gelişmiş ve ritmiktir. Açılış meyvesi,<<<video_1_2>>>'in kompozisyonuna gönderme yaparak görsel odağı hızla oluşturuyor ve müzik yeniden çalınıyor. Daha sonra farklı tatlara sahip bisküviler,<<<video_2_3>>>'nin dinamiklerine ve kamera hareketlerine atıfta bulunarak düzgün bir şekilde düzenlenir ve yakın çekimler halinde kesilir. Zirve sırasında bir bisküvi kırılır ve anında yavaş çekime girer. Meyveli sandviç patlıyor, kırıntılar uçuşuyor ve meyve suyu ile parçacıkların etkisi büyütülüp sergileniyor.<<<video_3_4>>>'ün etkisine bakın. Yatay dizi,<<<video_4_5>>>'ün hareketine atıfta bulunarak, düzenin güzelliğini ve ürün zenginliğini vurgulayan ritmik bir parabol oluşturur. Daha sonra hızlı bir şekilde hızlı düzenlemeye geri dönün. Bitiş İngilizce metni Bir ısırık canlılık, keyif dolu bir kalp, güçlü ritim metin hareketi ve ürün dondurulan çerçeveyle birleşerek hızla resme dönüştürülür,<<<video_5_6>>>'e bakın ve son olarak marka duygusu sarılır ve bisküviler ve meyveler her yöne yayılır,<<<video_6_7>>>'ya bakın. Resim genç, enerjik, lezzetli ve reklam atmosferini paylaşmak isteyenlerle dolu.
 ```
 
@@ -575,7 +568,7 @@ Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve
 
 **Prompt:**
 
-```text
+```
 Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve bunlar arasında dört çeşit tat bulunur: çilek, elma, üzüm ve portakal. Çilek aroması<<<image_1_1>>>'ı ifade eder. Bisküviler ve karşılık gelen meyveler, güçlü bir düzen duygusuyla geometrik bir dizide düzenlenmiştir. Genel resim temiz, gelişmiş ve ritmiktir. Açılış meyvesi,<<<video_1_2>>>'in kompozisyonuna gönderme yaparak görsel odağı hızla oluşturuyor ve müzik yeniden çalınıyor. Daha sonra farklı tatlara sahip bisküviler,<<<video_2_3>>>'nin dinamiklerine ve kamera hareketlerine atıfta bulunarak düzgün bir şekilde düzenlenir ve yakın çekimler halinde kesilir. Zirve sırasında bir bisküvi kırılır ve anında yavaş çekime girer. Meyveli sandviç patlıyor, kırıntılar uçuşuyor ve meyve suyu ile parçacıkların etkisi büyütülüp sergileniyor.<<<video_3_4>>>'ün etkisine bakın. Yatay dizi,<<<video_4_5>>>'ün hareketine atıfta bulunarak, düzenin güzelliğini ve ürün zenginliğini vurgulayan ritmik bir parabol oluşturur. Daha sonra hızlı bir şekilde hızlı düzenlemeye geri dönün. Bitiş İngilizce metni Bir ısırık canlılık, keyif dolu bir kalp, güçlü ritim metin hareketi ve ürün dondurulan çerçeveyle birleşerek hızla resme dönüştürülür,<<<video_5_6>>>'e bakın ve son olarak marka duygusu sarılır ve bisküviler ve meyveler her yöne yayılır,<<<video_6_7>>>'ya bakın. Resim genç, enerjik, lezzetli ve reklam atmosferini paylaşmak isteyenlerle dolu.
 ```
 
@@ -594,7 +587,7 @@ Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve
 
 **Prompt:**
 
-```text
+```
 Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve bunlar arasında dört çeşit tat bulunur: çilek, elma, üzüm ve portakal. Çilek aroması<<<image_1_1>>>'ı ifade eder. Bisküviler ve karşılık gelen meyveler, güçlü bir düzen duygusuyla geometrik bir dizide düzenlenmiştir. Genel resim temiz, gelişmiş ve ritmiktir. Açılış meyvesi,<<<video_1_2>>>'in kompozisyonuna gönderme yaparak görsel odağı hızla oluşturuyor ve müzik yeniden çalınıyor. Daha sonra farklı tatlara sahip bisküviler,<<<video_2_3>>>'nin dinamiklerine ve kamera hareketlerine atıfta bulunarak düzgün bir şekilde düzenlenir ve yakın çekimler halinde kesilir. Zirve sırasında bir bisküvi kırılır ve anında yavaş çekime girer. Meyveli sandviç patlıyor, kırıntılar uçuşuyor ve meyve suyu ile parçacıkların etkisi büyütülüp sergileniyor.<<<video_3_4>>>'ün etkisine bakın. Yatay dizi,<<<video_4_5>>>'ün hareketine atıfta bulunarak, düzenin güzelliğini ve ürün zenginliğini vurgulayan ritmik bir parabol oluşturur. Daha sonra hızlı bir şekilde hızlı düzenlemeye geri dönün. Bitiş İngilizce metni Bir ısırık canlılık, keyif dolu bir kalp, güçlü ritim metin hareketi ve ürün dondurulan çerçeveyle birleşerek hızla resme dönüştürülür,<<<video_5_6>>>'e bakın ve son olarak marka duygusu sarılır ve bisküviler ve meyveler her yöne yayılır,<<<video_6_7>>>'ya bakın. Resim genç, enerjik, lezzetli ve reklam atmosferini paylaşmak isteyenlerle dolu.
 ```
 
@@ -613,7 +606,7 @@ Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve
 
 **Prompt:**
 
-```text
+```
 Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve bunlar arasında dört çeşit tat bulunur: çilek, elma, üzüm ve portakal. Çilek aroması<<<image_1_1>>>'ı ifade eder. Bisküviler ve karşılık gelen meyveler, güçlü bir düzen duygusuyla geometrik bir dizide düzenlenmiştir. Genel resim temiz, gelişmiş ve ritmiktir. Açılış meyvesi,<<<video_1_2>>>'in kompozisyonuna gönderme yaparak görsel odağı hızla oluşturuyor ve müzik yeniden çalınıyor. Daha sonra farklı tatlara sahip bisküviler,<<<video_2_3>>>'nin dinamiklerine ve kamera hareketlerine atıfta bulunarak düzgün bir şekilde düzenlenir ve yakın çekimler halinde kesilir. Zirve sırasında bir bisküvi kırılır ve anında yavaş çekime girer. Meyveli sandviç patlıyor, kırıntılar uçuşuyor ve meyve suyu ile parçacıkların etkisi büyütülüp sergileniyor.<<<video_3_4>>>'ün etkisine bakın. Yatay dizi,<<<video_4_5>>>'ün hareketine atıfta bulunarak, düzenin güzelliğini ve ürün zenginliğini vurgulayan ritmik bir parabol oluşturur. Daha sonra hızlı bir şekilde hızlı düzenlemeye geri dönün. Bitiş İngilizce metni Bir ısırık canlılık, keyif dolu bir kalp, güçlü ritim metin hareketi ve ürün dondurulan çerçeveyle birleşerek hızla resme dönüştürülür,<<<video_5_6>>>'e bakın ve son olarak marka duygusu sarılır ve bisküviler ve meyveler her yöne yayılır,<<<video_6_7>>>'ya bakın. Resim genç, enerjik, lezzetli ve reklam atmosferini paylaşmak isteyenlerle dolu.
 ```
 
@@ -632,7 +625,7 @@ Reklamın tarzı parlak ve renklidir; başrolde meyveli bisküviler yer alır ve
 
 **Prompt:**
 
-```text
+```
 3D animasyon reklam stili, parlak ve şeffaf renkler ile posa ve meyve suyu güçlü bir ferahlık ve etki duygusuna sahip olmalıdır. Genel mizaç, biraz abartılı mizah içeren, yüksek kaliteli bir ticari animasyon kısa filmi gibidir. Çöl boynuzlu kertenkele karakteri sevimli, akıllı ve etkileyicidir. Lütfen<<<image_1_1>>>'a bakın. Resmin dokusu, yumuşak doğal ışığa, ince tüy/ten dokusuna, rüya gibi makro alan derinliğine ve resimdeki gerçek çocuksu duyguya gönderme yapar.
 0-3 saniye: Resimde kavurucu güneşe maruz kalan bir çöl gösterilmektedir. Hava sıcaktan bozuluyordu, kum sıcaktı ve uzaklardan duman yükseliyor gibiydi. Boynuzlu bir çöl kertenkelesi sıcak kumun üzerinde yatıyordu, dili hafifçe dışarı çıkmıştı, gözleri odaklanmamıştı, neredeyse güneşte kuruyordu. İki adım attı ve sallandı ve boynuzlu çöl kertenkelesinin tamamı "buharlaşmak" üzereydi.
 Ses efektleri, ısı dalgalarının vızıldayan sesini ve biraz abartılı kuru çatırtı sesini içerir.
@@ -670,7 +663,7 @@ Altyazılar çok fazla kelime eklemeden yalnızca marka adını koruyabilir.
 
 **Prompt:**
 
-```text
+```
 30 saniyelik sinematik gençlik yarışı kısa filmi, 2d animasyon stili. Kahramanımız, yüksek profilli yarışmalara katılmak için motosiklet kullanan genç bir sürücüdür. Genel stil tutkulu, genç, duygusal açıdan yoğun ve sinematiktir; tam bir başlangıç, geçiş ve net bir duygusal eğime sahiptir. Filmin tamamında yalnızca iki tür kamera hareketi kullanılıyor: yüksek hızlı izleme ve ağır çekim surround. Çok az sayıda satır var ve doğal olarak hafıza parçaları gibi görünüyorlar. Slogan atmadan veya aşırı sansasyon yaratmadan, ses tonu samimi, nazik ve ölçülüdür. Felaket hissetmeyin, olumsuz ifadelerde bulunmayın ve bilim kurguyu abartmayın. Gençlik yarışında sevgiye, desteğe, karşı saldırıya ve büyümeye odaklanır.
 0 saniye ila 5 saniye
 Pist akşam karanlığında yüksek hızlı ve yoğun yarışlarla başlıyor. Kamera genç adamın motosikletini yüksek hızla yere yakın bir şekilde takip ediyor. Lastikler pistin kenarından kayıyor. Motosiklet kükrüyor, rüzgar şiddetli esiyor ve atmosfer gergin ve ateşli. Genç adam konsantre olmuştu ve batan güneş, arabanın metal kaplamasını keskin bir şekilde aydınlatıyordu.
@@ -705,7 +698,7 @@ Kamera, ağır çekimde panoramik yakın çekim için havada lokomotifin etrafı
 
 **Prompt:**
 
-```text
+```
 Tek seferlik FPV drone birinci şahıs videosu, 33 saniyelik sürekli uzun çekim, düzenleme yok, atlama yok, geçiş yok. Kamera yüksek irtifadaki bulutların içinden başlar ve bulutlar, sis, ışık ve gölge, vadiler, şelaleler, göller, çiçek tarlaları, kentsel binalar ve yere yakın meydanlar boyunca sürekli alçalan bir uçuş hattı oluşturur. Süreç boyunca 11 anlaşılır ve bağımsız dil görüntüleme bloğu sırayla görünür. Her blok yalnızca tek bir dile karşılık gelen metni görüntüler. Başka dillerin karıştırılması, örtüşmesi veya eklenmesi söz konusu değildir.
 0–3 saniye sonra,<<<image_1_1>>>bulutları doğal olarak Çince'de “Merhaba” kelimesini oluşturur;
 3–6 saniye,<<<image_2_2>>>Sis ve hacimsel ışık İngilizce “Merhaba”yı oluşturur;
@@ -736,7 +729,7 @@ Genel atmosfer, altın renkli arka ışık, yumuşak hacimsel ışık, gerçek b
 
 **Prompt:**
 
-```text
+```
 Canlı aksiyon tarzı, hızlı düzenleme, sinema hissi, 4K, 24 fps, sıcak doğal ışık, gerçek karakter performansları, doğal dudak senkronizasyonu, altyazı yok. Bir çiçeğin teslimatını videonun tamamının temel görsel ipucu olarak ele alan çiçek, bir ülkeden diğerine hızla yayılarak dünyanın her yerindeki farklı bölgeleri ve insanları birbirine bağlıyor. Her sahnede bir karakter çiçekleri alıyor, içtenlikle gülümsüyor ve yerel dilde "teşekkür ederim" diyor. Genel ritim canlı ve akıcıdır ve çekimler dinamiktir; gerçek sokak/yaşam atmosferini, kültürler arası sıcak bağlantıları ve insanlar arasındaki iyi niyetin aktarımını vurgular.
 Geçiş yöntemi: Bir önceki çekimde bir karakter ekranın dışına çiçeği uzatırken, bir sonraki çekimde yeni sahnede başka bir karakter çiçeği yakaladı.
 Veya kesintisiz geçişleri tamamlamak için hızlı kaydırma, hareket bulanıklaştırma veya ön plan kapatmayı kullanın
@@ -770,7 +763,7 @@ Sahne 9<<<image_9_9>>>Kore sokakları, modern kent hissi. Genç kadın bir açel
 
 **Prompt:**
 
-```text
+```
 <<<video_1_1>>>'ın karakterlerini, orman ortamını, kamera hareketini, kompozisyonunu, aksiyon temposunu ve süresini değiştirmeden tutun.
 Karakterin elinde yavaşça mavi-beyaz bir enerji yayı ve parlak bir ok<<<image_1_2>>>belirir. Yay gövdesi, zayıf yayların ve parçacıkların polimerizasyonuyla, hassas, akıcı bir akım dokusu, hafif hacimsel ışık ve sabit enerji taslağıyla yavaş yavaş oluşturulur. Yayı çekme işlemi sırasında ok, yayın telinin ortasında yoğunlaşarak yüksek parlaklıkta enerjiye sahip bir ok haline gelir. Karakter kendini bıraktığı anda ok yüksek hızda fırlayarak parlak, ince, sürekli ve keskin bir enerji yörüngesi bırakır.
 ```
@@ -790,7 +783,7 @@ Karakterin elinde yavaşça mavi-beyaz bir enerji yayı ve parlak bir ok<<<image
 
 **Prompt:**
 
-```text
+```
 <<<video_1_1>>>'ın karakterlerini, orman ortamını, kamera hareketini, kompozisyonunu, aksiyon temposunu ve süresini değiştirmeden tutun.
 Karakterin elinde yavaşça mavi-beyaz bir enerji yayı ve parlak bir ok<<<image_1_2>>>belirir. Yay gövdesi, zayıf yayların ve parçacıkların polimerizasyonuyla, hassas, akıcı bir akım dokusu, hafif hacimsel ışık ve sabit enerji taslağıyla yavaş yavaş oluşturulur. Yayı çekme işlemi sırasında ok, yayın telinin ortasında yoğunlaşarak yüksek parlaklıkta enerjiye sahip bir ok haline gelir. Karakter kendini bıraktığı anda ok yüksek hızda fırlayarak parlak, ince, sürekli ve keskin bir enerji yörüngesi bırakır.
 ```
@@ -810,7 +803,7 @@ Karakterin elinde yavaşça mavi-beyaz bir enerji yayı ve parlak bir ok<<<image
 
 **Prompt:**
 
-```text
+```
 <<<video_1_1>>>ekranındaki drone'u ve sol alt köşedeki ön plandaki ray/araba gövdesi kenarını silin ve silinen alanı doğal olarak tamamlayın.
 Zürafa grubunu, ağaç dallarını, uzaktaki otlakları, altın rengi gün batımı arka ışığını, havadan perspektifi ve çekim kompozisyonunu tamamen değiştirmeden tutun. Tamamlanan arka plan çevredeki ortamla tutarlı olmalı, lekelenme, titreme, deformasyon, gölgelenme veya darbe olmadan doğal gökyüzü, ağaç dalı boşlukları ve çim ayrıntıları oluşturmalıdır. Videonun ön ve arka karelerinin zamanlamasının tutarlı olduğundan, hareketin sürekli olduğundan, kenar geçişlerinin doğal olduğundan ve genel görüntünün orijinal gerçek çekim resim gibi olduğundan emin olun.
 ```
@@ -830,7 +823,7 @@ Zürafa grubunu, ağaç dallarını, uzaktaki otlakları, altın rengi gün bat�
 
 **Prompt:**
 
-```text
+```
 <<<video_1_1>>>ekranındaki drone'u ve sol alt köşedeki ön plandaki ray/araba gövdesi kenarını silin ve silinen alanı doğal olarak tamamlayın.
 Zürafa grubunu, ağaç dallarını, uzaktaki otlakları, altın rengi gün batımı arka ışığını, havadan perspektifi ve çekim kompozisyonunu tamamen değiştirmeden tutun. Tamamlanan arka plan çevredeki ortamla tutarlı olmalı, lekelenme, titreme, deformasyon, gölgelenme veya darbe olmadan doğal gökyüzü, ağaç dalı boşlukları ve çim ayrıntıları oluşturmalıdır. Videonun ön ve arka karelerinin zamanlamasının tutarlı olduğundan, hareketin sürekli olduğundan, kenar geçişlerinin doğal olduğundan ve genel görüntünün orijinal gerçek çekim resim gibi olduğundan emin olun.
 ```
@@ -850,7 +843,7 @@ Zürafa grubunu, ağaç dallarını, uzaktaki otlakları, altın rengi gün bat�
 
 **Prompt:**
 
-```text
+```
 İki kişilik dövüş sanatları videosu<<<video_1_1>>>'ın orijinal versiyonu, soğuk bir silah düellosu öncesinde boş elle yapılan rüzgar testiyle değiştirildi.
 Sahnenin yerini bir ortaçağ taş kale platformu, eski bir avlu dairesi, bir dağ kalesi dış platformu veya basit bir taş tuğla düello alanı alır. Arka planda antik kale duvarı, rüzgar, sis, uzaktaki dağ çizgisi yer alıyor ve zemin düz ve taştan oluşuyor<<<image_1_2>>>.
 Videodaki koyu renk giysili adamın kıyafetleri<<<image_2_3>>>, videodaki açık renk giysili adamın kıyafetleri ise<<<image_3_4>>>ile değiştirildi. Aksiyon, orijinal ritmi değiştirmeden aynı kalır.
@@ -872,7 +865,7 @@ Yapay zeka özel efektleri yalnızca çevreyi ve dokuyu iyileştirir: rüzgarla 
 
 **Prompt:**
 
-```text
+```
 İki kişilik dövüş sanatları videosu<<<video_1_1>>>'ın orijinal versiyonu, soğuk bir silah düellosu öncesinde boş elle yapılan rüzgar testiyle değiştirildi.
 Sahnenin yerini bir ortaçağ taş kale platformu, eski bir avlu dairesi, bir dağ kalesi dış platformu veya basit bir taş tuğla düello alanı alır. Arka planda antik kale duvarı, rüzgar, sis, uzaktaki dağ çizgisi yer alıyor ve zemin düz ve taştan oluşuyor<<<image_1_2>>>.
 Videodaki koyu renk giysili adamın kıyafetleri<<<image_2_3>>>, videodaki açık renk giysili adamın kıyafetleri ise<<<image_3_4>>>ile değiştirildi. Aksiyon, orijinal ritmi değiştirmeden aynı kalır.
