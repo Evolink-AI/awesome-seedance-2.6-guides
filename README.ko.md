@@ -24,6 +24,101 @@
 
 ▶ [웨이보에서 보기 · 03:17](https://weibo.com/2/detail/5376731441792844)
 
+<a id="seedance-gallery"></a>
+
+## 🎞️ Seedance 활용 사례
+
+<a id="gallery-games"></a>
+
+### 게임
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/bu-wen-fan-chen.mp4"><img src="assets/seedance-2-6/bu-wen-fan-chen.gif" alt="Bu Wen Fan Chen" width="440"><br>▶ <strong>Bu Wen Fan Chen</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/tianxia.mp4"><img src="assets/seedance-2-6/tianxia.gif" alt="NetEase · Tianxia" width="440"><br>▶ <strong>NetEase · Tianxia</strong></a>
+    </td>
+  </tr>
+</table>
+
+<a id="gallery-advertising"></a>
+
+### 광고
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/cadillac.mp4"><img src="assets/seedance-2-6/cadillac.gif" alt="Cadillac" width="440"><br>▶ <strong>Cadillac</strong></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/haier.mp4"><img src="assets/seedance-2-6/haier.gif" alt="Haier" width="440"><br>▶ <strong>Haier</strong></a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/great-wall-motor.mp4"><img src="assets/seedance-2-6/great-wall-motor.gif" alt="Great Wall Motor" width="440"><br>▶ <strong>Great Wall Motor</strong></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/snuggle-bear.mp4"><img src="assets/seedance-2-6/snuggle-bear.gif" alt="Unilever · Snuggle Bear" width="440"><br>▶ <strong>Unilever · Snuggle Bear</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/pairdeer.mp4"><img src="assets/seedance-2-6/pairdeer.gif" alt="Pairdeer" width="440"><br>▶ <strong>Pairdeer</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/midea.mp4"><img src="assets/seedance-2-6/midea.gif" alt="Midea" width="440"><br>▶ <strong>Midea</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/gac-trumpchi.mp4"><img src="assets/seedance-2-6/gac-trumpchi.gif" alt="GAC Trumpchi" width="440"><br>▶ <strong>GAC Trumpchi</strong></a>
+    </td>
+  </tr>
+</table>
+
+<a id="gallery-film-tv"></a>
+
+### 영화·방송
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/zao-chun-qing-lang.mp4"><img src="assets/seedance-2-6/zao-chun-qing-lang.gif" alt="Zao Chun Qing Lang" width="440"><br>▶ <strong>Zao Chun Qing Lang</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/xiao-cheng-liang-fang.mp4"><img src="assets/seedance-2-6/xiao-cheng-liang-fang.gif" alt="Xiao Cheng Liang Fang" width="440"><br>▶ <strong>Xiao Cheng Liang Fang</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/young-washington.mp4"><img src="assets/seedance-2-6/young-washington.gif" alt="Jon Erwin · Young Washington" width="440"><br>▶ <strong>Jon Erwin · Young Washington</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/volcano-high.mp4"><img src="assets/seedance-2-6/volcano-high.gif" alt="Bon Park · Volcano High" width="440"><br>▶ <strong>Bon Park · Volcano High</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hou-xi-you-ji.mp4"><img src="assets/seedance-2-6/hou-xi-you-ji.gif" alt="Hou Xi You Ji" width="440"><br>▶ <strong>Hou Xi You Ji</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/neill-blomkamp.mp4"><img src="assets/seedance-2-6/neill-blomkamp.gif" alt="Neill Blomkamp" width="440"><br>▶ <strong>Neill Blomkamp</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hua-long-ji.mp4"><img src="assets/seedance-2-6/hua-long-ji.gif" alt="Hua Long Ji" width="440"><br>▶ <strong>Hua Long Ji</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/yang-jian.mp4"><img src="assets/seedance-2-6/yang-jian.gif" alt="Yang Jian" width="440"><br>▶ <strong>Yang Jian</strong></a>
+    </td>
+  </tr>
+</table>
+
 ## 📚 이전 가이드
 
 [Seedance 2.5](use-cases/ko/official-seedance-2-5-guide.md) · [Seedance 2.0](seedance-2-guide/README.ko.md)

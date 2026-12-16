@@ -1,5 +1,5 @@
 {
-  "count": 2,
+  "count": 19,
   "items": [
     {
       "index": 1,
@@ -18,6 +18,142 @@
       "model": "Seedance 2.6",
       "source": "https://weibo.com/2/detail/5376731441792844",
       "postDuration": "03:17"
+    },
+    {
+      "index": 3,
+      "id": "bu-wen-fan-chen",
+      "category": "games",
+      "title": "不问凡尘",
+      "thumbnailPath": "assets/seedance-2-6/bu-wen-fan-chen.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/bu-wen-fan-chen.mp4"
+    },
+    {
+      "index": 4,
+      "id": "tianxia",
+      "category": "games",
+      "title": "网易《天下》",
+      "thumbnailPath": "assets/seedance-2-6/tianxia.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/tianxia.mp4"
+    },
+    {
+      "index": 5,
+      "id": "cadillac",
+      "category": "advertising",
+      "title": "凯迪拉克",
+      "thumbnailPath": "assets/seedance-2-6/cadillac.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/cadillac.mp4"
+    },
+    {
+      "index": 6,
+      "id": "haier",
+      "category": "advertising",
+      "title": "海尔家电",
+      "thumbnailPath": "assets/seedance-2-6/haier.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/haier.mp4"
+    },
+    {
+      "index": 7,
+      "id": "great-wall-motor",
+      "category": "advertising",
+      "title": "长城汽车",
+      "thumbnailPath": "assets/seedance-2-6/great-wall-motor.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/great-wall-motor.mp4"
+    },
+    {
+      "index": 8,
+      "id": "snuggle-bear",
+      "category": "advertising",
+      "title": "联合利华 · Snuggle Bear",
+      "thumbnailPath": "assets/seedance-2-6/snuggle-bear.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/snuggle-bear.mp4"
+    },
+    {
+      "index": 9,
+      "id": "pairdeer",
+      "category": "advertising",
+      "title": "双鹿电池",
+      "thumbnailPath": "assets/seedance-2-6/pairdeer.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/pairdeer.mp4"
+    },
+    {
+      "index": 10,
+      "id": "midea",
+      "category": "advertising",
+      "title": "美的",
+      "thumbnailPath": "assets/seedance-2-6/midea.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/midea.mp4"
+    },
+    {
+      "index": 11,
+      "id": "gac-trumpchi",
+      "category": "advertising",
+      "title": "广汽传祺",
+      "thumbnailPath": "assets/seedance-2-6/gac-trumpchi.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/gac-trumpchi.mp4"
+    },
+    {
+      "index": 12,
+      "id": "zao-chun-qing-lang",
+      "category": "film-tv",
+      "title": "早春晴朗",
+      "thumbnailPath": "assets/seedance-2-6/zao-chun-qing-lang.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/zao-chun-qing-lang.mp4"
+    },
+    {
+      "index": 13,
+      "id": "xiao-cheng-liang-fang",
+      "category": "film-tv",
+      "title": "小城良方",
+      "thumbnailPath": "assets/seedance-2-6/xiao-cheng-liang-fang.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/xiao-cheng-liang-fang.mp4"
+    },
+    {
+      "index": 14,
+      "id": "young-washington",
+      "category": "film-tv",
+      "title": "Jon Erwin《少年华盛顿》",
+      "thumbnailPath": "assets/seedance-2-6/young-washington.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/young-washington.mp4"
+    },
+    {
+      "index": 15,
+      "id": "volcano-high",
+      "category": "film-tv",
+      "title": "Bon Park《Volcano High》",
+      "thumbnailPath": "assets/seedance-2-6/volcano-high.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/volcano-high.mp4"
+    },
+    {
+      "index": 16,
+      "id": "hou-xi-you-ji",
+      "category": "film-tv",
+      "title": "后西游记",
+      "thumbnailPath": "assets/seedance-2-6/hou-xi-you-ji.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hou-xi-you-ji.mp4"
+    },
+    {
+      "index": 17,
+      "id": "neill-blomkamp",
+      "category": "film-tv",
+      "title": "Neill Blomkamp",
+      "thumbnailPath": "assets/seedance-2-6/neill-blomkamp.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/neill-blomkamp.mp4"
+    },
+    {
+      "index": 18,
+      "id": "hua-long-ji",
+      "category": "film-tv",
+      "title": "神力视界《化龙祭》",
+      "thumbnailPath": "assets/seedance-2-6/hua-long-ji.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hua-long-ji.mp4"
+    },
+    {
+      "index": 19,
+      "id": "yang-jian",
+      "category": "film-tv",
+      "title": "四川锦瑞和邦影业《杨戬》PV",
+      "thumbnailPath": "assets/seedance-2-6/yang-jian.gif",
+      "mediaUrl": "https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/yang-jian.mp4"
     }
   ]
 }
