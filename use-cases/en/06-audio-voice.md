@@ -23,7 +23,7 @@ Fixed camera. Central fisheye lens peering down through a circular hole. Referen
 
 | ▶ Fisheye Reference | ▶ Horse Reference | ▶ Generated Result |
 |:---:|:---:|:---:|
-| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f333c741cb6a4f8abee37cecc236eb93~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7ad0c45bc07f49c1bd170dde4d44f7dd~tplv-e844mpvzdi-image.image) | [![▶ ref2](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/cb833823936b4bffaefcee7b2d5a7d41~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2dd68502ec64427283a0582a236e0a80~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/fa3301bdc5e7405d96fd7c80a1ccedf0~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/03b056e6e1434456b30ae1a3c037ddb6~tplv-e844mpvzdi-image.image) |
+| [![▶ ref1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/b249d1ef4ac465433794c047dfacc37b449e0096de9579fad81f7a2307a345d6.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/7ad0c45bc07f49c1bd170dde4d44f7dd~tplv-e844mpvzdi-image.image) | [![▶ ref2](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/5f0eae2fef5ab9ded68230f50f255bda6f08c7dd7777ebdb5b42ad49586964c1.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2dd68502ec64427283a0582a236e0a80~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/f200fb7e17a4359241f50e536e436b3283b37377f3318f4e5d0ba3d085ce883d.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/03b056e6e1434456b30ae1a3c037ddb6~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -41,7 +41,7 @@ Based on the provided office building promotional photos, generate a 15-second c
 
 | ref1 | ref2 | ref3 | ▶ Tone Reference Video | ▶ Generated Result |
 |:---:|:---:|:---:|:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/43b74e32c78541b4b1acfb03d88d3631~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/057d4abb048c49e9b819967e5dbde6e3~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/a4eb00ec93f94d3ebc854e3907389bde~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ec5ad302ebbc48cc936660f1d2db9fd0~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/109529a614b943cb9dab0150809faeaa~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/733925a55a8e4eb18fe720b0ac79c858~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/169d63d8e0374147bcce02cd0eb00e79~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/2290f97e0afcd1f60089889a765031eae8eda5bc7d0dd04a973b2608af176e7b.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/76f675e9ed641bda652f05aa1f5fe4f32afb2898759c434cc74cbb0f48e9f785.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/4cba3f56e1286cd7ce4d6bc78a9d13dce99af1ee1621014041a99038a2fbb772.webp" width="120"> | [![▶ ref1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/e0a9073fbaadeff129e3374ff6cbca70afcd06c24db160b01de94f78a03598bf.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/109529a614b943cb9dab0150809faeaa~tplv-e844mpvzdi-image.image) | [![▶ Click to Play](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/35f46fee67ecd9032e725433a6ccda08e3c268b7511a26e859c772bf342aa00d.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/169d63d8e0374147bcce02cd0eb00e79~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -61,7 +61,7 @@ Wang Zai (dog host, tilting head and wagging tail): "You dare say that about me?
 
 | Reference Image | ▶ Generated Result |
 |:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/121cb0a098714dc3b8a43c3aaaa754ce~tplv-e844mpvzdi-image.image" width="120"> | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/419be95d9b6948fd9fdd46b70307e4ba~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/68994e46d7c64ff0b8a8dec1f88df11d~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/1d9ff0ec68f21654e12dfc1bc3f06e0b108db06a389a6b4d4d9f31e9e2ac8128.webp" width="120"> | [![▶ Click to Play](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/8c705e6d0d3c00c27454517e8a8876f7589b25d845d9a1a60634213e59deff67.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/68994e46d7c64ff0b8a8dec1f88df11d~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -79,7 +79,7 @@ The prelude to the Henan Opera "Zha Mei An" plays. On the left, a black-robed Ba
 
 | Reference Image | ▶ Generated Result |
 |:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/b81c13c55ab344879cac8cb1543db24b~tplv-e844mpvzdi-image.image" width="120"> | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/1de8790d54a249cd80bc1fb3b75ab508~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/17a1e7550f3f46d0866720d3d0e27df0~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/be18ff938976d987ce16b5faf515d11834309cab3a8a04080f79614d6e8395a7.webp" width="120"> | [![▶ Click to Play](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/4767c26998f318ecf63a7373fe79bb5b9ceddf56e31211a42dcc93d00315094d.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/17a1e7550f3f46d0866720d3d0e27df0~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -101,7 +101,7 @@ He scratches his head and mutters: "No problem... wait, I do have a problem! My 
 
 | ref1 (Monkey) | ref2 (Bichon) | ref3 (Milk Tea Shop) | ▶ Generated Result |
 |:---:|:---:|:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2855b447f076415aaf398bca69bc9d32~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2a966985144e4e88a674e8507e5e6a15~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e16b366f4f6f469490e4e6f1e8a69a36~tplv-e844mpvzdi-image.image" width="120"> | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e366ff38612a46589ad48538ba77aa60~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ce67220f4988426bbc5be184eb120367~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/89a638cf1486fc41c682d5245cea14e4a565ec1854599184f9d2a0e6349f1b43.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/48b96ce2796b1d81be263d2cc77b4301ae3fabb527caabab6c89f2551da54392.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/e8e54b3645af74fa24412e798ef9c23d95d5176ef30e8e301183b3a9eb99d156.webp" width="120"> | [![▶ Click to Play](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/c665eacb8c35c57311cc1e50d40bbfb1f4d25fa79f1eb41db0564cead7c8b1d6.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ce67220f4988426bbc5be184eb120367~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -119,7 +119,7 @@ Use popular science style and tone to interpret the content from @image1. The co
 
 | Reference Image | ▶ Generated Result |
 |:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d6b60746b75443fd9c7b2a17781af3e6~tplv-e844mpvzdi-image.image" width="120"> | [![▶ Click to Play](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f5dd683ae988437bbb567aaf9735fe9b~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3459d38631ae4358a00b55fc27964dc9~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/b3eb07c3a9b7e4f3aa3a26fb028ba0312e43c79611b761af128848ac435132e7.webp" width="120"> | [![▶ Click to Play](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/31116586b42624f56df2ae00b13da9c705192f51f6dc07cb1d313889595baf49.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3459d38631ae4358a00b55fc27964dc9~tplv-e844mpvzdi-image.image) |
 
 ---
 

@@ -24,7 +24,7 @@ Kehren Sie die Handlung in @video1 um. Die Augen des Mannes ändern sich sofort 
 
 | ▶ Originalvideo | ▶ Generiertes Ergebnis |
 |:---:|:---:|
-| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/5b443e026db24ed5aecbd1d1aa250f6e~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/9174aeccced04d3188dc17636e354b44~tplv-e844mpvzdi-image.image) | [![▶ Zum Abspielen klicken](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ff83d54fa55946f9a8713bf74b4b637b~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4e11b20589684979bc05c282a56c560e~tplv-e844mpvzdi-image.image) |
+| [![▶ ref1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/58b3c3d415a5a6bcf17ca3b27c3b4bc73ba37e489f230d47a0708c3c17edfa60.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/9174aeccced04d3188dc17636e354b44~tplv-e844mpvzdi-image.image) | [![▶ Zum Abspielen klicken](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/c046255a6710c074ffc6e51eb0ba8c5701966e248473a5f6fd47e78d20e746a0.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4e11b20589684979bc05c282a56c560e~tplv-e844mpvzdi-image.image) |
 
 ---
 

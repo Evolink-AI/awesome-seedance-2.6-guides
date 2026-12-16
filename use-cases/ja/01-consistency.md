@@ -24,7 +24,7 @@
 
 | 参照画像 | ▶ 生成結果 |
 |:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/85e504c1ed7e4224bb659c3a8482ec0f~tplv-e844mpvzdi-image.image" width="120"> | [![▶ クリックして再生](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f926cc76b0264159b68d6ca46618d8f8~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/74afe9b4872c4c85abbcf7a3fc5ab0af~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/0545d638ab87cebfd4ee576f1983318e851cd4f605a938875aed376b4abee13e.webp" width="120"> | [![▶ クリックして再生](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/48017bbefdf77b2a15aa0777802378e4047d754132002bbf8a51b8c8d0a2f00f.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/74afe9b4872c4c85abbcf7a3fc5ab0af~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -60,7 +60,7 @@
 
 | ▶ 参照ビデオ | ▶ 生成結果 |
 |:---:|:---:|
-| [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d51e269aa4314443b33c8d392a3b7ec5~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/227fde6d9b804f4f97d5a000ebbcc693~tplv-e844mpvzdi-image.image) | [![▶ クリックして再生](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/84cf17eca6fb4387b1e0369c76e6a437~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/07660c811760485c9f1ce1fb6d377777~tplv-e844mpvzdi-image.image) |
+| [![▶ ref1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/aa6c2c512eeddb21846b0c1143ae30a1dfa8e6784da6b09c39d27669f19ffc14.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/227fde6d9b804f4f97d5a000ebbcc693~tplv-e844mpvzdi-image.image) | [![▶ クリックして再生](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/768585583215a41b8a26862ba5eb04f0b9943166dd27f239ad5d56c6cac09e0a.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/07660c811760485c9f1ce1fb6d377777~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -81,7 +81,7 @@
 
 | 参照画像 | ▶ 生成結果 |
 |:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/816453eba32845e39ce74f114f0d7ed8~tplv-e844mpvzdi-image.image" width="120"> | [![▶ クリックして再生](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/ad8a80002aa641c28b255782dba60ca0~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/739bdef077154fd5bf54268a6c417a4c~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/bf4fb5c1f87e56a68b946362c5c539b5867b07d1caae4b31940a25fff4d1d186.webp" width="120"> | [![▶ クリックして再生](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/e8f773cb3f1831b99a268aee3ce79c505f1dd5a64acf6ca1c6747f36d8b3ecf1.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/739bdef077154fd5bf54268a6c417a4c~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -99,7 +99,7 @@
 
 | 参照画像 1（サイド） | 参照画像 2（メイン） | 参照画像 3（マテリアル） | ▶ 生成結果 |
 |:---:|:---:|:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4bc5c458d3b948c282ce4c7c75bd3670~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3dfe2e5a0313417295adfac066defd78~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/baae45b4193f481ba6ecac60f15e8d91~tplv-e844mpvzdi-image.image" width="120"> | [![▶ クリックして再生](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c7880a45b32048bca7da51e134e4c62a~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/931d889661e6477f9ea8ccb88e376b07~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/e73e2cdb0ff679c46e5dd5c718eb3071c1b99402ade184c3dc0ca2374c6cd97a.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/c50161363d7312be80cc7dcc34ea20efd9f0dc3fb9de88a6e5e173f98748bc5c.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/93cfe97e8d42d83bad13b48064d581fe5662d0dbffacd292e4a3fe39da2f4925.webp" width="120"> | [![▶ クリックして再生](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/2bb7bb4b752810a928460e4b7322a6f304121cb769e4812b42fe9d87ada016dc.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/931d889661e6477f9ea8ccb88e376b07~tplv-e844mpvzdi-image.image) |
 
 ---
 
@@ -117,7 +117,7 @@
 
 | 最初のフレーム（画像 1） | トップ（画像 2） | 左（画像 3） | 右（画像 4） | ▶ 参照カメラ移動 | ▶ 生成結果 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/e5c8dcdc20eb4070aed099f5d31fdc0a~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/3a332f1798d543dfab5fbcc4057a4083~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/f7feaccbeaa04dd9b8be66b39da532ed~tplv-e844mpvzdi-image.image" width="120"> | <img src="https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/4467168264114834bf67fe057f40b605~tplv-e844mpvzdi-image.image" width="120"> | [![▶ ref1](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/059cecdd1cea47ba9b83001d608a8a99~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2d94fbe8489c476797e20fcd56ece5a2~tplv-e844mpvzdi-image.image) | [![▶ クリックして再生](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/d0284c453cf1460684d12dd7a073e6bd~tplv-e844mpvzdi-compress:q75.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/98e235c56bc34a85821d0b4df8433d80~tplv-e844mpvzdi-image.image) |
+| <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/e5215b11ac6dd04c6fc5be8e87c6dbd316b8483cfbff48135bdcd625a5d6434a.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/62d968f6587baa2ad97afdd66337dd507b8e96327a8a3e4b1e1fa75b273e0499.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/ee36f2bf96bfb2f112ad5e18498c7552e00442e86cdaad1eb623bb8afdc66512.webp" width="120"> | <img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/698119f70b6a3f68ce968e7f84c30ade7cda5767c8f7c47f7da61cd6eebb05a5.webp" width="120"> | [![▶ ref1](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/8c594c0c466ac341bd44f70ea20293993f1df538432e9672d261aa1ffc9c2fe5.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/2d94fbe8489c476797e20fcd56ece5a2~tplv-e844mpvzdi-image.image) | [![▶ クリックして再生](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/archive/seedance-2-0/33bdf2f30444816414d871644e4ce47c9fd4e23a79402c9ef5bdb42c0d331cf7.webp)](https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/98e235c56bc34a85821d0b4df8433d80~tplv-e844mpvzdi-image.image) |
 
 ---
 
