@@ -2,6 +2,8 @@
 
 ## 2026-12-19
 
+- Added [243 community examples](../README.md#community) to the 17 original cases. The menu links to story scenes, movement, animation, product work and comparisons. Each page credits the publishing account and links to the original post.
+- The 243 examples include 248 clips and two additional stills. Eight pages quote the author’s prompt or an identified excerpt, command or suggestion.
 - Each title and animated preview opens the Seedance 2.6 model page on EvoLink. The ▶ Video link below the title opens the full clip, viewing notes and source in your language.
 
 ## 2026-12-16

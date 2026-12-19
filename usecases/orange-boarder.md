@@ -1,0 +1,14 @@
+<a id="case-139"></a>
+### Case 139: [An orange jacket on the slope](https://x.com/AIwithWania/status/2133941400479977517) (by [@AIwithWania](https://x.com/AIwithWania))
+
+[← Back to gallery](../README.md#case-139)
+
+**Use a single color to track a turn in deep snow.**
+
+The rider in orange crosses a shaded slope, clears a lip and lands against a bright ridge.
+
+▶ [Watch full video · 0:24](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/orange-boarder/video-8514e387f7ebe0ed.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/orange-boarder/video-8514e387f7ebe0ed.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/orange-boarder/image-822fe98ce59e8d3c.jpg" alt="An orange jacket on the slope" width="760"></a>
+
+Type: Demo | Date: 2026-12-18

@@ -2,7 +2,7 @@
 
 ## Source of truth
 
-[Gallery order and media](../data/content-layout.json) ties each case number and slug to a source, a publisher, a category and its media. [The 2.6 collection](../data/seedance-2-6-manifest.json) also lists the two launch films, which have separate viewing links. Match clips by filename. The collection starts with the two launch films, so its row numbers differ from the gallery.
+[Gallery order and media](../data/content-layout.json) ties each case number and slug to a source, a publisher, a category and its media. [The original 2.6 collection](../data/seedance-2-6-manifest.json) also lists the two launch films, which have separate viewing links. Match clips by filename. The collection starts with the two launch films, so its row numbers differ from the gallery. Only the first 17 gallery entries use this collection. For a community entry, check the original post and its attachments. Preserve the publishing account and the UTC date of the post.
 
 The English [guide](../README.md) and [case pages](../usecases/tianxia.md) carry the viewing notes. Use the same slug in every language. Keep earlier editions in [the archive](../use-cases/README.md).
 
@@ -11,8 +11,8 @@ The English [guide](../README.md) and [case pages](../usecases/tianxia.md) carry
 - Keep each existing `case-N` anchor stable. Check the category totals and all return links when adding a case.
 - Link the animated preview and title to the Seedance 2.6 model page on EvoLink. Keep a separate ▶ Video link below the title for the full clip, viewing notes and source in the reader’s language.
 - On the detail page, link the title to the source and name the publishing account. Credit any identified filmmaker or studio separately. Give the publication date, type, one viewing cue and a short description of what the camera shows.
-- Link both the poster and the play label to the complete video. The current gallery uses an animated GIF, a JPEG poster and an MP4 on R2 for each case. The shared-r2 banner uses the poster for `hua-long-ji` in every language.
-- Keep source prompts verbatim when one is supplied. A description of the action belongs in the viewing notes.
+- Link both the poster and the play label to the complete video. Each case has an animated GIF on R2. Give every clip its own JPEG poster and MP4. Keep any accompanying stills on the same page. The shared-r2 banner uses the poster for `hua-long-ji` in every language.
+- Quote the author’s wording exactly and link to the post or reply. Label excerpts, individual shot instructions and suggested alternatives. A description of the action belongs in the viewing notes.
 
 ## Update checklist
 

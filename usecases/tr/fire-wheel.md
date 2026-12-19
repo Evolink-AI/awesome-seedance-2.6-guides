@@ -1,0 +1,14 @@
+<a id="case-110"></a>
+### Örnek 110: [Ateş çemberi](https://x.com/Olivia_Codes/status/2134111126501605662) (paylaşan [@Olivia_Codes](https://x.com/Olivia_Codes))
+
+[← Galeriye dön](../../README_tr.md#case-110)
+
+**Dövüş toz bulutuna taşınırken ateşin kenarını izleyin.**
+
+Dairesel bir iz karanlıkta silahın hatlarını çiziyor. Geniş planda zemin parçalandığında dövüşçülerin ne kadar yer değiştirdiği görülüyor.
+
+▶ [Tam videoyu izle · 1:15](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/fire-wheel/video-4f7d5c35df615b0f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/fire-wheel/video-4f7d5c35df615b0f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/fire-wheel/image-ecc4897e531cfe26.jpg" alt="Ateş çemberi" width="760"></a>
+
+Tür: Demo | Tarih: 2026-12-19

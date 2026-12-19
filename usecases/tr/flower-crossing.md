@@ -1,0 +1,14 @@
+<a id="case-56"></a>
+### Örnek 56: [Avludaki çiçekler](https://x.com/SALIHPRIME/status/2133945612278108315) (paylaşan [@SALIHPRIME](https://x.com/SALIHPRIME))
+
+[← Galeriye dön](../../README_tr.md#case-56)
+
+**Kalabalık sokakta bir buketi takip edin.**
+
+Açık renkli çiçekler, kadının güneşli sokaktan gölgeli bir kemere uzanan yolunu gösteriyor.
+
+▶ [Tam videoyu izle · 0:45](https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/flower-crossing/video-c96888d74fea790f.mp4)
+
+<a href="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/flower-crossing/video-c96888d74fea790f.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/model-repo-media/awesome-seedance-2.6-guides/gallery/flower-crossing/image-271ff31cf1dcf891.jpg" alt="Avludaki çiçekler" width="760"></a>
+
+Tür: Demo | Tarih: 2026-12-18
