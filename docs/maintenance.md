@@ -9,7 +9,7 @@ The English [guide](../README.md) and [case pages](../usecases/tianxia.md) carry
 ## Case format
 
 - Keep each existing `case-N` anchor stable. Check the category totals and all return links when adding a case.
-- Put a short animated preview in the three-column gallery. Its link opens a detail page in the reader’s language.
+- Link the animated preview and title to the Seedance 2.6 model page on EvoLink. Keep a separate ▶ Video link below the title for the full clip, viewing notes and source in the reader’s language.
 - On the detail page, link the title to the source and name the publishing account. Credit any identified filmmaker or studio separately. Give the publication date, type, one viewing cue and a short description of what the camera shows.
 - Link both the poster and the play label to the complete video. The current gallery uses an animated GIF, a JPEG poster and an MP4 on R2 for each case. The shared-r2 banner uses the poster for `hua-long-ji` in every language.
 - Keep source prompts verbatim when one is supplied. A description of the action belongs in the viewing notes.
